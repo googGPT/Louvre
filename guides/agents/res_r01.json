@@ -1,0 +1,102 @@
+{
+ "2555": {
+  "mots_max": 9000,
+  "resume_mots": 200,
+  "mots_cles": "3-5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "200 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "anglais": "américain",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://cognizantcommunication.com/publication/tourism-analysis-an-interdisciplinary-tourism-hospitality-journal/",
+  "verifie_le": "2026-12-24"
+ },
+ "676": {
+  "resume_mots": 250,
+  "mots_cles": "1-6",
+  "highlights": "optionnel",
+  "resume_graphique": "optionnel",
+  "evaluation": "simple anonyme",
+  "apc": "1400 USD",
+  "modele_acces": "libre accès complet",
+  "credit": "déclaration CRediT",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "anglais": "britannique ou américain (cohérent)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.sciencedirect.com/journal/euro-journal-on-transportation-and-logistics/publish/guide-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2762": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "resume_graphique": "optionnel",
+  "references": "auteur-date (règles de la revue)",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "possible",
+  "orcid": "mentionné",
+  "credit": "déclaration CRediT",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "anglais": "britannique ou américain (cohérent)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.imrpress.com/journal/mrev/page/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "2659": {
+  "resume_mots": 300,
+  "resume_structure": "mentionné",
+  "mots_cles": "3-6",
+  "references": "APA",
+  "lettre_accompagnement": "mentionnée",
+  "page_titre_separee": "oui",
+  "preprints": "politique mentionnée",
+  "page": "https://journaleska.com/index.php/bmi/DetailedGuidelinesforauthors",
+  "verifie_le": "2026-12-24"
+ },
+ "2660": {
+  "evaluation": "ouverte",
+  "apc": "3190 USD",
+  "modele_acces": "libre accès complet",
+  "page": "https://bmchealthservres.biomedcentral.com/about",
+  "verifie_le": "2026-12-24"
+ },
+ "2739": {
+  "systeme_soumission": "ScholarOne",
+  "donnees": "politique de données",
+  "page": "https://jie.yale.edu/author_resources",
+  "verifie_le": "2026-12-24"
+ },
+ "2489": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "donnees": "politique de données",
+  "page": "https://jod.iijournals.com/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2688": {
+  "mots_max": 5000,
+  "resume_mots": 350,
+  "resume_structure": "obligatoire",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.sagepub.com/docs/default-source/msg/HIM",
+  "verifie_le": "2026-12-24"
+ },
+ "2696": {
+  "pages_max": 18,
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://ieeecs-media.computer.org/assets/pdf/MOPC_policy.pdf",
+  "verifie_le": "2026-12-24"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "2508": {
+  "mots_max": 8000,
+  "resume_mots": 250,
+  "mots_cles": "6",
+  "evaluation": "double anonyme",
+  "anglais": "britannique",
+  "page_titre_separee": "oui",
+  "page": "https://www.ubplj.org/index.php/jpm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1112": {
+  "mots_max": 6000,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 8",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://www.cribfb.com/journal/index.php/ijsmes",
+  "verifie_le": "2026-12-24"
+ },
+ "1300": {
+  "mots_max": 8000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "mots_cles": "jusqu'à 6",
+  "references": "Harvard",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://journals.aau.dk/index.php/JOBM/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2827": {
+  "pages_max": 15,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://wnus.usz.edu.pl/es/en/page/instructio",
+  "verifie_le": "2026-12-24"
+ },
+ "2845": {
+  "apc": "0 USD",
+  "modele_acces": "libre accès complet",
+  "page": "https://aimspress.com/journal/qfe",
+  "verifie_le": "2026-12-24"
+ },
+ "1019": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://tuba-disc-sjzp.squarespace.com/journal",
+  "verifie_le": "2026-12-24"
+ },
+ "2402": {
+  "mots_max": 6000,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 6",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://ageconsearch.umn.edu/record/258831/files/00-extra.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2512": {
+  "resume_mots": 160,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://iij.journals.publicknowledgeproject.org/index.php/JSF/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1135": {
+  "evaluation": "double anonyme",
+  "modele_acces": "abonnement",
+  "page": "https://www.intellectbooks.com/international-journal-of-technology-management-sustainable-development",
+  "verifie_le": "2026-12-24"
+ },
+ "2820": {
+  "evaluation": "double anonyme",
+  "apc": "300 USD",
+  "modele_acces": "libre accès complet",
+  "page": "https://journal.asia.edu.tw/index.php/ADS/about",
+  "verifie_le": "2026-12-24"
+ }
+}
