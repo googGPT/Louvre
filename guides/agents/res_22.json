@@ -1,0 +1,124 @@
+{
+ "2005": {
+  "mots_max": 7000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 6",
+  "references": "APA",
+  "anglais": "britannique ou américain (cohérent)",
+  "systeme_soumission": "par courriel",
+  "page": "https://hrnz.org.nz/nzjhrm/authors-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1975": {
+  "resume_mots": 200,
+  "resume_structure": "obligatoire",
+  "references": "Vancouver",
+  "evaluation": "double anonyme",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://journals.sagepub.com/author-instructions/mod",
+  "verifie_le": "2026-12-24"
+ },
+ "2023": {
+  "mots_max": 10000,
+  "orcid": "obligatoire",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://revistas.face.ufmg.br/index.php/novaeconomia/information/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2042": {
+  "pages_max": 25,
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://isodc.org/page-1740221",
+  "verifie_le": "2026-12-24"
+ },
+ "2065": {
+  "mots_max": 6000,
+  "resume_mots": 200,
+  "mots_cles": "3-6",
+  "references": "Harvard",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://www.prres.org/journal-paper-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "2067": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://thepdr.pk/index.php/pdr/instructions-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2118": {
+  "mots_max": 8300,
+  "resume_mots": 120,
+  "mots_cles": "5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://www.scielo.org.mx/revistas/prode/iinstruc.htm",
+  "verifie_le": "2026-12-24"
+ },
+ "2086": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://pre.econ.upd.edu.ph/index.php/pre/pages/view/submission",
+  "verifie_le": "2026-12-24"
+ },
+ "2225": {
+  "pages_max": 25,
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "par courriel",
+  "page": "https://rebs.feaa.uaic.ro/about.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2115": {
+  "frais_soumission": "100 EUR",
+  "modele_acces": "libre accès complet",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://pep.vse.cz/for-authors/aut-990000-2500_Submission-fee.php?l=CZ",
+  "verifie_le": "2026-12-24"
+ },
+ "2075": {
+  "resume_mots": 100,
+  "frais_soumission": "25 USD",
+  "page_titre_separee": "oui",
+  "lettre_accompagnement": "mentionnée",
+  "page": "https://digitalcommons.wcupa.edu/pennsylvania-economic-review/policies.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2228": {
+  "pages_max": 25,
+  "systeme_soumission": "ScholarOne",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.degruyterbrill.com/journal/key/roe/html",
+  "verifie_le": "2026-12-24"
+ }
+}

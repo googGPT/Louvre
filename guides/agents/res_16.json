@@ -1,0 +1,131 @@
+{
+ "304": {
+  "pages_max": 20,
+  "resume_mots": 200,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "style libre à la soumission",
+  "evaluation": "double anonyme",
+  "frais_soumission": "50 USD",
+  "apc": "250 USD",
+  "orcid": "obligatoire",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://app.periodikos.com.br/journal/resr/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "331": {
+  "mots_max": 10000,
+  "resume_mots": 180,
+  "mots_cles": "5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "page": "https://www.berjournal.com/author-guidelines.html",
+  "verifie_le": "2026-12-24"
+ },
+ "340": {
+  "mots_max": 7500,
+  "resume_mots": 250,
+  "mots_cles": "3-10",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://armgpublishing.sumdu.edu.ua/journals/bel/",
+  "verifie_le": "2026-12-24"
+ },
+ "379": {
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://cejeme.pan.pl/submissionguidelines.aspx",
+  "verifie_le": "2026-12-24"
+ },
+ "383": {
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "lettre_accompagnement": "obligatoire",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://soche.cl/chjs/authors.html",
+  "verifie_le": "2026-12-24"
+ },
+ "396": {
+  "pages_max": 10,
+  "modele_acces": "libre accès complet",
+  "page": "https://www.choicesmagazine.org/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "451": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "preprints": "politique mentionnée",
+  "page": "https://epress.lib.uts.edu.au/journals/index.php/AJCEB/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "499": {
+  "pages_max": 30,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 6",
+  "references": "Harvard",
+  "systeme_soumission": "par courriel",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://www.ucy.ac.cy/erc/submissions/?lang=en",
+  "verifie_le": "2026-12-24"
+ },
+ "501": {
+  "pages_max": 30,
+  "resume_mots": 150,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "style libre à la soumission",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://journal.fsv.cuni.cz/instructions-for-authors/",
+  "verifie_le": "2026-12-24"
+ },
+ "535": {
+  "codes_jel": "demandés ou mentionnés",
+  "systeme_soumission": "OJS (site de la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://apcz.umk.pl/DEM/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "303": {
+  "pages_max": 35,
+  "resume_mots": 150,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://portalrevistas.ucb.br/index.php/rbee/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "464": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://apcz.umk.pl/CJFA/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "328": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://bulletin-ces.cz/index.php/bulletin",
+  "verifie_le": "2026-12-24"
+ }
+}

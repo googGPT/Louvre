@@ -1,0 +1,135 @@
+{
+ "1451": {
+  "mots_max": 7000,
+  "resume_mots": 150,
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "ScholarOne",
+  "lettre_accompagnement": "obligatoire",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://connect.springerpub.com/sites/default/files/Author%20Guidelines/JFCP-Submission-Guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1456": {
+  "mots_max": 6000,
+  "resume_mots": 200,
+  "references": "APA",
+  "page": "https://jfed.scholasticahq.com/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1481": {
+  "resume_mots": 200,
+  "references": "auteur-date (règles de la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "donnees": "politique de données",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://lpvageojs02.it.purdue.edu/ojs/index.php/jgea/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1631": {
+  "mots_max": 6000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://marketsandmorality.com/index.php/mandm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1637": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "preprints": "politique mentionnée",
+  "page": "https://jmasm.com/index.php/jmasm/SubmissionGuidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1662": {
+  "mots_max": 7500,
+  "resume_mots": 350,
+  "mots_cles": "5",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://js.sagamorepub.com/jpra/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1756": {
+  "references": "APA",
+  "suggestion_evaluateurs": "obligatoire",
+  "page": "https://jagworks.southalabama.edu/journalofsportbehavior/policies.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1757": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "anglais": "américain",
+  "page": "https://jsfd.org/authors/authors-instructions/",
+  "verifie_le": "2026-12-24"
+ },
+ "1824": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "1500 USD",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://jtlu.org/index.php/jtlu/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1867": {
+  "mots_max": 10000,
+  "evaluation": "triple anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.dukeupress.edu/labor",
+  "verifie_le": "2026-12-24"
+ },
+ "1869": {
+  "mots_max": 15000,
+  "systeme_soumission": "par courriel",
+  "page": "https://lltjournal.ca/index.php/llt/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1983": {
+  "evaluation": "double anonyme",
+  "apc": "1800 EUR",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://benjamins.com/catalog/ni/submission",
+  "verifie_le": "2026-12-24"
+ },
+ "2004": {
+  "mots_max": 6000,
+  "resume_mots": 100,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://ojs.aut.ac.nz/nzjer/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2101": {
+  "mots_cles": "3-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "60 EUR",
+  "modele_acces": "libre accès complet",
+  "page": "https://polek.vse.cz/for-authors/aut-990000-1400_Formal-requirements.php",
+  "verifie_le": "2026-12-24"
+ },
+ "2256": {
+  "references": "style libre à la soumission",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://serci.org/for_authors.html",
+  "verifie_le": "2026-12-24"
+ }
+}

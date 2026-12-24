@@ -1,0 +1,130 @@
+{
+ "1412": {
+  "mots_max": 12000,
+  "resume_mots": 250,
+  "systeme_soumission": "par courriel",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://www.educationlaw.org/jefl-submission-guide",
+  "verifie_le": "2026-12-24"
+ },
+ "1436": {
+  "resume_mots": 100,
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://imda-usa.net/index.php/euromarketing/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1449": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://jfcr.scholasticahq.com/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1476": {
+  "resume_mots": 300,
+  "evaluation": "double anonyme",
+  "systeme_soumission": "Editorial Manager",
+  "suggestion_evaluateurs": "mentionnée",
+  "page": "https://nafe.net/wp-content/uploads/JFE_Submission_Guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1519": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journal.ugm.ac.id/jieb/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1528": {
+  "pages_max": 30,
+  "resume_mots": 100,
+  "mots_cles": "5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://www.scielo.br/journal/jistm/about/?ilang=en",
+  "verifie_le": "2026-12-24"
+ },
+ "1424": {
+  "mots_max": 10000,
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://www.journalofenergyanddevelopment.org/index.php/journalofenergyanddevelopment/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1546": {
+  "evaluation": "double anonyme",
+  "apc": "1600 GBP",
+  "modele_acces": "libre accès complet",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://immi.se/index.php/intercultural/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1579": {
+  "mots_max": 8000,
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://dev.investmentsandwealth.org/publications/journal-of-investment-consulting/manuscript-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1580": {
+  "pages_max": 40,
+  "resume_mots": 100,
+  "mots_cles": "3-6",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "295 USD, non remboursables",
+  "systeme_soumission": "par courriel",
+  "page": "https://joim.com/submission/article-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1596": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://journals.indianapolis.iu.edu/index.php/jlas/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1618": {
+  "pages_max": 25,
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://pittstate.edu/business/journals/journal-of-managerial-issues.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1709": {
+  "evaluation": "double anonyme",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://informahealthcare.com/journals/rjel20/about-this-journal",
+  "verifie_le": "2026-12-24"
+ },
+ "1732": {
+  "mots_max": 6000,
+  "resume_mots": 175,
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://www.wku.edu/jos/contributions.php",
+  "verifie_le": "2026-12-24"
+ },
+ "1742": {
+  "resume_mots": 250,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page": "https://libjournals.mtsu.edu/index.php/jsbs/about/submissions",
+  "verifie_le": "2026-12-24"
+ }
+}

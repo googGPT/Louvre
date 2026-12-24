@@ -1,0 +1,208 @@
+{
+ "2692": {
+  "pages_max": 14,
+  "resume_mots": 250,
+  "mots_cles": "3-4",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "apc": "2495 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "orcid": "obligatoire",
+  "preprints": "politique mentionnée",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.ieeesmc.org/publications/transactions-on-human-machine-systems/information-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2697": {
+  "modele_acces": "hybride (libre accès optionnel)",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://computer.org/web/tse/author",
+  "verifie_le": "2026-12-24"
+ },
+ "2746": {
+  "apc": "3350 USD",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "orcid": "obligatoire",
+  "donnees": "déclaration de disponibilité",
+  "preprints": "politique mentionnée",
+  "page": "https://jmir.org/author-information/instructions-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2745": {
+  "mots_cles": "jusqu'à 5",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "page": "https://www.marketing-trends-congress.com/wp-content/uploads/2017/06/PUBLICATION-RULES.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2755": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 6",
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "par courriel",
+  "ia": "déclaration d'usage de l'IA générative",
+  "donnees": "déclaration de disponibilité",
+  "orcid": "mentionné",
+  "anglais": "britannique",
+  "page": "https://larsg.fr/consignes-aux-auteurs/",
+  "verifie_le": "2026-12-24"
+ },
+ "2758": {
+  "mots_cles": "5-7",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://management-prospective.ichec.be/index.php/management-prospective/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2759": {
+  "mots_cles": "5-6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "200 EUR",
+  "modele_acces": "libre accès complet",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://wydawnictwo.pan.pl/pliki/mper/guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2760": {
+  "pages_max": 20,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "auteur-date (règles de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://shs.cairn.info/docs/normes_de_soumission_MSS.pdf?lang=fr",
+  "verifie_le": "2026-12-24"
+ },
+ "2771": {
+  "mots_cles": "4-6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://shs.cairn.info/docs/projectique-instructions-aux-auteurs.pdf?lang=fr",
+  "verifie_le": "2026-12-24"
+ },
+ "2765": {
+  "resume_mots": 275,
+  "resume_structure": "obligatoire",
+  "highlights": "mentionné",
+  "references": "Vancouver",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://journals.smdm.org/?p=2",
+  "verifie_le": "2026-12-24"
+ },
+ "2789": {
+  "pages_max": 20,
+  "resume_mots": 300,
+  "mots_cles": "jusqu'à 6",
+  "references": "APA",
+  "page": "https://www.rimhe.com/178+consignes-aux-auteurs-articles-de-recherche.html",
+  "verifie_le": "2026-12-24"
+ },
+ "118": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "Editorial Manager",
+  "donnees": "politique de données",
+  "page": "https://ajps.org/guidelines-for-manuscripts/manuscript-preparation/",
+  "verifie_le": "2026-12-24"
+ },
+ "2788": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://rfgi.fr/rfgi/about/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "1335": {
+  "pages_max": 30,
+  "resume_mots": 300,
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "simple anonyme",
+  "apc": "2500 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "Editorial Manager",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://ascelibrary.com/submit/lmeeaz",
+  "verifie_le": "2026-12-24"
+ },
+ "1393": {
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://aeaweb.org/journals/jep/editorial-policy",
+  "verifie_le": "2026-12-24"
+ },
+ "2163": {
+  "resume_mots": 150,
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "100 USD",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Express",
+  "donnees": "politique de données",
+  "latex": "modèle ou consignes LaTeX",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://jstor.econometricsociety.org/publications/quantitative-economics/submissions/instructions-for-submitting-articles",
+  "verifie_le": "2026-12-24"
+ },
+ "2541": {
+  "frais_soumission": "100 USD",
+  "systeme_soumission": "OJS (site de la revue)",
+  "lettre_accompagnement": "mentionnée",
+  "references": "auteur-date (règles de la revue)",
+  "latex": "modèle ou consignes LaTeX",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.econometricsociety.org/publications/theoretical-economics/submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "318": {
+  "pages_max": 45,
+  "resume_mots": 200,
+  "references": "Chicago",
+  "donnees": "politique de données",
+  "page": "https://www.brookings.edu/bpea-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "733": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 8",
+  "highlights": "mentionné",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "200 USD",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://cognizantcommunication.com/publication/event-management/",
+  "verifie_le": "2026-12-24"
+ },
+ "987": {
+  "pages_max": 40,
+  "resume_mots": 100,
+  "codes_jel": "demandés ou mentionnés",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "Editorial Express",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ijcb.org/authors/submitguide.htm",
+  "verifie_le": "2026-12-24"
+ },
+ "363": {
+  "codes_jel": "demandés ou mentionnés",
+  "references": "style libre à la soumission",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "Research Exchange",
+  "donnees": "politique de données",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.economics.ca/cje-authors",
+  "verifie_le": "2026-12-24"
+ }
+}

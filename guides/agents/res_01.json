@@ -1,0 +1,295 @@
+{
+ "5": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://aom.org/research/publishing-with-aom/author-resources/submitting-to-discoveries",
+  "verifie_le": "2026-12-24"
+ },
+ "91": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "200 USD",
+  "systeme_soumission": "ScholarOne",
+  "suggestion_evaluateurs": "possible",
+  "page": "https://aisel.aisnet.org/thci/authorinfo.html",
+  "verifie_le": "2026-12-24"
+ },
+ "244": {
+  "pages_max": 30,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "obligatoire",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://ajis.aaisnet.org/index.php/ajis/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "329": {
+  "pages_max": 36,
+  "resume_structure": "obligatoire",
+  "mots_cles": "jusqu'à 8",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "Editorial Manager",
+  "lettre_accompagnement": "mentionnée",
+  "ia": "déclaration d'usage de l'IA générative",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://bise-journal.com/?p=18",
+  "verifie_le": "2026-12-24"
+ },
+ "423": {
+  "references": "APA",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "ScholarOne",
+  "ia": "déclaration d'usage de l'IA générative",
+  "lettre_accompagnement": "mentionnée",
+  "page": "https://aisel.aisnet.org/cais/format.html",
+  "verifie_le": "2026-12-24"
+ },
+ "846": {
+  "references": "Chicago",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://hope.econ.duke.edu/hope-journal/guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1876": {
+  "frais_soumission": "100 USD, non remboursables",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "donnees": "politique de données",
+  "page": "https://le.uwpress.org/content/wple/102/2/local/front-matter.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1505": {
+  "systeme_soumission": "ScholarOne",
+  "preprints": "politique mentionnée",
+  "page": "https://www.sagepub.com/docs/default-source/msg/JHT",
+  "verifie_le": "2026-12-24"
+ },
+ "1613": {
+  "pages_max": 30,
+  "resume_mots": 300,
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "Editorial Manager",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "apc": "2500 USD",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://ascelibrary.com/submit/lmeeaz",
+  "verifie_le": "2026-12-24"
+ },
+ "1666": {
+  "pages_max": 50,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "page_titre_separee": "oui",
+  "page": "https://files.taylorandfrancis.com/rpss-submission-guide.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2135": {
+  "mots_max": 12000,
+  "resume_mots": 200,
+  "mots_cles": "5-10",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://journals.sagepub.com/author-instructions/paq",
+  "verifie_le": "2026-12-24"
+ },
+ "2279": {
+  "mots_max": 10000,
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://aisel.aisnet.org/sjis/format_requirements.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1973": {
+  "mots_max": 7500,
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://aisel.aisnet.org/misqe/policies.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2092": {
+  "mots_max": 8000,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 4",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://policyandpoliticsblog.com/submit-to-journal/",
+  "verifie_le": "2026-12-24"
+ },
+ "2507": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://jpm.iijournals.com/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "23": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "Editorial Manager",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://aaahq.org/portals/0/documents/journals/Editorial-Policies/2025/AAHJ_Editorial_Policy%2012.25.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "537": {
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://scholarworks.iu.edu/iupjournals/index.php/esj/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "646": {
+  "references": "Chicago",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.degruyterbrill.com/publication/journal_key/ERJ/downloadAsset/ERJ_Author%20Guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2498": {
+  "mots_max": 7500,
+  "resume_mots": 160,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "systeme_soumission": "OJS (site de la revue)",
+  "preprints": "politique mentionnée",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://pmr-journals.pm-research.com/index.php/jfi/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2486": {
+  "mots_max": 7500,
+  "resume_mots": 160,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "page": "https://iij.journals.publicknowledgeproject.org/index.php/JAI/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1146": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "Research Exchange",
+  "lettre_accompagnement": "mentionnée",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://www.ijurr.org/wp-content/uploads/2026/07/IJURR-Author-Submission-Guidelines-2026.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1294": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "6-10",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "1512.50 EUR",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "donnees": "politique de données",
+  "page": "https://journals.vilniustech.lt/index.php/JBEM/guidelinesforauthors",
+  "verifie_le": "2026-12-24"
+ },
+ "1669": {
+  "mots_max": 6000,
+  "references": "APA",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://www.hogrefe.com/eu/journal/journal-of-personnel-psychology",
+  "verifie_le": "2026-12-24"
+ },
+ "1724": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "Editorial Express",
+  "ia": "déclaration d'usage de l'IA générative",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://risk.net/static/risk-journals-submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1529": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "mots_cles": "3-7",
+  "references": "APA",
+  "systeme_soumission": "par courriel",
+  "page": "https://jise.org/initial.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1417": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://www.jecr.org/",
+  "verifie_le": "2026-12-24"
+ },
+ "2062": {
+  "resume_mots": 300,
+  "resume_structure": "obligatoire",
+  "mots_cles": "3-5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://aisel.aisnet.org/pajais/styleguide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2190": {
+  "mots_max": 10000,
+  "resume_mots": 300,
+  "mots_cles": "5-8",
+  "references": "APA",
+  "page": "https://www.riir.ulaval.ca/en/publication-process/instructions-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2620": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "mots_cles": "4-5",
+  "systeme_soumission": "Editorial Manager",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.cambridge.org/core/journals/voluntas/information/author-instructions/preparing-your-materials",
+  "verifie_le": "2026-12-24"
+ },
+ "335": {
+  "resume_mots": 150,
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "lettre_accompagnement": "obligatoire",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://pdcnet.org/bpej/Submission-Guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "154": {
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 6",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://www.annualreviews.org/pb-assets/authors%20assets/manuscript_submission_checklist.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "676": {
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://www.euro-online.org/web/pages/1479/euro-journal-on-transportation-and-logistics",
+  "verifie_le": "2026-12-24"
+ },
+ "969": {
+  "references": "Chicago",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://www.sdabocconi.it/en/faculty-research/research/arts-culture-knowledge-center/international-journal-of-arts-management/submission-editorial-guidelines/",
+  "verifie_le": "2026-12-24"
+ }
+}

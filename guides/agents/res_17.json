@@ -1,0 +1,251 @@
+{
+ "551": {
+  "resume_mots": 200,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "modele_acces": "libre accès complet",
+  "page": "https://www.iei1946.it/submission-guideline",
+  "verifie_le": "2026-12-24"
+ },
+ "561": {
+  "pages_max": 16,
+  "resume_mots": 150,
+  "mots_cles": "5-8",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "anglais": "britannique",
+  "page": "https://ecocyb.ase.ro/Construction.htm",
+  "verifie_le": "2026-12-24"
+ },
+ "576": {
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "systeme_soumission": "par courriel",
+  "page": "https://econ-studies.iki.bas.bg/requirements-for-publishing",
+  "verifie_le": "2026-12-24"
+ },
+ "584": {
+  "resume_mots": 150,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "page": "https://eia.feaa.ugal.ro/index.php/manuscript-guidelines.html",
+  "verifie_le": "2026-12-24"
+ },
+ "585": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 10",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique",
+  "page": "https://journals.ue.poznan.pl/ebr/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "586": {
+  "mots_max": 12000,
+  "resume_mots": 100,
+  "mots_cles": "2-5",
+  "codes_jel": "demandés ou mentionnés",
+  "page": "https://scholarhub.ui.ac.id/efi/styleguide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "589": {
+  "codes_jel": "demandés ou mentionnés",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journals.francoangeli.it/index.php/efe/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "590": {
+  "pages_max": 7,
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://www.accessecon.com/Store/Economics%20Bulletin%20author%20guildlines-2012.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "599": {
+  "mots_max": 20000,
+  "resume_mots": 200,
+  "mots_cles": "6",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://opencart.addletonacademicpublishers.com/images/Instructions_for_authors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "616": {
+  "mots_max": 8000,
+  "resume_mots": 500,
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "400 GBP",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://academic-publishing.org/index.php/ejkm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "640": {
+  "mots_max": 6000,
+  "resume_mots": 250,
+  "references": "Harvard",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://practicalaction.org/?p=25693",
+  "verifie_le": "2026-12-24"
+ },
+ "581": {
+  "mots_max": 10000,
+  "pages_max": 20,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://etj.iki.bas.bg/en/publishing-requirements",
+  "verifie_le": "2026-12-24"
+ },
+ "664": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://platform.openjournals.nl/EJPE/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "666": {
+  "resume_mots": 200,
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "Editorial Manager",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.esaim-ps.org/author-information/instructions-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "668": {
+  "pages_max": 30,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "donnees": "politique de données",
+  "page": "https://revistas.usp.br/ee/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "675": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://ejbe.org/index.php/EJBE/information/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "694": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "preprints": "politique mentionnée",
+  "page": "https://revistas.udc.gal/index.php/ejge/information/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "662": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://eijbms.com/index.php/ms/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "728": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://istiee.unict.it/node/3",
+  "verifie_le": "2026-12-24"
+ },
+ "739": {
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://casopisi.junis.ni.ac.rs/index.php/FUEconOrg/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "759": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "mots_cles": "3-7",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://static.francoangeli.it/fa-contenuti/riviste/nr/fr-norme.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "763": {
+  "mots_max": 9000,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "donnees": "politique de données",
+  "anglais": "britannique",
+  "page": "https://pse-journal.hr/en/for-authors/",
+  "verifie_le": "2026-12-24"
+ },
+ "765": {
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://firstmonday.org/ojs/index.php/fm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "784": {
+  "resume_mots": 150,
+  "mots_cles": "3-8",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://journal.hep.com.cn/fec/EN/guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "786": {
+  "resume_mots": 180,
+  "mots_cles": "jusqu'à 7",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://sigef.umh.es/en/?p=84",
+  "verifie_le": "2026-12-24"
+ },
+ "787": {
+  "mots_max": 7000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journal.ugm.ac.id/gamaijb/pages/view/Author%20Guideline",
+  "verifie_le": "2026-12-24"
+ }
+}

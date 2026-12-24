@@ -1,0 +1,198 @@
+{
+ "1752": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "4-5",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://www.iseas.edu.sg/flagship-publications/journal-of-southeast-asia-economies/",
+  "verifie_le": "2026-12-24"
+ },
+ "1758": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "mots_cles": "3-4",
+  "references": "Chicago",
+  "anglais": "américain",
+  "page": "https://ojs.press.uillinois.edu/index.php/jsh/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1764": {
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "suggestion_evaluateurs": "mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://banglajol.info/index.php/JStR/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1783": {
+  "mots_max": 8000,
+  "resume_mots": 250,
+  "mots_cles": "4-6",
+  "references": "APA",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "lettre_accompagnement": "mentionnée",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "credit": "déclaration CRediT",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://jotmi.org/index.php/GT/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1803": {
+  "resume_mots": 200,
+  "mots_cles": "5-8",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://econorus.org/enguidelines.phtml",
+  "verifie_le": "2026-12-24"
+ },
+ "1816": {
+  "mots_max": 8000,
+  "mots_cles": "jusqu'à 5",
+  "page_titre_separee": "oui",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://proa.ua.pt/index.php/rtd/en/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1820": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.jthsm.gr/?page_id=13",
+  "verifie_le": "2026-12-24"
+ },
+ "1834": {
+  "references": "APA",
+  "modele_acces": "libre accès complet",
+  "page": "https://ro.uow.edu.au/jutlp/styleguide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1846": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://transitionacademiapress.org/jtsr/Author_guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1821": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "systeme_soumission": "OJS (site de la revue)",
+  "anglais": "britannique",
+  "page": "https://journals.cinturs.pt/jtsw/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1849": {
+  "mots_max": 7500,
+  "resume_mots": 200,
+  "mots_cles": "3-5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page": "https://scholarhub.ui.ac.id/jaki/styleguide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1850": {
+  "resume_mots": 150,
+  "mots_cles": "3-6",
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://jamal.ub.ac.id/index.php/jamal/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1851": {
+  "resume_mots": 100,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "systeme_soumission": "par courriel",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://web.econ.keio.ac.jp/org/kes/ja/pub/pkest.htm",
+  "verifie_le": "2026-12-24"
+ },
+ "1864": {
+  "codes_jel": "demandés ou mentionnés",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "par courriel",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://gakkai.econ.kyoto-u.ac.jp/wp-content/uploads/2023/06/The-Kyoto-Economic-Review-KER-Submission-Guidelines-1.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1875": {
+  "resume_mots": 150,
+  "mots_cles": "4-6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "ScholarOne",
+  "suggestion_evaluateurs": "obligatoire",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://lahoreschoolofeconomics.edu.pk/getAboutLje/1",
+  "verifie_le": "2026-12-24"
+ },
+ "1831": {
+  "mots_max": 12000,
+  "resume_mots": 300,
+  "mots_cles": "3-7",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://site.adu.edu.tr/jttr/author-guidelines.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1907": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://mjes.um.edu.my/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1912": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://prodcm.sfmagazine.com/sitecore/content/brand/ima/home/career-resources/get-published-with-ima/management-accounting-quarterly",
+  "verifie_le": "2026-12-24"
+ },
+ "1918": {
+  "pages_max": 24,
+  "mots_cles": "4-6",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "anglais": "américain",
+  "page": "https://static.francoangeli.it/fa-contenuti/riviste/nr/maco-norme.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1928": {
+  "mots_max": 8500,
+  "resume_mots": 250,
+  "mots_cles": "5-7",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://hrcak.srce.hr/upute/guide_authors_Management.pdf",
+  "verifie_le": "2026-12-24"
+ }
+}

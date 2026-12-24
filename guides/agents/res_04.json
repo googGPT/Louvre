@@ -1,0 +1,287 @@
+{
+ "1806": {
+  "resume_mots": 200,
+  "mots_cles": "5-6",
+  "evaluation": "simple anonyme",
+  "references": "style libre à la soumission",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "suggestion_evaluateurs": "possible",
+  "lettre_accompagnement": "mentionnée",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "anglais": "britannique",
+  "latex": "modèle ou consignes LaTeX",
+  "frais_couleur_ou_pages": "mentionnés",
+  "pages_max": 24,
+  "page": "https://academic.oup.com/jrsssa/pages/general-instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "1788": {
+  "resume_mots": 150,
+  "evaluation": "double anonyme",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "Editorial Manager",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://aaahq.org/Research/Journals/The-Journal-of-the-American-Taxation-Association/Editorial-Policy",
+  "verifie_le": "2026-12-24"
+ },
+ "1955": {
+  "pages_max": 45,
+  "resume_mots": 150,
+  "mots_cles": "1-10",
+  "evaluation": "double anonyme",
+  "apc": "3000 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "preprints": "politique mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://pubsonline.informs.org/page/moor/submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1242": {
+  "pages_max": 35,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 8",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Express",
+  "page_titre_separee": "oui",
+  "donnees": "politique de données",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://jareonline.org/author-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "240": {
+  "mots_max": 8000,
+  "mots_cles": "jusqu'à 8",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://ro.uow.edu.au/aabfj/policies.html",
+  "verifie_le": "2026-12-24"
+ },
+ "267": {
+  "mots_max": 12000,
+  "resume_mots": 200,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "anglais": "britannique",
+  "page": "https://ajle.org/index.php/ajle_home/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "366": {
+  "mots_max": 7000,
+  "systeme_soumission": "Editorial Express",
+  "page_titre_separee": "oui",
+  "page": "https://muse.jhu.edu/journal/438/doc/guidelines.html",
+  "verifie_le": "2026-12-24"
+ },
+ "538": {
+  "resume_mots": 100,
+  "mots_cles": "2-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "anglais": "américain",
+  "page": "https://palgrave.com/gp/journal/41302/authors/presentation-formatting",
+  "frais_soumission": "90 USD",
+  "verifie_le": "2026-12-24"
+ },
+ "543": {
+  "resume_mots": 200,
+  "references": "Chicago",
+  "systeme_soumission": "par courriel",
+  "donnees": "politique de données",
+  "page": "https://econjwatch.org/call-for-papers/instructions-for-authors-style-guide",
+  "verifie_le": "2026-12-24"
+ },
+ "547": {
+  "resume_mots": 200,
+  "resume_structure": "mentionné",
+  "mots_cles": "3-10",
+  "resume_graphique": "optionnel",
+  "references": "APA",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "obligatoire",
+  "orcid": "mentionné",
+  "credit": "déclaration CRediT",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "modele_acces": "libre accès complet",
+  "page": "https://www.mdpi.com/journal/econometrics/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "559": {
+  "mots_max": 9000,
+  "resume_mots": 100,
+  "page_titre_separee": "oui",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://esr.ie/index.php/esr/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "594": {
+  "mots_max": 6000,
+  "resume_mots": 200,
+  "mots_cles": "3-5",
+  "references": "Chicago",
+  "suggestion_evaluateurs": "obligatoire",
+  "donnees": "politique de données",
+  "page": "https://iaee.org/publications/eeep/eeep-submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "602": {
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.degruyterbrill.com/journal/key/ev/html",
+  "verifie_le": "2026-12-24"
+ },
+ "667": {
+  "mots_max": 12000,
+  "resume_mots": 100,
+  "references": "Chicago",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://ebhsoc.org/journal/index.php/ebhs/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "762": {
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://openjournals.libs.uga.edu/fsr/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "773": {
+  "mots_max": 6000,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://journals.sagepub.com/author-instructions/FTR",
+  "verifie_le": "2026-12-24"
+ },
+ "788": {
+  "resume_mots": 200,
+  "resume_structure": "mentionné",
+  "mots_cles": "3-10",
+  "resume_graphique": "optionnel",
+  "references": "APA",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "obligatoire",
+  "orcid": "mentionné",
+  "credit": "déclaration CRediT",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "modele_acces": "libre accès complet",
+  "page": "https://www.mdpi.com/journal/games/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "1127": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "6-10",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "605 EUR",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "mentionné",
+  "donnees": "politique de données",
+  "page": "https://journals.vilniustech.lt/index.php/IJSPM/guidelinesforauthors",
+  "verifie_le": "2026-12-24"
+ },
+ "1120": {
+  "mots_max": 13000,
+  "resume_mots": 150,
+  "references": "APA",
+  "page_titre_separee": "oui",
+  "page": "https://ijsm.scholasticahq.com/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1437": {
+  "resume_mots": 200,
+  "systeme_soumission": "par courriel",
+  "page": "https://jeeh.it/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1492": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "Editorial Manager",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://aaahq.org/portals/0/documents/journals/Editorial-Policies/2025/JOGNA_Editorial_Policy%2012-2025.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1536": {
+  "pages_max": 25,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "Editorial Express",
+  "anglais": "américain",
+  "page": "https://www.mohrsiebeck.com/en/journal/journal-of-institutional-and-theoretical-economics-jite/manuscripts",
+  "verifie_le": "2026-12-24"
+ },
+ "1845": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "systeme_soumission": "par courriel",
+  "page": "https://assets.contenthub.wolterskluwer.com/api/public/content/f489e5f4894a43268dad3773646806a4",
+  "verifie_le": "2026-12-24"
+ },
+ "1158": {
+  "systeme_soumission": "Editorial Manager",
+  "orcid": "obligatoire",
+  "donnees": "politique de données",
+  "page": "https://www.cambridge.org/core/journals/international-organization/information/author-instructions/submitting-your-materials",
+  "verifie_le": "2026-12-24"
+ },
+ "1577": {
+  "resume_mots": 160,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://iij.journals.publicknowledgeproject.org/index.php/JOI/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1778": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://jota.website/jota/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2350": {
+  "frais_soumission": "oui (montant à vérifier)",
+  "appels_a_contributions": "mentionnés",
+  "page": "https://southerneconomic.org/sej/",
+  "verifie_le": "2026-12-24"
+ }
+}

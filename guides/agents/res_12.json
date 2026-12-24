@@ -1,0 +1,192 @@
+{
+ "322": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "anglais": "britannique",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ibfd.org/sites/default/files/2025-07/ibfd_author_instructions_journals_july-2025.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "727": {
+  "mots_max": 7500,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "anglais": "britannique",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ibfd.org/sites/default/files/2025-07/ibfd_author_instructions_journals_july-2025.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1189": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "anglais": "britannique",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ibfd.org/sites/default/files/2025-07/ibfd_author_instructions_journals_july-2025.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "634": {
+  "mots_max": 12000,
+  "resume_mots": 150,
+  "apc": "570 EUR",
+  "systeme_soumission": "OJS (site de la revue)",
+  "suggestion_evaluateurs": "possible",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://inzeko.ktu.lt/index.php/EE/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "717": {
+  "mots_max": 8000,
+  "references": "APA",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique ou américain (cohérent)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://journals.open.tudelft.nl/ejtir/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "600": {
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "Chicago",
+  "evaluation": "simple anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Manager",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.degruyterbrill.com/publication/journal_key/ECON/downloadAsset/ECON_ECON_Instruction%20for%20Authors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "740": {
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://christianeconomists.org/faith-economics/instructions/",
+  "verifie_le": "2026-12-24"
+ },
+ "778": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www4.gsid.nagoya-u.ac.jp/_wp/wp-content/uploads/2026/03/Forum_rule-en_20260204.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "843": {
+  "mots_max": 12000,
+  "resume_mots": 100,
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "page": "https://hei.scholasticahq.com/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "847": {
+  "pages_max": 40,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "lettre_accompagnement": "obligatoire",
+  "page": "https://www.hit-u.ac.jp/eng/about/publications/hitotsubashijournal/file/instructions_hje_rev202409.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "869": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "references": "IEEE",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "orcid": "obligatoire",
+  "page": "https://procomm.ieee.org/wp-content/uploads/2021/01/Author-Guidelines-for-Research-Articles-2021.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "946": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "ScholarOne",
+  "anglais": "britannique",
+  "page": "https://cdn.shopify.com/s/files/1/0791/4263/files/IDPR_Guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1269": {
+  "mots_max": 8000,
+  "resume_mots": 80,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://www.ppesydney.net/jape-submission-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "1402": {
+  "mots_max": 8000,
+  "codes_jel": "demandés ou mentionnés",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://journals.savba.sk/index.php/ekonomickycasopis/Guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1122": {
+  "resume_mots": 150,
+  "references": "APA",
+  "lettre_accompagnement": "obligatoire",
+  "page": "https://ijsp-online.com/manuscript/guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "691": {
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://e-journalnuovo.liuc.it/index.php/ejce/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "552": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "donnees": "déclaration de disponibilité",
+  "anglais": "américain",
+  "modele_acces": "libre accès complet",
+  "page": "https://economia.lse.ac.uk/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "558": {
+  "mots_max": 7000,
+  "resume_mots": 200,
+  "mots_cles": "6-8",
+  "systeme_soumission": "par courriel",
+  "page": "https://www.epw.in/notes-contributors.html",
+  "verifie_le": "2026-12-24"
+ },
+ "573": {
+  "pages_max": 35,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://www.eltrimestreeconomico.com.mx/index.php/te/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "540": {
+  "mots_max": 12000,
+  "resume_mots": 200,
+  "mots_cles": "10",
+  "evaluation": "double anonyme sur option",
+  "systeme_soumission": "par courriel",
+  "page": "https://assets.contenthub.wolterskluwer.com/api/public/content/d0eea6274faa4f5daf9bb7593fc7dba7",
+  "verifie_le": "2026-12-24"
+ }
+}

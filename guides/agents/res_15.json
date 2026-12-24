@@ -1,0 +1,158 @@
+{
+ "88": {
+  "pages_max": 40,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 6",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "800 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "par courriel",
+  "suggestion_evaluateurs": "possible",
+  "page": "https://www.aims-international.org/aimsijm/infotoauthors.asp",
+  "verifie_le": "2026-12-24"
+ },
+ "96": {
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://amu.ac.in/miscellaneous/the-aligarh-journal-of-statistics/submission",
+  "verifie_le": "2026-12-24"
+ },
+ "120": {
+  "mots_max": 2500,
+  "pages_max": 12,
+  "resume_mots": 125,
+  "mots_cles": "3-5",
+  "systeme_soumission": "Editorial Manager",
+  "orcid": "mentionné",
+  "page": "https://wmpllc.org/ojs/index.php/ajrt/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "179": {
+  "mots_max": 10000,
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://www.spuvvn.edu/publication/arthvikas/New-Revised-instructions-to-Contributors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "181": {
+  "mots_max": 8000,
+  "pages_max": 20,
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://journals.itb.ac.id/index.php/ajht/guide",
+  "verifie_le": "2026-12-24"
+ },
+ "186": {
+  "mots_max": 3000,
+  "resume_mots": 300,
+  "resume_structure": "obligatoire",
+  "mots_cles": "3-7",
+  "references": "Vancouver",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "lettre_accompagnement": "obligatoire",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://journal.achsm.org.au/index.php/achsm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "200": {
+  "mots_max": 6000,
+  "resume_mots": 240,
+  "mots_cles": "5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "anglais": "britannique",
+  "page": "https://fslmjournals.taylors.edu.my/wp-content/uploads/APJIHT-Submission-Guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "204": {
+  "mots_max": 12000,
+  "resume_mots": 150,
+  "anglais": "britannique",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ibfd.org/sites/default/files/2025-07/ibfd_author_instructions_journals_july-2025.pdf",
+  "verifie_le": "2026-12-24",
+  "references": "Chicago"
+ },
+ "205": {
+  "mots_max": 8000,
+  "resume_mots": 300,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "anglais": "britannique",
+  "page": "https://ejournal.usm.my/aamj/submit",
+  "verifie_le": "2026-12-24"
+ },
+ "206": {
+  "mots_max": 7500,
+  "resume_mots": 150,
+  "mots_cles": "jusqu'à 6",
+  "references": "APA",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "page": "https://ejournal.usm.my/aamjaf/submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "218": {
+  "mots_max": 8000,
+  "resume_mots": 300,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "anglais": "américain",
+  "page": "https://ajad.searca.org/guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "219": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "resume_structure": "obligatoire",
+  "mots_cles": "jusqu'à 8",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "apc": "250 USD",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "anglais": "britannique",
+  "page": "https://ajba.um.edu.my/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "238": {
+  "pages_max": 20,
+  "references": "Harvard",
+  "codes_jel": "demandés ou mentionnés",
+  "systeme_soumission": "par courriel",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://auditfinanciar.cafr.ro/?p=483",
+  "verifie_le": "2026-12-24"
+ },
+ "241": {
+  "references": "style libre à la soumission",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://agrifood.info/Author%27s_Guide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "281": {
+  "pages_max": 30,
+  "resume_mots": 150,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://zarss-bibm.s3-ap-southeast-1.amazonaws.com/bibm_org/publications/publication_attachment/JAgvTavO9RhGW57zxh55DGfb6ezPJ4fk4QCUV1BM.pdf",
+  "verifie_le": "2026-12-24"
+ }
+}

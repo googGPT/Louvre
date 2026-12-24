@@ -1,0 +1,165 @@
+{
+ "1200": {
+  "resume_mots": 200,
+  "mots_cles": "5-10",
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "100 USD",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "lettre_accompagnement": "mentionnée",
+  "page": "https://isea.icseard.uns.ac.id/index.php/isea/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1203": {
+  "resume_mots": 120,
+  "mots_cles": "5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page": "https://iupindia.in/author-guidelines.asp",
+  "verifie_le": "2026-12-24"
+ },
+ "1204": {
+  "resume_mots": 120,
+  "mots_cles": "5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page": "https://iupindia.in/author-guidelines.asp",
+  "verifie_le": "2026-12-24"
+ },
+ "1217": {
+  "mots_max": 2000,
+  "systeme_soumission": "par courriel",
+  "page": "https://www.journalofaccountancy.com/info/author-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "1220": {
+  "mots_max": 5000,
+  "resume_mots": 200,
+  "mots_cles": "6-8",
+  "references": "APA",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "anglais": "américain",
+  "page": "https://publishing.globalcsrc.org/jafee/author-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "1228": {
+  "mots_max": 13000,
+  "resume_mots": 200,
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "100 USD",
+  "apc": "250 USD",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://jar.acct.nccu.edu.tw/userdata/upload/Journal%20of%20Accounting%20Review%20Submission%20Guidelines%202022.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1229": {
+  "mots_max": 7000,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://jurnal.unpad.ac.id/jaab/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1237": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "frais_soumission": "50 USD, non remboursables",
+  "systeme_soumission": "Editorial Manager",
+  "page_titre_separee": "oui",
+  "anglais": "américain",
+  "page": "https://www.psupress.org/Journals/SubmissionGuidelines/AfricanDevelopment.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1291": {
+  "mots_cles": "3-7",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "anglais": "américain",
+  "page": "https://www.businesschemistry.org/for-authors/submission-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "1303": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "mots_cles": "3-5",
+  "references": "APA",
+  "systeme_soumission": "par courriel",
+  "lettre_accompagnement": "obligatoire",
+  "page_titre_separee": "oui",
+  "page": "https://maco.jfn.ac.lk/jbs/author-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "1304": {
+  "mots_max": 5000,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "page": "https://informaticsjournals.co.in/index.php/jbt/ia",
+  "verifie_le": "2026-12-24"
+ },
+ "1310": {
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://betasfc.ecu.edu/index.php/sfcrjcs/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1316": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://openjournals.library.sydney.edu.au/JCTP/about",
+  "verifie_le": "2026-12-24"
+ },
+ "1319": {
+  "resume_mots": 200,
+  "references": "APA",
+  "systeme_soumission": "par courriel",
+  "page": "https://www.ukscs.coop/pages/submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1320": {
+  "mots_max": 7000,
+  "resume_mots": 250,
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://publishingindia.com/journal/jcar/author-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1325": {
+  "mots_max": 8000,
+  "resume_mots": 300,
+  "references": "APA",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://openjournals.uwaterloo.ca/index.php/JoCI/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1327": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "mots_cles": "4-6",
+  "references": "APA",
+  "suggestion_evaluateurs": "obligatoire",
+  "modele_acces": "abonnement",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journals.lib.unb.ca/index.php/JCIM/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1343": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://jcsdcb.com/index.php/JCSDCB/about",
+  "verifie_le": "2026-12-24"
+ }
+}

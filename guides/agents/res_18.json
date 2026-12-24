@@ -1,0 +1,165 @@
+{
+ "794": {
+  "resume_mots": 250,
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "orcid": "mentionné",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://www.tib-op.org/ojs/index.php/gjae/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "810": {
+  "pages_max": 25,
+  "resume_mots": 200,
+  "references": "auteur-date (règles de la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://gnpje.sgh.waw.pl/Submission-Guidelines,4275.html",
+  "verifie_le": "2026-12-24"
+ },
+ "830": {
+  "apc": "2790 USD",
+  "modele_acces": "libre accès complet",
+  "evaluation": "double anonyme",
+  "page": "https://healtheconomicsreview.biomedcentral.com/about",
+  "verifie_le": "2026-12-24"
+ },
+ "841": {
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://www.historicalmaterialism.org/guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "844": {
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://static.francoangeli.it/fa-contenuti/riviste/nr/spe-norme_en.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "863": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "resume_structure": "obligatoire",
+  "references": "Vancouver",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://journals.sagepub.com/author-instructions/hsy",
+  "verifie_le": "2026-12-24"
+ },
+ "875": {
+  "resume_mots": 150,
+  "mots_cles": "3-6",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page_titre_separee": "oui",
+  "page": "https://prodcm.imanet.org/-/media/IMA/Files/Home/About-IMA/IECJ/IECJ-Guidelines-Final-6-2026.ashx",
+  "verifie_le": "2026-12-24"
+ },
+ "882": {
+  "resume_mots": 500,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://indianjournalofeconomics.com/instruction_authors.htm",
+  "verifie_le": "2026-12-24"
+ },
+ "884": {
+  "systeme_soumission": "par courriel",
+  "modele_acces": "abonnement",
+  "page": "https://publishingindia.com/journal/ijir/author-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "886": {
+  "mots_max": 6000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://indianjournalofentrepreneurship.com/index.php/ijom/gfa",
+  "verifie_le": "2026-12-24"
+ },
+ "888": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://e-journal.trisakti.ac.id/index.php/imar/about",
+  "verifie_le": "2026-12-24"
+ },
+ "937": {
+  "mots_max": 9000,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "lettre_accompagnement": "mentionnée",
+  "page": "https://ijms.ut.ac.ir/journal/authors.note",
+  "verifie_le": "2026-12-24"
+ },
+ "965": {
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "apc": "100 EUR",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://ijbesar.ihu.gr/guidelines.php",
+  "verifie_le": "2026-12-24"
+ },
+ "968": {
+  "systeme_soumission": "Editorial Manager",
+  "orcid": "obligatoire",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://scholarworks.waldenu.edu/ijamt/styleguide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "972": {
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "references": "Vancouver",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "latex": "modèle ou consignes LaTeX",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.fujipress.jp/main/wp-content/themes/Fujipress/IJAT/pdf/ijat_ITA.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1008": {
+  "resume_mots": 200,
+  "mots_cles": "2-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "590 USD",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.econjournals.com/index.php/ijefi/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1020": {
+  "resume_mots": 200,
+  "mots_cles": "2-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "590 USD",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.econjournals.com/index.php/ijeep/about/submissions",
+  "verifie_le": "2026-12-24"
+ }
+}

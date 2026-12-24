@@ -1,0 +1,310 @@
+{
+ "1982": {
+  "mots_max": 13000,
+  "resume_mots": 150,
+  "mots_cles": "4-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "50 EUR",
+  "modele_acces": "libre accès complet",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://sites.uwasa.fi/mfjuva/author-guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "2125": {
+  "resume_mots": 250,
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "par courriel",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://plutojournals.com/wp-content/uploads/Prometheus-Guidelines-for-Contributors2022.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2140": {
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "Editorial Express",
+  "anglais": "américain",
+  "page": "https://www.mohrsiebeck.com/en/journal/finanzarchiv-fa/submissions/",
+  "verifie_le": "2026-12-24"
+ },
+ "2168": {
+  "pages_max": 40,
+  "resume_mots": 150,
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "page": "https://www.creighton.edu/business/community-connection/qjfa/submission-manuscripts",
+  "verifie_le": "2026-12-24"
+ },
+ "2224": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://openjournals.uwaterloo.ca/index.php/rofea/about",
+  "verifie_le": "2026-12-24"
+ },
+ "2282": {
+  "mots_max": 10000,
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.scienceandsociety.com/contributor.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2296": {
+  "pages_max": 32,
+  "resume_mots": 300,
+  "mots_cles": "3-5",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "apc": "3000 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "lettre_accompagnement": "mentionnée",
+  "suggestion_evaluateurs": "mentionnée",
+  "page_titre_separee": "oui",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://pubsonline.informs.org/page/serv/submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "2351": {
+  "mots_max": 12000,
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "orcid": "obligatoire",
+  "donnees": "politique de données",
+  "page": "https://revistas.um.es/rcsar/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2500": {
+  "mots_max": 6000,
+  "resume_mots": 250,
+  "mots_cles": "6",
+  "evaluation": "double anonyme",
+  "page_titre_separee": "oui",
+  "page": "https://ubplj.org/index.php/jgbe/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2508": {
+  "evaluation": "double anonyme",
+  "modele_acces": "abonnement",
+  "page": "https://ubplj.org/index.php/jpm/about",
+  "verifie_le": "2026-12-24"
+ },
+ "2515": {
+  "resume_mots": 160,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://iij.journals.publicknowledgeproject.org/index.php/jwm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2568": {
+  "mots_max": 6000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "preprints": "politique mentionnée",
+  "page": "https://iztzg.hr/en/journal-tourism/guide-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2642": {
+  "mots_max": 22000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "anglais": "britannique",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ibfd.org/sites/default/files/2025-07/ibfd_author_instructions_journals_july-2025.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "13": {
+  "evaluation": "triple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://revistas.usp.br/rcf/en/about",
+  "verifie_le": "2026-12-24"
+ },
+ "235": {
+  "resume_mots": 150,
+  "mots_cles": "4",
+  "evaluation": "double anonyme",
+  "frais_soumission": "oui (montant à vérifier)",
+  "systeme_soumission": "Editorial Manager",
+  "page_titre_separee": "oui",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://aaahq.org/Research/Journals/The-ATA-Journal-of-Legal-Tax-Research/Editorial-Policy",
+  "verifie_le": "2026-12-24"
+ },
+ "310": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://www.magonlinelibrary.com/page/bjhc/about",
+  "verifie_le": "2026-12-24"
+ },
+ "481": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://ojs.duncker-humblot.de/ojs/index.php/ccm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "550": {
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://revistas.pucp.edu.pe/index.php/economia/normas_autores",
+  "verifie_le": "2026-12-24"
+ },
+ "555": {
+  "resume_mots": 200,
+  "mots_cles": "5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Manager",
+  "page_titre_separee": "oui",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ebrjournal.net/home/author_guidelines.html",
+  "verifie_le": "2026-12-24"
+ },
+ "601": {
+  "resume_mots": 200,
+  "mots_cles": "3-10",
+  "resume_graphique": "optionnel",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "mentionnée",
+  "orcid": "mentionné",
+  "credit": "déclaration CRediT",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.mdpi.com/journal/economies/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "1221": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "mots_cles": "4-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://jamis.ase.ro/?p=39",
+  "verifie_le": "2026-12-24"
+ },
+ "1374": {
+  "mots_max": 10000,
+  "resume_mots": 100,
+  "mots_cles": "4-6",
+  "codes_jel": "demandés ou mentionnés",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "possible",
+  "orcid": "mentionné",
+  "credit": "déclaration CRediT",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.imrpress.com/journal/jeems/page/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "1534": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "mots_cles": "5",
+  "codes_jel": "demandés ou mentionnés",
+  "page_titre_separee": "oui",
+  "page": "https://innovations.cairn.info/?p=368",
+  "verifie_le": "2026-12-24"
+ },
+ "1650": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "Editorial Express",
+  "page": "https://www.risk.net/static/risk-journals-submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1194": {
+  "pages_max": 40,
+  "resume_mots": 150,
+  "mots_cles": "3-6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://sciendo-parsed-data-feed.s3.eu-central-1.amazonaws.com/IJM/Instructions_for_Authors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1212": {
+  "mots_max": 7500,
+  "resume_mots": 150,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://mmaglobal.org/_files/ugd/a41a45_b4b82cc755f948efb00e985c4a4ee449.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1911": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://cmaaustralia.edu.au/publications/maf/",
+  "verifie_le": "2026-12-24"
+ },
+ "1989": {
+  "mots_cles": "6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "lettre_accompagnement": "obligatoire",
+  "donnees": "politique de données",
+  "page": "https://ncmr.lps.library.cmu.edu/submissions/",
+  "verifie_le": "2026-12-24"
+ },
+ "2073": {
+  "mots_max": 9000,
+  "resume_mots": 150,
+  "mots_cles": "5",
+  "references": "APA",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://ojsull.webs.ull.es/index.php/Revista/about/submissions",
+  "verifie_le": "2026-12-24"
+ }
+}

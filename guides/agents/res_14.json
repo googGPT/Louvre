@@ -1,0 +1,193 @@
+{
+ "2272": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://rbr.business.rutgers.edu/about-us",
+  "verifie_le": "2026-12-24"
+ },
+ "2341": {
+  "resume_mots": 300,
+  "evaluation": "double anonyme",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.journals.ac.za/sasj/libraryFiles/downloadPublic/295",
+  "verifie_le": "2026-12-24"
+ },
+ "2361": {
+  "pages_max": 25,
+  "resume_mots": 150,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://journals.humankinetics.com/view/journals/tsp/tsp-overview.xml",
+  "verifie_le": "2026-12-24"
+ },
+ "2369": {
+  "mots_max": 6000,
+  "systeme_soumission": "par courriel",
+  "page": "https://ssir.org/about/submission_guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "2384": {
+  "mots_max": 10000,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "orcid": "mentionné",
+  "page": "https://iase-web.org/ojs/SERJ/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2427": {
+  "mots_max": 8000,
+  "systeme_soumission": "par courriel",
+  "page": "https://www.taxinstitute.com.au/resources/journals/tax-specialist",
+  "verifie_le": "2026-12-24"
+ },
+ "2513": {
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://jtar.org/index.php/JTAR/guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "2549": {
+  "mots_max": 3500,
+  "references": "Vancouver",
+  "evaluation": "simple anonyme",
+  "apc": "3410 GBP",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "donnees": "déclaration de disponibilité",
+  "preprints": "politique mentionnée",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://tobaccocontrol-frontend.bmj.com/pages/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2586": {
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "references": "Chicago",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "Editorial Manager",
+  "latex": "modèle ou consignes LaTeX",
+  "orcid": "mentionné",
+  "page": "https://trb.secure-platform.com/a/page/trrjournal/forauthors",
+  "verifie_le": "2026-12-24"
+ },
+ "2604": {
+  "mots_max": 6000,
+  "resume_mots": 250,
+  "mots_cles": "3-6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://oasis.library.unlv.edu/grrj/policies.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2636": {
+  "mots_max": 8000,
+  "mots_cles": "4-10",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://world-economics-journal.com/Information/Submission-Guidelines/",
+  "verifie_le": "2026-12-24"
+ },
+ "39": {
+  "resume_mots": 250,
+  "mots_cles": "4-6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page": "https://acta.ef.jcu.cz/artkey/inf-990000-0400_Submissions.php",
+  "verifie_le": "2026-12-24"
+ },
+ "38": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://hrcak.srce.hr/actaturistica",
+  "verifie_le": "2026-12-24"
+ },
+ "40": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "references": "Harvard",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://alarj.alarassociation.org/index.php/alarj/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "47": {
+  "resume_mots": 200,
+  "mots_cles": "3-10",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "mentionnée",
+  "orcid": "mentionné",
+  "credit": "déclaration CRediT",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.mdpi.com/journal/admsci/instructions",
+  "verifie_le": "2026-12-24"
+ },
+ "49": {
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://pphmjopenaccess.com/aas/aboutthejournal",
+  "verifie_le": "2026-12-24"
+ },
+ "67": {
+  "resume_mots": 200,
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "page_titre_separee": "oui",
+  "anglais": "britannique",
+  "systeme_soumission": "par courriel",
+  "page": "https://journals.codesria.org/index.php/ad/guideforauthors",
+  "verifie_le": "2026-12-24"
+ },
+ "69": {
+  "resume_mots": 200,
+  "references": "Chicago",
+  "anglais": "américain",
+  "systeme_soumission": "par courriel",
+  "page": "https://uwpress.wisc.edu/journals/pdfs/AEH_Guidelines.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "75": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://ajol.info/index.php/aref/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "84": {
+  "mots_max": 7000,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 6",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://epubs.icar.org.in/index.php/AERR/AuthorGuidelines",
+  "verifie_le": "2026-12-24"
+ }
+}

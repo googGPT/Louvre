@@ -1,0 +1,242 @@
+{
+ "1331": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "references": "APA",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "Editorial Express",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "américain",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.risk.net/static/risk-journals-submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1356": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "4-6",
+  "references": "APA",
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "Editorial Express",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "américain",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.risk.net/static/risk-journals-submission-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "1535": {
+  "evaluation": "double anonyme",
+  "highlights": "obligatoire",
+  "orcid": "obligatoire",
+  "credit": "déclaration CRediT",
+  "page_titre_separee": "oui",
+  "page": "https://journalsojs3.fe.up.pt/index.php/jim/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1553": {
+  "mots_max": 12000,
+  "resume_mots": 150,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://www.neilsonjournals.com/JIBE/jibesubmit.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1616": {
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "2700 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "ia": "déclaration d'usage de l'IA générative",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.iamsr.org/journal/information-for-authors/",
+  "verifie_le": "2026-12-24"
+ },
+ "1655": {
+  "resume_mots": 150,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://www.neilsonjournals.com/JOBE/jobesubmit.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2656": {
+  "mots_max": 15000,
+  "systeme_soumission": "ScholarOne",
+  "suggestion_evaluateurs": "obligatoire",
+  "page": "https://www.asist.org/arist/",
+  "verifie_le": "2026-12-24"
+ },
+ "2662": {
+  "systeme_soumission": "Research Exchange",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.bera.ac.uk/?p=326",
+  "verifie_le": "2026-12-24"
+ },
+ "2668": {
+  "pages_max": 10,
+  "systeme_soumission": "ScholarOne",
+  "suggestion_evaluateurs": "possible",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://cacm.acm.org/author-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "2677": {
+  "mots_max": 7000,
+  "resume_mots": 200,
+  "mots_cles": "5-8",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "obligatoire",
+  "donnees": "déclaration de disponibilité",
+  "preprints": "politique mentionnée",
+  "page": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag",
+  "verifie_le": "2026-12-24"
+ },
+ "2693": {
+  "pages_max": 12,
+  "resume_mots": 250,
+  "mots_cles": "3-4",
+  "references": "IEEE",
+  "evaluation": "simple anonyme",
+  "apc": "2345 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.ieeesmc.org/wp-content/uploads/2023/02/TSMC-Systems-WEB-Information-For-Authors-February-2023.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2694": {
+  "pages_max": 14,
+  "resume_mots": 250,
+  "mots_cles": "3-4",
+  "references": "IEEE",
+  "evaluation": "double anonyme",
+  "apc": "2495 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "lettre_accompagnement": "mentionnée",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://ieeesmc.org/publications/transactions-on-cybernetics/information-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2695": {
+  "pages_max": 15,
+  "resume_mots": 200,
+  "mots_cles": "2-5",
+  "evaluation": "double anonyme",
+  "apc": "2495 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "orcid": "obligatoire",
+  "latex": "modèle ou consignes LaTeX",
+  "ia": "déclaration d'usage de l'IA générative",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://cis.ieee.org/publications/t-evolutionary-computation/tevc-information-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1494": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "resume_structure": "obligatoire",
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://dukeupress.edu/journal-of-health-politics-policy-and-law",
+  "verifie_le": "2026-12-24"
+ },
+ "2046": {
+  "mots_max": 11000,
+  "resume_mots": 300,
+  "mots_cles": "3-10",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "1000 USD",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://journals.sagepub.com/author-instructions/OTT",
+  "verifie_le": "2026-12-24"
+ },
+ "2725": {
+  "resume_mots": 150,
+  "systeme_soumission": "par courriel",
+  "modele_acces": "libre accès complet",
+  "page": "https://diamondirelandpress.ie/index.php/ire/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "715": {
+  "mots_max": 20000,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique",
+  "page": "https://ejtr.vumk.eu/index.php/about/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1145": {
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "mots_cles": "5-6",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "page": "https://ijte.scholasticahq.com/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2661": {
+  "mots_max": 4000,
+  "resume_mots": 300,
+  "resume_structure": "obligatoire",
+  "evaluation": "triple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "4080 GBP",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "donnees": "déclaration de disponibilité",
+  "preprints": "politique mentionnée",
+  "page": "https://qualitysafety-frontend.bmj.com/pages/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2663": {
+  "mots_max": 3000,
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "references": "Vancouver",
+  "modele_acces": "libre accès complet",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "page": "https://www.who.int/publications/journals/bulletin/contributors/guidelines-for-contributors",
+  "verifie_le": "2026-12-24"
+ },
+ "2683": {
+  "references": "auteur-date (règles de la revue)",
+  "page_titre_separee": "oui",
+  "page": "https://www.annales.org/AdM-Consignes-aux-auteurs-RI-RE-GC.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2654": {
+  "mots_max": 3000,
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.ajmc.com/about/ajmc/info-authors/manuscripts/manu-cat/original-research",
+  "verifie_le": "2026-12-24"
+ }
+}

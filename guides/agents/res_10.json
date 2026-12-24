@@ -1,0 +1,105 @@
+{
+ "431": {
+  "mots_max": 12000,
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://jcp.gc.cuny.edu/submission/",
+  "verifie_le": "2026-12-24"
+ },
+ "516": {
+  "resume_mots": 250,
+  "resume_structure": "mentionné",
+  "mots_cles": "jusqu'à 10",
+  "references": "auteur-date (règles de la revue)",
+  "modele_acces": "libre accès complet",
+  "lettre_accompagnement": "mentionnée",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique ou américain (cohérent)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.demographic-research.org/Authors/SubmissionGuidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "609": {
+  "resume_mots": 100,
+  "references": "Harvard",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.unsw.edu.au/business/our-research/research-environment/ejournal-of-tax-research",
+  "verifie_le": "2026-12-24"
+ },
+ "709": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "references": "Harvard",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "lettre_accompagnement": "mentionnée",
+  "orcid": "obligatoire",
+  "donnees": "déclaration de disponibilité",
+  "ia": "déclaration d'usage de l'IA générative",
+  "preprints": "politique mentionnée",
+  "anglais": "britannique ou américain (cohérent)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.cambridge.org/core/journals/european-journal-of-political-research/information/author-instructions/preparing-your-materials",
+  "verifie_le": "2026-12-24"
+ },
+ "868": {
+  "pages_max": 10,
+  "resume_mots": 250,
+  "evaluation": "simple anonyme",
+  "apc": "2495 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "latex": "modèle ou consignes LaTeX",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://ieee-itss.org/pub/t-its/",
+  "verifie_le": "2026-12-24"
+ },
+ "1765": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.jstatsoft.org/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1873": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "systeme_soumission": "par courriel",
+  "page": "https://www.labourhistory.org.au/journal/contribute/",
+  "verifie_le": "2026-12-24"
+ },
+ "2289": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "mots_cles": "5-6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique ou américain (cohérent)",
+  "page": "https://www.prio.org/journals/securitydialogue/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2299": {
+  "pages_max": 20,
+  "lettre_accompagnement": "mentionnée",
+  "page": "https://epubs.siam.org/journal/siap/editorial-policy",
+  "verifie_le": "2026-12-24"
+ },
+ "2336": {
+  "mots_max": 8000,
+  "resume_mots": 125,
+  "references": "APA",
+  "systeme_soumission": "ScholarOne",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://nasss.org/?p=6112",
+  "verifie_le": "2026-12-24"
+ }
+}
