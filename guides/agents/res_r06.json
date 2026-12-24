@@ -1,0 +1,40 @@
+{
+ "1872": {
+  "mots_max": 10000,
+  "anglais": "britannique",
+  "systeme_soumission": "ScholarOne",
+  "page": "https://sslh.org.uk/wp-content/uploads/2020/10/lhr-guide-for-contributors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2234": {
+  "resume_mots": 250,
+  "mots_cles": "4-8",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page_titre_separee": "oui",
+  "orcid": "mentionné",
+  "systeme_soumission": "OJS (site de la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://fra.st/rfm/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "2412": {
+  "mots_max": 3500,
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.scmr.com/site/contributing-to-supply-chain-management-review",
+  "verifie_le": "2026-12-24"
+ },
+ "49": {
+  "resume_mots": 250,
+  "mots_cles": "3-6",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://pphmjopenaccess.com/index.php/aas/for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2475": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "http://www.ijdar.org/aims-and-scope",
+  "verifie_le": "2026-12-24"
+ }
+}

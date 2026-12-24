@@ -1,0 +1,60 @@
+{
+ "2886": {
+  "pages_max": 20,
+  "resume_mots": 100,
+  "mots_cles": "jusqu'à 5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://bancaforte.it/en/publishing-in-bancaria",
+  "verifie_le": "2026-12-24"
+ },
+ "3048": {
+  "apc": "1950 EUR",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "Editorial Manager",
+  "donnees": "politique de données",
+  "page": "https://www.hogrefe.com/eu/journal/european-journal-of-psychology-open",
+  "verifie_le": "2026-12-24"
+ },
+ "3049": {
+  "modele_acces": "hybride (libre accès optionnel)",
+  "systeme_soumission": "Editorial Manager",
+  "page": "https://www.hogrefe.com/uk/journal/european-psychologist",
+  "verifie_le": "2026-12-24"
+ },
+ "2896": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "donnees": "politique de données",
+  "page": "https://jii.iijournals.com/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "3036": {
+  "modele_acces": "libre accès complet",
+  "donnees": "politique de données",
+  "page": "http://www.collabra.org/",
+  "verifie_le": "2026-12-24"
+ },
+ "3084": {
+  "resume_mots": 100,
+  "references": "APA",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://nationalrehab.org/journal-of-rehabilitation",
+  "verifie_le": "2026-12-24"
+ },
+ "3157": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://srch.ranepa.ru/",
+  "verifie_le": "2026-12-24"
+ },
+ "3164": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://ccsenet.org/journal/index.php/res",
+  "verifie_le": "2026-12-24"
+ }
+}
