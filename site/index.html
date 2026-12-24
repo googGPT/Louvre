@@ -541,7 +541,7 @@ footer a{color:var(--muted)}
 <script>
 "use strict";
 /* ---------------- état global ---------------- */
-let DATA = null, J = [], META = {}, CORPUS = null;
+let DATA = null, J = [], META = {}, CORPUS = null, GUIDES = {};
 let shown = 50, favs = new Set(), notes = {}, imported = [];
 /* Identifiant stable d'une revue (ne change pas quand les données sont reconstruites) */
 let IDX = new Map();
@@ -667,6 +667,17 @@ function finderFor(j){
   if (p.includes("taylor") || p.includes("routledge")) return "https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/";
   return null;
 }
+const GLAB = [["mots_max","Longueur maximale (mots)"],["pages_max","Longueur maximale (pages)"],["autres_formats","Autres formats"],["resume_mots","Résumé (mots max.)"],["resume_structure","Résumé structuré"],["mots_cles","Mots-clés"],["codes_jel","Codes JEL"],["highlights","Highlights"],["resume_graphique","Résumé graphique"],["references","Style de références"],["evaluation","Évaluation"],["frais_soumission","Frais de soumission"],["apc","APC (libre accès)"],["modele_acces","Modèle d'accès"],["d1","1re décision (jours)"],["d2","Décision après évaluation (jours)"],["d3","Soumission → acceptation (jours)"],["d4","Acceptation → en ligne (jours)"],["taux_acceptation","Taux d'acceptation"],["systeme_soumission","Système de soumission"],["lettre_accompagnement","Lettre d'accompagnement"],["suggestion_evaluateurs","Suggestion d'évaluateurs"],["page_titre_separee","Page de titre séparée"],["orcid","ORCID"],["credit","Contributions des auteurs"],["donnees","Données"],["ia","IA générative"],["preprints","Prépublications"],["anglais","Anglais"],["latex","LaTeX"],["frais_couleur_ou_pages","Frais de couleur ou de pages"],["appels_a_contributions","Appels à contributions"]];
+function guideHTML(i){
+  const g = GUIDES[i]; if (!g) return "";
+  const dj = g.delais_jours || {}, DK = {d1:"premiere_decision_j", d2:"decision_apres_revue_j", d3:"acceptation_j", d4:"publication_en_ligne_j"};
+  const val = k => DK[k] ? dj[DK[k]] : Array.isArray(g[k]) ? g[k].join(" ; ") : g[k];
+  const rows = GLAB.map(([k,l]) => { const v = val(k); return v==null||v==="" ? "" : `<div class="kv"><span>${l}</span><b>${esc(String(v))}</b></div>`; }).join("");
+  return `<div class="panel" style="padding:12px"><b>Guide aux auteurs : l'essentiel</b>
+    <p class="note" style="margin:4px 0 8px">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
+    <div class="grid2">${rows}</div>
+    ${g.page?`<p class="note" style="margin:8px 0 0"><a href="${esc(g.page)}" target="_blank" rel="noopener">Ouvrir le guide officiel</a></p>`:""}</div>`;
+}
 function openCard(i){
   const j = J[i]; if (!j) return;
   const kv = (l,v) => v==null||v===""?"":`<div class="kv"><span>${l}</span><b>${v}</b></div>`;
@@ -695,13 +706,14 @@ function openCard(i){
       ${kv("Ancien nom", esc(j.fo||""))}
       ${kv("ISSN", j.is ? `<span class="mono">${esc(j.is.join(" / "))}</span>` : "")}
       ${kv("Société savante", esc((j.soc||[]).join(" ; ")))}
-      ${kv("Frais de soumission", j.fee==null ? "Inconnus (voir les instructions aux auteurs)" : j.fee===0 ? "Aucun" : `${j.fee} $`)}
+      ${kv("Frais de soumission", j.fee==null ? "Inconnus (voir les instructions aux auteurs)" : (j.fee===0 ? "Aucun" : `${j.fee} $`) + (j.feeg ? " (guide aux auteurs)" : ""))}
       ${kv("Articles depuis 2021", j.n21!=null ? j.n21.toLocaleString("fr-FR") : "")}
       ${kv("Croissance du volume (3 ans)", j.gr!=null ? (j.gr>0?"+":"")+j.gr+" %" : "")}
       ${kv("Articles en accès ouvert", j.oap!=null ? j.oap+" %" : "")}
       ${kv("Articles avec un auteur en France", j.frp!=null ? j.frp.toLocaleString("fr-FR")+" %" : (j.n21!=null && j.n21<20 ? "Trop peu d'articles pour calculer" : ""))}
       ${kv("Articles rétractés (total)", j.ret ? j.ret : (j.oaid ? "0" : ""))}
     </div>
+    ${guideHTML(i)}
     ${j.feed||j.feeu?`<p class="note" style="margin:0"><span>Frais :</span> <span>${esc(j.feed||"")}</span> ${j.feeu?`<a href="${esc(j.feeu)}" target="_blank" rel="noopener">Source</a>`:""} · ${j.fees==="officiel"?"page officielle consultée en novembre 2026":"compilation publique consultée en avril 2026, à vérifier avant de soumettre"}</p>`:""}
     ${j.ctry&&j.ctry.length?`<div><b>Pays des auteurs</b> <span class="note">(part des ${j.n21.toLocaleString("fr-FR")} articles 2021+ avec au moins un auteur du pays)</span><div class="badges" style="margin-top:6px">${j.ctry.map(c=>`<span class="b">${esc(c[0])} ${c[1]} %</span>`).join("")}</div></div>`:""}
     <div class="panel" style="padding:12px"><b>Délais et taux publiés par la revue</b>
@@ -1189,6 +1201,11 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   try { DATA = await (await fetch("data/journaux.json")).json(); }
   catch(e){ $("#stamp").textContent = "données introuvables : rechargez la page"; return; }
   J = DATA.J; META = DATA.meta;
+  /* Fiches « guide aux auteurs » (faits extraits des pages officielles des éditeurs, décembre 2026) */
+  try { GUIDES = await (await fetch("data/guides.json")).json(); } catch(e){ GUIDES = {}; }
+  for (const [k,g] of Object.entries(GUIDES)) { const j = J[+k]; if (!j || j.fee != null) continue;
+    const m = /^(\d+) USD/.exec(g.frais_soumission||""); if (m) { j.fee = +m[1]; j.feeg = 1; }
+    else if (/^aucun \(indiqué/.test(g.frais_soumission||"")) { j.fee = 0; j.feeg = 1; } }
   IDX = new Map(J.map((j, i) => [KEY(i), i]));
   for (const j of J) j._p = prestige(j);
   stamp();
