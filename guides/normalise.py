@@ -22,7 +22,7 @@ def fiche(rec):
     g, ins = rec.get('g', {}), rec.get('ins', {}) or {}
     f = {}
     # Longueur : plus grand nombre de mots cité pour un article (hors résumé), et types d'articles
-    longs = [s for s in g.get('longueur', []) + g.get('types_articles', []) if 'abstract' not in s.lower()]
+    longs = [s for s in g.get('longueur', []) + g.get('types_articles', []) if 'abstract' not in s.lower() and not re.search(r'book review|short (paper|article|communication)|comments?\b|letters?\b|brief report|research note|appendix|forum', s, re.I)]
     cands = []
     for s in longs:
         for m in re.finditer(NUM + r'\s*(?:-|–|to)?\s*(?:' + NUM + r')?\s*words', s, re.I):
@@ -31,7 +31,7 @@ def fiche(rec):
                     v = num(x)
                     if 1000 <= v <= 25000: cands.append(v)
     if cands: f['mots_max'] = max(cands)
-    pg = [int(m.group(1) or m.group(2)) for x in g.get('longueur', []) + g.get('mise_en_forme', []) for m in [re.search(r'(?:exceed|up to|maximum of|no more than|limited to|less than|equivalent to|length is)\s*(\d{2})\s*(?:double-spaced\s*)?(?:typewritten\s*)?pages|\b(\d{2}) pages max', x, re.I)] if m]
+    pg = [int(m.group(1) or m.group(2)) for x in g.get('longueur', []) + g.get('mise_en_forme', []) if not re.search(r'appendix|comments?\b|short|brief|letters?\b|\bnotes?\b', x, re.I) for m in [re.search(r'(?:exceed|up to|maximum of|no more than|no longer than|limited to|less than|equivalent to|length is)\s*(\d{2})\s*(?:double-spaced\s*)?(?:typewritten\s*)?pages|\b(\d{2}) pages max', x, re.I)] if m]
     if pg: f['pages_max'] = max(pg)
     if any(re.search(r'no (formal |fixed |strict )?(upper )?(word|page) limit|no word limits?|no hard upper', s, re.I) for s in g.get('longueur', [])):
         f['mots_max'] = f.get('mots_max') or 'pas de limite stricte'

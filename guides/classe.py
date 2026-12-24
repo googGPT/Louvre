@@ -5,7 +5,7 @@ from normalise import fiche
 F = {
  'longueur': r'\b\d{1,2}[,.]?\d{3}\s*(-|–|to)?\s*(\d{1,2}[,.]?\d{3})?\s*words?\b|word (limit|count)|page limit|\b\d{2}\s*(double-spaced )?pages\b',
  'types_articles': r'(research (paper|article)|full.length|research note|review article|short (paper|communication)|perspective|commentary|letter)s?\s*\((approx\.?\s*|up to\s*|max(imum)?\.?\s*)?[\d,. –-]+\s*words',
- 'resume': r'abstract[^.]{0,80}\b\d{2,3}\s*words|\b\d{2,3}\s*words?[^.]{0,40}abstract',
+ 'resume': r'abstract[^.]{0,80}(?:approx\.\s*|ca\.\s*)?\b\d{2,3}\s*words|\b\d{2,3}\s*words?[^.]{0,40}abstract',
  'resume_structure': r'structured abstract',
  'mots_cles': r'\b(\d|one|two|three|four|five|six|seven|eight)\b[^.]{0,30}keywords|keywords[^.]{0,40}\b(\d|five|six|seven)\b',
  'jel': r'\bJEL\b',
