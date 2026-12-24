@@ -1,0 +1,53 @@
+{
+ "1692": {
+  "mots_cles": "jusqu'à 5",
+  "frais_soumission": "aucun mentionné",
+  "preprints": "politique mentionnée",
+  "donnees": "déclaration de disponibilité",
+  "orcid": "mentionné",
+  "page_titre_separee": "oui",
+  "page": "https://academic.oup.com/jpart/pages/Instructions_To_Authors",
+  "verifie_le": "2026-12-24",
+  "mots_max": 12000
+ },
+ "2529": {
+  "resume_mots": 100,
+  "frais_soumission": "400 USD membres SFS, 460 USD non-membres (pays à revenu élevé) ; tarifs réduits selon le pays",
+  "systeme_soumission": "Editorial Express",
+  "suggestion_evaluateurs": "possible",
+  "page": "https://sfs.org/review-of-financial-studies/submit-a-paper/",
+  "verifie_le": "2026-12-24"
+ },
+ "2221": {
+  "resume_mots": 100,
+  "frais_soumission": "240 USD membres SFS, 300 USD non-membres (pays à revenu élevé) ; tarifs réduits selon le pays",
+  "autres_formats": [
+   "Fast Track : réponse en 2 semaines pour 1000 USD"
+  ],
+  "systeme_soumission": "Editorial Express",
+  "frais_couleur_ou_pages": "100 USD par figure en couleur",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://sfs.org/review-of-corporate-finance-studies/submit-a-paper/",
+  "verifie_le": "2026-12-24"
+ },
+ "1342": {
+  "pages_max": 60,
+  "resume_mots": 200,
+  "mots_cles": "3-6",
+  "evaluation": "double anonyme",
+  "donnees": "déclaration de disponibilité",
+  "systeme_soumission": "ScholarOne",
+  "autres_formats": [
+   "déclaration de pertinence et de contribution : 300 mots"
+  ],
+  "page": "https://consumerresearcher.com/?p=833",
+  "verifie_le": "2026-12-24"
+ },
+ "1593": {
+  "frais_soumission": "100 USD, non remboursables",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "Editorial Express",
+  "page": "https://editorialexpress.com/jleo",
+  "verifie_le": "2026-12-24"
+ }
+}
