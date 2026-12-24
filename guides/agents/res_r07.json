@@ -45,5 +45,23 @@
   "modele_acces": "libre accès complet",
   "page": "https://bulletin.bmeb-bi.org/bmeb/policies.html",
   "verifie_le": "2026-12-24"
+ },
+ "293": {
+  "evaluation": "double anonyme",
+  "appels_a_contributions": "mentionnés",
+  "page": "https://www.nwb.de/service/produktservice/bfup-themenvorschau-autorenhinweise",
+  "verifie_le": "2026-12-24"
+ },
+ "215": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://www.ide.go.jp/Japanese/Publish/Periodicals/Ajia/toukou.html",
+  "verifie_le": "2026-12-24"
+ },
+ "338": {
+  "evaluation": "triple anonyme",
+  "references": "APA",
+  "page": "https://www.ignited.global/node/5331",
+  "verifie_le": "2026-12-24"
  }
 }
