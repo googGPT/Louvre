@@ -31,7 +31,7 @@ def fiche(rec):
                     v = num(x)
                     if 1000 <= v <= 25000: cands.append(v)
     if cands: f['mots_max'] = max(cands)
-    pg = [int(m.group(1)) for x in g.get('longueur', []) + g.get('mise_en_forme', []) for m in [re.search(r'(?:exceed|up to|maximum of|no more than|limited to)\s*(\d{2})\s*(?:double-spaced\s*)?(?:typewritten\s*)?pages', x, re.I)] if m]
+    pg = [int(m.group(1) or m.group(2)) for x in g.get('longueur', []) + g.get('mise_en_forme', []) for m in [re.search(r'(?:exceed|up to|maximum of|no more than|limited to|less than|equivalent to|length is)\s*(\d{2})\s*(?:double-spaced\s*)?(?:typewritten\s*)?pages|\b(\d{2}) pages max', x, re.I)] if m]
     if pg: f['pages_max'] = max(pg)
     if any(re.search(r'no (formal |fixed |strict )?(upper )?(word|page) limit|no word limits?|no hard upper', s, re.I) for s in g.get('longueur', [])):
         f['mots_max'] = f.get('mots_max') or 'pas de limite stricte'
@@ -48,7 +48,7 @@ def fiche(rec):
     # Mots-clés
     W2N = {'one':'1','two':'2','three':'3','four':'4','five':'5','six':'6','seven':'7','eight':'8','ten':'10'}
     for s in [re.sub(r'\b(one|two|three|four|five|six|seven|eight|ten)\b', lambda m: W2N[m.group(1).lower()], x, flags=re.I) for x in g.get('mots_cles', [])]:
-        m = re.search(r'(\d)\s*(?:to|-|–|and)\s*(\d)', s) or re.search(r'(?:maximum of|up to|no more than|at most)\s*(\w+)', s, re.I) or re.search(r'\b(\d)\b', s)
+        m = re.search(r'\b(\d{1,2})\s*(?:to|-|–|and)\s*(\d{1,2})\b', s) or re.search(r'(?:maximum of|up to|no more than|at most)\s*(\w+)', s, re.I) or re.search(r'\b(\d)\b', s)
         if m: f['mots_cles'] = '-'.join(m.groups()) if len(m.groups()) == 2 else f"jusqu'à {m.group(1)}"; break
     if g.get('jel'): f['codes_jel'] = 'demandés ou mentionnés'
     def niveau(key):
@@ -62,6 +62,7 @@ def fiche(rec):
     if niveau('resume_graphique'): f['resume_graphique'] = niveau('resume_graphique')
     # Références
     s = ' '.join(g.get('references', []))
+    s = re.sub(r'Chicago,? IL|University of Chicago|Chicago:|Harvard Business|Harvard University', ' ', s)
     m = re.search(r'\b(APA|Harvard|Chicago|Vancouver)\b', s)
     if m: f['references'] = m.group(1)
     elif re.search(r'any (reference )?style', s, re.I): f['references'] = 'style libre à la soumission'

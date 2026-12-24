@@ -1,0 +1,143 @@
+{
+ "746": {
+  "frais_soumission": "100 EUR",
+  "evaluation": "anonyme",
+  "systeme_soumission": "Manuscript Manager",
+  "anglais": "articles en anglais (résumé français à la publication)",
+  "page": "https://affi.asso.fr/node/865",
+  "verifie_le": "2026-12-24"
+ },
+ "2787": {
+  "mots_max": 10000,
+  "resume_mots": "500 caractères (FR + EN)",
+  "references": "auteur-date (règles de la revue)",
+  "evaluation": "anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "lettre_accompagnement": "obligatoire",
+  "suggestion_evaluateurs": "possible",
+  "systeme_soumission": "lavoisier.fontismedia.com/rfg",
+  "page": "https://www.jle.com/library/contenu/RFG/instruction-aux-auteurs-RFG.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1908": {
+  "mots_max": 11000,
+  "autres_formats": [
+   "essai ou Business Voice : 8000 mots"
+  ],
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "aucun",
+  "modele_acces": "libre accès (CC BY-NC)",
+  "page_titre_separee": "oui",
+  "donnees": "politique de données",
+  "anglais": "anglais ou français (traduction en anglais à la charge des auteurs après acceptation)",
+  "page": "https://management-aims.com/index.php/mgmt/preparation",
+  "verifie_le": "2026-12-24"
+ },
+ "2783": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "mots_cles": "5-8",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "lettre_accompagnement": "obligatoire",
+  "anglais": "français ou anglais",
+  "page": "https://shs.cairn.info/docs/ROR_recommandations_aux_auteurs_FR_EN.pdf?lang=fr",
+  "verifie_le": "2026-12-24"
+ },
+ "2782": {
+  "pages_max": 40,
+  "resume_mots": 100,
+  "mots_cles": "5",
+  "references": "APA",
+  "evaluation": "anonyme (2 évaluateurs au moins)",
+  "anglais": "français ou anglais (traduction en anglais à la charge des auteurs après acceptation)",
+  "page": "http://entrepreneuriat.com/wp-content/uploads/2020/11/Consignes-aux-auteurs-Guidelines-authors-Revue-de-lentrepreneuriat.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1791": {
+  "pages_max": 65,
+  "autres_formats": [
+   "Policy and Impact : 7000 mots",
+   "editorial : 8000 mots"
+  ],
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "lettre_accompagnement": "obligatoire",
+  "donnees": "politique de données",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://aisel.aisnet.org/jais/authorinfo.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1513": {
+  "pages_max": 40,
+  "frais_soumission": "175 USD, non remboursables",
+  "donnees": "politique de données",
+  "taux_acceptation": "4 %",
+  "delais_jours": {
+   "premiere_decision_j": 31
+  },
+  "frais_couleur_ou_pages": "mentionnés",
+  "systeme_soumission": "jhr.msubmit.net",
+  "page": "https://jhr.uwpress.org/content/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "1974": {
+  "mots_max": 4000,
+  "autres_formats": [
+   "article court : 1800 mots"
+  ],
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://sloanreview.mit.edu/authors",
+  "verifie_le": "2026-12-24"
+ },
+ "867": {
+  "pages_max": 38,
+  "resume_mots": 250,
+  "references": "IEEE",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "ScholarOne",
+  "frais_couleur_ou_pages": "200 USD par page au-delà de la limite",
+  "page": "https://www.ieee-tems.org/author/",
+  "verifie_le": "2026-12-24"
+ },
+ "2703": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "mots_cles": "5",
+  "codes_jel": "demandés ou mentionnés",
+  "evaluation": "anonyme (2 évaluateurs au moins)",
+  "systeme_soumission": "Manuscript Manager",
+  "anglais": "français ou anglais",
+  "page": "https://innovations.cairn.info/instructions-aux-auteurs/",
+  "verifie_le": "2026-12-24"
+ },
+ "2800": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page_titre_separee": "oui",
+  "anglais": "titre, résumé et mots-clés en français et en anglais",
+  "verifie_le": "2026-12-24"
+ },
+ "1675": {
+  "frais_soumission": "250 USD (125 USD abonnés) ; 500 USD (375 USD abonnés) dès le 1er janvier 2027",
+  "verifie_le": "2026-12-24"
+ },
+ "2442": {
+  "frais_soumission": "oui, selon l'adhésion AEA et le pays ; 50 % remboursés si rejet sans évaluation",
+  "verifie_le": "2026-12-24"
+ },
+ "4": {
+  "autres_formats": [
+   "proposition courte d'abord (pas d'article complet)"
+  ],
+  "verifie_le": "2026-12-24"
+ },
+ "819": {
+  "references": null,
+  "verifie_le": "2026-12-24"
+ }
+}
