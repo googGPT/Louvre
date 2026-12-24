@@ -1,0 +1,22 @@
+{
+ "2792": {
+  "mots_max": 10000,
+  "autres_formats": [
+   "article court, section Frontières : 5000-6000 mots"
+  ],
+  "anglais": "français",
+  "page": "https://www.erudit.org/fr/revues/ipme/2022-v35-n1-ipme06936/1088326ar.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2761": {
+  "anglais": "français, anglais ou espagnol",
+  "page": "https://erudit.org/en/journals/mi",
+  "verifie_le": "2026-12-24"
+ },
+ "438": {
+  "anglais": "français ou anglais",
+  "systeme_soumission": "Manuscript Manager",
+  "page": "https://shs.cairn.info/journal-accounting-auditing-control?lang=en",
+  "verifie_le": "2026-12-24"
+ }
+}
