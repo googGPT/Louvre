@@ -1,0 +1,71 @@
+{
+ "1470": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "Editorial Express",
+  "frais_couleur_ou_pages": "mentionnés",
+  "page": "https://www.fdrsinc.org/newsite/journal/#about",
+  "verifie_le": "2026-12-24"
+ },
+ "1575": {
+  "pages_max": 25,
+  "resume_mots": 100,
+  "references": "APA",
+  "page_titre_separee": "oui",
+  "preprints": "politique mentionnée",
+  "page": "https://iima.org/wp/?p=95",
+  "verifie_le": "2026-12-24"
+ },
+ "1727": {
+  "mots_max": 6000,
+  "resume_mots": 300,
+  "mots_cles": "jusqu'à 7",
+  "references": "Vancouver",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page": "https://henrystewartpublications.com/journal/journal-of-risk-management-in-financial-institutions/instructions-for-authors/",
+  "verifie_le": "2026-12-24"
+ },
+ "1817": {
+  "references": "APA",
+  "codes_jel": "demandés ou mentionnés",
+  "apc": "500 EUR",
+  "systeme_soumission": "OJS (site de la revue)",
+  "ia": "déclaration d'usage de l'IA générative",
+  "orcid": "obligatoire",
+  "page": "https://jots.cz/index.php/JoTS/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1834": {
+  "references": "APA",
+  "modele_acces": "libre accès complet",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://ro.uow.edu.au/jutlp/styleguide.html",
+  "verifie_le": "2026-12-24"
+ },
+ "1700": {
+  "mots_max": 8500,
+  "resume_mots": 150,
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "page": "https://journalofpreducation.com/authors-contributors/",
+  "verifie_le": "2026-12-24"
+ },
+ "1690": {
+  "mots_max": 1500,
+  "systeme_soumission": "par courriel",
+  "page": "https://jpmonline.org/submit-to-jpm/",
+  "verifie_le": "2026-12-24"
+ },
+ "1560": {
+  "mots_max": 8000,
+  "pages_max": 30,
+  "resume_mots": 150,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://www.hosei.ac.jp/application/files/6517/8416/0583/Journal_of_International_Economic_Studies_No.42.pdf",
+  "verifie_le": "2026-12-24"
+ }
+}

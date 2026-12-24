@@ -1,0 +1,127 @@
+{
+ "1058": {
+  "resume_mots": 150,
+  "mots_cles": "5-10",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://www.igi-global.com/publish/contributor-resources/journal-guidelines-for-submission/?titleid=0",
+  "verifie_le": "2026-12-24"
+ },
+ "1137": {
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "725 USD",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://techandsoc.com/journal/call-for-papers",
+  "verifie_le": "2026-12-24"
+ },
+ "1148": {
+  "mots_max": 3500,
+  "resume_mots": 250,
+  "mots_cles": "3-5",
+  "references": "APA",
+  "systeme_soumission": "par courriel",
+  "page": "https://www.ijova.org/docs/Final_Guidelines_for_Submission_2018.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1188": {
+  "mots_max": 7500,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "anglais": "britannique",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.ibfd.org/sites/default/files/2025-07/ibfd_author_instructions_journals_july-2025.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1191": {
+  "mots_max": 17000,
+  "resume_mots": 200,
+  "mots_cles": "10",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://assets.contenthub.wolterskluwer.com/api/public/content/e3eaa36090214f6989c740e330d2f5a6",
+  "verifie_le": "2026-12-24"
+ },
+ "1230": {
+  "pages_max": 20,
+  "resume_mots": 200,
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "apc": "75 USD",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journal.stie-mce.ac.id/index.php/jabminternational/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1265": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://www.asiaentrepreneurshipjournal.com/index.php/jaes/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1287": {
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journals.klalliance.org/index.php/JBER/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1371": {
+  "mots_max": 6000,
+  "resume_mots": 300,
+  "mots_cles": "4-6",
+  "references": "Vancouver",
+  "systeme_soumission": "par courriel",
+  "page": "https://henrystewartpublications.com/journal/journal-of-digital-social-media-marketing/instructions-for-authors/",
+  "verifie_le": "2026-12-24"
+ },
+ "1387": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "Chicago",
+  "frais_soumission": "50 USD",
+  "systeme_soumission": "par courriel",
+  "page": "https://journalofeconomicinsight.com/index.php/joei/submit",
+  "verifie_le": "2026-12-24"
+ },
+ "1161": {
+  "resume_mots": 200,
+  "mots_cles": "3-6",
+  "references": "Harvard",
+  "page": "https://www.umac.mo/fba/irer/styleguide.htm",
+  "verifie_le": "2026-12-24"
+ },
+ "1316": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://openjournals.library.sydney.edu.au/JCTP/about",
+  "verifie_le": "2026-12-24"
+ },
+ "1345": {
+  "mots_max": 3000,
+  "resume_mots": 100,
+  "mots_cles": "6",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "30 USD, non remboursables",
+  "page": "https://www.wiu.edu/cbt/jcbi/submission_guidelines.php",
+  "verifie_le": "2026-12-24"
+ },
+ "1383": {
+  "pages_max": 25,
+  "resume_mots": 150,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "Editorial Express",
+  "page": "https://jed.cau.ac.kr/guideforauthors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "1407": {
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://scholarship.rollins.edu/jefe/policies.html",
+  "verifie_le": "2026-12-24"
+ }
+}

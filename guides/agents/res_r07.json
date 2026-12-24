@@ -1,0 +1,49 @@
+{
+ "90": {
+  "systeme_soumission": "par courriel",
+  "appels_a_contributions": "mentionnés",
+  "page": "https://aisej.kglmeridian.com/page/call_for_papers",
+  "verifie_le": "2026-12-24"
+ },
+ "125": {
+  "mots_max": 15000,
+  "references": "Chicago",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "modele_acces": "libre accès complet",
+  "anglais": "américain",
+  "page": "http://www.arpejournal.com/submissions/",
+  "verifie_le": "2026-12-24"
+ },
+ "190": {
+  "resume_mots": 150,
+  "evaluation": "double anonyme",
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://www.polyu.edu.hk/af/research/our-journals/asia-pacific-journal-of-taxation/",
+  "verifie_le": "2026-12-24"
+ },
+ "202": {
+  "evaluation": "double anonyme",
+  "systeme_soumission": "OJS (site de la revue)",
+  "modele_acces": "libre accès complet",
+  "page": "https://apmaj.uitm.edu.my/index.php/eer-review-process",
+  "verifie_le": "2026-12-24"
+ },
+ "216": {
+  "mots_max": 8000,
+  "resume_mots": 250,
+  "resume_structure": "mentionné",
+  "mots_cles": "jusqu'à 6",
+  "references": "APA",
+  "page_titre_separee": "oui",
+  "page": "https://ejournal.ukm.my/ajac/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "327": {
+  "evaluation": "double anonyme",
+  "ia": "déclaration d'usage de l'IA générative",
+  "modele_acces": "libre accès complet",
+  "page": "https://bulletin.bmeb-bi.org/bmeb/policies.html",
+  "verifie_le": "2026-12-24"
+ }
+}

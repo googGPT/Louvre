@@ -1,0 +1,60 @@
+{
+ "2426": {
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://taxpolicyjournal.org/index.php/tpj/peer-review",
+  "verifie_le": "2026-12-24"
+ },
+ "2457": {
+  "mots_max": 10000,
+  "resume_mots": 200,
+  "references": "Chicago",
+  "systeme_soumission": "par courriel",
+  "page": "https://cup.cuhk.edu.hk/chinesepress/promotion/China%20Review/China_review_info.html",
+  "verifie_le": "2026-12-24"
+ },
+ "2470": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "page": "https://www.independent.org/research/independent-review/manuscript-submission/",
+  "verifie_le": "2026-12-24"
+ },
+ "2471": {
+  "resume_mots": 250,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "120 USD",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://ijar-iaikapd.or.id/index.php/ijar/pages/view/Manuscript%20Guideline",
+  "verifie_le": "2026-12-24"
+ },
+ "2506": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "par courriel",
+  "anglais": "britannique",
+  "page": "https://repository.usp.ac.fj/id/eprint/8515/1/protected/vol29/vol29_Information_for_contributors.pdf",
+  "verifie_le": "2026-12-24"
+ },
+ "2556": {
+  "mots_max": 8000,
+  "resume_mots": 200,
+  "resume_structure": "obligatoire",
+  "mots_cles": "4-6",
+  "references": "APA",
+  "ia": "déclaration d'usage de l'IA générative",
+  "anglais": "britannique",
+  "page": "https://thm.fthm.hr/submit-an-article/guidelines-for-authors",
+  "verifie_le": "2026-12-24"
+ },
+ "2610": {
+  "mots_max": 10000,
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.casact.org/publications-research/publications/submit-your-work",
+  "verifie_le": "2026-12-24"
+ }
+}

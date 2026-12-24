@@ -1,0 +1,57 @@
+{
+ "397": {
+  "references": "APA",
+  "orcid": "obligatoire",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://ojs.economicas.uba.ar/index.php/revistaCICLOS/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "396": {
+  "mots_max": 3500,
+  "pages_max": 10,
+  "mots_cles": "3-5",
+  "codes_jel": "demandés ou mentionnés",
+  "page": "https://www.choicesmagazine.org/submissions/manuscript-style-guidelines",
+  "verifie_le": "2026-12-24"
+ },
+ "662": {
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://eijbms.com/index.php/ms/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "664": {
+  "mots_max": 8000,
+  "resume_mots": 150,
+  "references": "Chicago",
+  "modele_acces": "libre accès complet",
+  "page": "https://ejpe.org/journal/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "830": {
+  "evaluation": "double anonyme",
+  "apc": "2790 USD",
+  "modele_acces": "libre accès complet",
+  "page": "https://healtheconomicsreview.biomedcentral.com/about",
+  "verifie_le": "2026-12-24"
+ },
+ "980": {
+  "mots_max": 10000,
+  "resume_mots": 250,
+  "mots_cles": "jusqu'à 8",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "100 USD",
+  "modele_acces": "libre accès complet",
+  "suggestion_evaluateurs": "mentionnée",
+  "page": "https://iessociety.org/index.php/IJBM/about/submissions",
+  "verifie_le": "2026-12-24"
+ },
+ "1002": {
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://ijeponline.com/index.php/journal/about/submissions",
+  "verifie_le": "2026-12-24"
+ }
+}
