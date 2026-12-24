@@ -49,7 +49,8 @@ def fiche(rec):
     W2N = {'one':'1','two':'2','three':'3','four':'4','five':'5','six':'6','seven':'7','eight':'8','ten':'10'}
     for s in [re.sub(r'\b(one|two|three|four|five|six|seven|eight|ten)\b', lambda m: W2N[m.group(1).lower()], x, flags=re.I) for x in g.get('mots_cles', [])]:
         m = re.search(r'\b(\d{1,2})\s*(?:to|-|–|and)\s*(\d{1,2})\b', s) or re.search(r'(?:maximum of|up to|no more than|at most)\s*(\w+)', s, re.I) or re.search(r'\b(\d)\b', s)
-        if m: f['mots_cles'] = '-'.join(m.groups()) if len(m.groups()) == 2 else f"jusqu'à {m.group(1)}"; break
+        if m and all(x.isdigit() and 1 <= int(x) <= 20 for x in m.groups()) and ((len(m.groups()) == 1 and int(m.group(1)) >= 3) or (len(m.groups()) == 2 and int(m.group(1)) < int(m.group(2)))):
+            f['mots_cles'] = '-'.join(m.groups()) if len(m.groups()) == 2 else f"jusqu'à {m.group(1)}"; break
     if g.get('jel'): f['codes_jel'] = 'demandés ou mentionnés'
     def niveau(key):
         s = ' '.join(g.get(key, [])).lower()
