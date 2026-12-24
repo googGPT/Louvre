@@ -676,7 +676,7 @@ function guideHTML(i){
   return `<div class="panel" style="padding:12px"><b>Guide aux auteurs : l'essentiel</b>
     <p class="note" style="margin:4px 0 8px">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
     <div class="grid2">${rows}</div>
-    ${g.page?`<p class="note" style="margin:8px 0 0"><a href="${esc(g.page)}" target="_blank" rel="noopener">Ouvrir le guide officiel</a></p>`:""}</div>`;
+    ${g.page?`<p class="note" style="margin:8px 0 0"><a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a></p>`:""}</div>`;
 }
 function openCard(i){
   const j = J[i]; if (!j) return;
