@@ -22,8 +22,12 @@ for j in J:
   i = j["i"]; g = G.get(str(i), {}); name = f"{i}-{slug(j['t'])}.html"; urls.append(BASE + "revue/" + name)
   ranks = [x for x in [j.get("ft") and "FT50", j.get("fn") and f"FNEGE {j['fn']}", j.get("ajg") and f"AJG {j['ajg']}", j.get("abdc") and f"ABDC {j['abdc']}", j.get("q") and f"Scopus {j['q']}"] if x]
   rows = [(l, g[k]) for k, l in LAB if g.get(k) not in (None, "")]
+  # « aucun mentionné » = la page n'en parle pas : on le dit, pour ne pas laisser croire à une gratuité confirmée
+  rows = [(l, "aucun mentionné sur la page de la revue (à confirmer)" if v == "aucun mentionné" else v) for l, v in rows]
+  # une limite sous 2 000 mots concerne presque toujours un autre format que l'article
+  rows = [(l, f"{v} (limite basse : concerne peut-être un autre format)" if l == "Longueur maximale (mots)" and isinstance(v, int) and v < 2000 else v) for l, v in rows]
   rows += [(l, (g.get("delais_jours") or {}).get(k)) for k, l in DJ if (g.get("delais_jours") or {}).get(k) is not None]
-  desc_bits = ranks[:3] + [f"{g['mots_max']} mots max." if isinstance(g.get("mots_max"), int) else None, g.get("evaluation"), f"frais : {g['frais_soumission']}" if g.get("frais_soumission") else None]
+  desc_bits = ranks[:3] + [f"{g['mots_max']} mots max." if isinstance(g.get("mots_max"), int) and g["mots_max"] >= 2000 else None, g.get("evaluation"), f"frais : {g['frais_soumission']}" if g.get("frais_soumission") and g["frais_soumission"] != "aucun mentionné" else None]
   desc = f"{j['t']} : classements, consignes aux auteurs et frais. " + " · ".join(x for x in desc_bits if x)
   calls = "".join(f'<li>{e(c["date_limite"])} : <a href="{e(c["url"])}" rel="noopener">{e(c["titre"])}</a></li>' for c in A.get(str(i), []))
   page = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

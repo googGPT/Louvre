@@ -6,7 +6,7 @@ const FN_ORD = ["1*","1","2","3","4"], AJG_ORD = ["4*","4","3","2","1"], ABDC_OR
 const gOf = i => GUIDES[i] || {};
 const isReal = g => g && !g.consignes_en_ligne && !g.source_fiche;
 const num = v => (typeof v === "number" ? v : null);
-const taux = g => { const m = /^(\d+)%/.exec(g.taux_acceptation || ""); return m ? +m[1] : null; };
+const taux = g => { const m = /^(\d+) ?%/.exec(g.taux_acceptation || ""); return m ? +m[1] : null; };
 const d1 = g => (g.delais_jours || {}).premiere_decision_j ?? null;
 const dRev = g => { const d = g.delais_jours || {}; return d.decision_apres_revue_j ?? d.premiere_decision_j ?? (g.publication_semaines ? g.publication_semaines * 7 : null); };
 /* « Écarter les revues à frais de soumission » : on écarte seulement les revues dont les frais sont connus.
@@ -78,7 +78,7 @@ function oFiltres(){
       if (apc != null) { const a = j.apc ?? (/^(\d+) USD/.exec(g.apc||"")||[])[1]; if (a != null && +a > apc) return false; }
       if (oa && g.modele_acces !== "libre accès complet" && !(j.oa||"").startsWith("Accès ouvert") && !(j.oa||"").startsWith("Diamant")) return false;
       if (ev && !(g.evaluation||"").startsWith(ev)) return false;
-      if (w && !(num(g.mots_max) >= w)) return false;
+      if (w && !(wmax(g) >= w)) return false;
       if (dmax && !(d1(g) != null && d1(g) <= dmax)) return false;
       if (ar && !(taux(g) != null && taux(g) >= ar)) return false;
       if (hl && g.highlights === "obligatoire") return false;
@@ -98,7 +98,7 @@ function exportCSV(list, name){
   saveFile(name, [head.map(q).join(";"), ...rows].join("\n"));
 }
 function miniFacts(i){ const g = gOf(i), out = [];
-  if (num(g.mots_max)) out.push(`${g.mots_max} mots max.`); if (g.evaluation) out.push(g.evaluation);
+  if (wmax(g)) out.push(`${g.mots_max} mots max.`); if (g.evaluation) out.push(g.evaluation);
   if (d1(g) != null) out.push(`1re décision ~${d1(g)} j${d1(g) <= 7 ? " (tri éditorial rapide)" : ""}`); if (taux(g) != null) out.push(`${taux(g)} % acceptés`);
   return out.length ? `<div class="note" style="margin-top:4px">${esc(out.join(" · "))}</div>` : ""; }
 
@@ -106,7 +106,7 @@ function miniFacts(i){ const g = gOf(i), out = [];
 const REFS = ["APA","Harvard","Chicago","Vancouver","IEEE","auteur-date (règles de la revue)"];
 function gaps(g, m){
   const out = [];
-  if (num(g.mots_max) && m.w > g.mots_max) out.push(`couper ${(m.w - g.mots_max).toLocaleString("fr-FR")} mots (limite ${g.mots_max})`);
+  if (wmax(g) && m.w > g.mots_max) out.push(`couper ${(m.w - g.mots_max).toLocaleString("fr-FR")} mots (limite ${g.mots_max})`);
   if (num(g.resume_mots) && m.ab > g.resume_mots) out.push(`résumé à ${g.resume_mots} mots (−${m.ab - g.resume_mots})`);
   const kr = kwRange(g.mots_cles); if (kr && m.kw && (m.kw < kr[0] || m.kw > kr[1])) out.push(kr[0] === kr[1] ? `${kr[0]} mots-clés` : `${kr[0]}–${kr[1]} mots-clés`);
   if (g.references && m.ref && g.references !== m.ref && !/^style libre/.test(g.references)) out.push(`passer en ${g.references}`);
@@ -152,7 +152,7 @@ function oChecklist(){
   const go = () => { const i = pickIdx($("#oc_q").value); if (i == null) { $("#oc_out").innerHTML = `<p class="note">Choisissez une revue dans la liste.</p>`; return; }
     OT.chk = i; const j = J[i], g = gOf(i), it = [];
     const add = (cond, txt) => { if (cond) it.push(txt); };
-    add(num(g.mots_max), `Longueur : ${g.mots_max} mots au maximum`); add(num(g.pages_max), `Longueur : ${g.pages_max} pages au maximum`);
+    add(wmax(g), `Longueur : ${g.mots_max} mots au maximum`); add(num(g.pages_max), `Longueur : ${g.pages_max} pages au maximum`);
     add(num(g.resume_mots), `Résumé : ${g.resume_mots} mots au maximum${g.resume_structure==="obligatoire"?", structuré":""}`);
     add(g.mots_cles, `Mots-clés : ${g.mots_cles}`); add(g.codes_jel, "Codes JEL");
     add(g.highlights === "obligatoire", "Highlights (points clés)"); add(g.resume_graphique === "obligatoire", "Résumé graphique");
@@ -165,8 +165,8 @@ function oChecklist(){
     it.push("Déclaration de conflits d'intérêts et financements"); it.push("Vérifier sur la page officielle que rien n'a changé");
     /* Lettre en anglais (langue de la plupart des revues), en français pour les revues francophones de la FNEGE. */
     const letter = j.fr
-      ? `Madame, Monsieur le Rédacteur en chef,\n\nJe vous soumets le manuscrit intitulé « [TITRE] » pour publication dans ${j.t}.\n\n[2–3 phrases : question de recherche, données, résultat principal.]\n\n[1–2 phrases : pourquoi l'article correspond au champ de la revue, en citant un ou deux articles récents de la revue.]\n\nCe manuscrit est original, n'a pas été publié et n'est pas en cours d'évaluation ailleurs.${g.ia?" L'usage éventuel d'outils d'IA générative est déclaré dans le manuscrit.":""}${num(g.mots_max)?` Il compte [N] mots, dans la limite de ${g.mots_max} mots.`:""}\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Nom, affiliation, ORCID]`
-      : `Dear Editor,\n\nPlease find enclosed our manuscript entitled "[TITLE]", which we submit for publication in ${j.t}.\n\n[2–3 sentences: research question, data, main result.]\n\n[1–2 sentences: why the paper fits the journal's scope, citing one or two recent articles from the journal.]\n\nThis manuscript is original, has not been published and is not under review elsewhere.${g.ia?" Any use of generative AI tools is disclosed in the manuscript.":""}${num(g.mots_max)?` It has [N] words, within the journal's limit of ${g.mots_max} words.`:""}\n\nYours sincerely,\n\n[Name, affiliation, ORCID]`;
+      ? `Madame, Monsieur le Rédacteur en chef,\n\nJe vous soumets le manuscrit intitulé « [TITRE] » pour publication dans ${j.t}.\n\n[2–3 phrases : question de recherche, données, résultat principal.]\n\n[1–2 phrases : pourquoi l'article correspond au champ de la revue, en citant un ou deux articles récents de la revue.]\n\nCe manuscrit est original, n'a pas été publié et n'est pas en cours d'évaluation ailleurs.${g.ia?" L'usage éventuel d'outils d'IA générative est déclaré dans le manuscrit.":""}${wmax(g)?` Il compte [N] mots, dans la limite de ${g.mots_max} mots.`:""}\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Nom, affiliation, ORCID]`
+      : `Dear Editor,\n\nPlease find enclosed our manuscript entitled "[TITLE]", which we submit for publication in ${j.t}.\n\n[2–3 sentences: research question, data, main result.]\n\n[1–2 sentences: why the paper fits the journal's scope, citing one or two recent articles from the journal.]\n\nThis manuscript is original, has not been published and is not under review elsewhere.${g.ia?" Any use of generative AI tools is disclosed in the manuscript.":""}${wmax(g)?` It has [N] words, within the journal's limit of ${g.mots_max} words.`:""}\n\nYours sincerely,\n\n[Name, affiliation, ORCID]`;
     $("#oc_out").innerHTML = `<div class="badges">${badges(j)}</div>
       ${isReal(g) ? "" : `<p class="cover">Pas de consignes propres trouvées pour cette revue : la liste ci-dessous ne contient que les pièces habituelles.</p>`}
       <h3 style="margin-top:10px">À préparer</h3><ul id="oc_items" style="line-height:1.9;list-style:none;padding:0;margin:0">${it.map((t, k) => `<li><label class="ck"><input type="checkbox" id="oc_i${k}"> <span>${esc(t)}</span></label></li>`).join("")}</ul>
@@ -250,7 +250,7 @@ function oComparer(){
 /* ---------- 6. Après un refus : revues où le manuscrit repart avec le moins de reformatage ---------- */
 function reformat(a, b){ /* travail pour passer d'un manuscrit prêt pour A à B */
   const out = [];
-  if (num(b.mots_max) && num(a.mots_max) && b.mots_max < a.mots_max) out.push(`couper jusqu'à ${a.mots_max - b.mots_max} mots`);
+  if (wmax(b) && wmax(a) && b.mots_max < a.mots_max) out.push(`couper jusqu'à ${a.mots_max - b.mots_max} mots`);
   if (num(b.resume_mots) && num(a.resume_mots) && b.resume_mots < a.resume_mots) out.push(`résumé à ${b.resume_mots} mots`);
   if (b.references && a.references && b.references !== a.references && !/^style libre/.test(b.references)) out.push(`références en ${b.references}`);
   if (b.highlights === "obligatoire" && a.highlights !== "obligatoire") out.push("highlights");

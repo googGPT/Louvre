@@ -813,6 +813,10 @@ function feeState(j, g){
   if (j.fee === 0 || /^aucun \(indiqué/.test(f)) return "free";
   return "unknown";
 }
+/* Longueur maximale : une limite sous 2 000 mots concerne presque toujours un autre format (note, commentaire, compte rendu).
+   Elle reste affichée sur la fiche, avec un avertissement, mais les filtres et les outils ne s'en servent pas. */
+const wmax = g => (g && typeof g.mots_max === "number" && g.mots_max >= 2000) ? g.mots_max : null;
+const PAGES_N = new Map();   /* nombre de fiches qui citent la même page de consignes */
 /* Délai de 1re décision : chiffre saisi par l'utilisateur, sinon chiffre publié par la revue. */
 function d1Of(j){ const f = +(FACTS[j.i] || {}).t1; if (f) return f; const d = (GUIDES[j.i] || {}).delais_jours; return d && d.premiere_decision_j != null ? d.premiere_decision_j : null; }
 /* Règles communes à un éditeur : un champ est marqué ainsi quand au moins 90 % des fiches de l'éditeur (20 fiches ou plus)
@@ -823,6 +827,7 @@ function prepGuides(){
   const by = new Map(), TF = /Taylor & Francis|Routledge|Cogent|Informa/;
   for (const [k, g] of Object.entries(GUIDES)){
     const j = J[+k]; if (!j) continue;
+    if (g.page) PAGES_N.set(g.page, (PAGES_N.get(g.page) || 0) + 1);
     if (/^\d+ ?%/.test(g.taux_acceptation || "")) { COVER.taux++; if (TF.test(j.pub || "")) COVER.tauxTF++; }
     if ((g.delais_jours || {}).premiere_decision_j != null) COVER.d1++;
     if (g.consignes_en_ligne || g.source_fiche) continue;
@@ -854,7 +859,8 @@ function guideHTML(i){
     const rows = keys.map(k => { const v = val(k); if (v == null || v === "") return "";
       const tpl = isTpl(jj, g, k); if (tpl) anyTpl = true;
       if (title === "Délais et sélectivité") hasSel = true;
-      const more = tpl ? `<small>Règle commune à l'éditeur</small>` : (k === "frais_soumission" && v === "aucun mentionné" ? `<small>La page n'en parle pas : à confirmer</small>` : "");
+      const more = tpl ? `<small>Règle commune à l'éditeur</small>` : (k === "frais_soumission" && v === "aucun mentionné" ? `<small>La page n'en parle pas : à confirmer</small>`
+        : (k === "mots_max" && typeof v === "number" && v < 2000 ? `<small>Limite basse : elle concerne peut-être un autre format que l'article</small>` : ""));
       return `<div class="kv${tpl ? " tpl" : ""}"><span>${GLABEL[k]}</span><b>${esc(String(v))}</b>${more}</div>`; }).join("");
     return rows ? `<div class="sec"><h3>${title}</h3><div class="grid2">${rows}</div></div>` : ""; }).join("");
   const warn = guideWarn(i), real = !g.consignes_en_ligne && !g.source_fiche;
@@ -863,6 +869,7 @@ function guideHTML(i){
     ${warn.length?`<div class="warn-box"><b>À vérifier</b><ul style="margin:4px 0 0;padding-left:18px">${warn.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
     ${groups}
     ${real && !hasSel?`<p class="cover" style="margin:0">Cette revue ne publie pas ses délais ni son taux d'acceptation sur sa page. Ces chiffres sont connus pour ${COVER.taux} revues seulement, presque toutes chez Taylor &amp; Francis.</p>`:""}
+    ${g.page && PAGES_N.get(g.page) >= 4?`<p class="cover" style="margin:0">Ces consignes viennent d'une page commune à ${PAGES_N.get(g.page)} revues du même éditeur, pas d'une page propre à cette revue.</p>`:""}
     ${anyTpl?`<p class="note" style="margin:0">Cadre en pointillés : règle identique pour presque toutes les revues de cet éditeur dans l'atlas. Elle vient du modèle de l'éditeur ; la revue peut ajouter ses propres exigences.</p>`:""}
     <p class="note" style="margin:0">${g.page?`<a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a> · `:""}<a href="https://github.com/googGPT/atlas-journaux/issues/new?title=${encodeURIComponent("Correction : " + (jj.t||""))}&body=${encodeURIComponent("Revue : " + (jj.t||"") + " (id " + i + ")\nChamp à corriger :\nValeur exacte :\nSource (lien officiel) :")}" target="_blank" rel="noopener">Signaler une erreur</a></p></div>`;
 }
@@ -1124,7 +1131,7 @@ const pivot = (L, avg) => L / ((1-PIVOT_SLOPE)*avg + PIVOT_SLOPE*L);
 function artSim(q, vec){ const { s } = capSim(q, vec); return s > 0 ? s * pivot(vec.length, LAVG) : 0; }
 async function loadCorpus(){
   if (CORPUS) return;
-  $("#cstatus").innerHTML = `<p class="note">Chargement du corpus d'articles…</p>`;
+  $("#cstatus").innerHTML = `<p class="note">Chargement du corpus d'articles (environ 27 Mo, une seule fois par visite)…</p>`;
   const [r1, r2] = await Promise.all([fetch("data/corpus.json"), fetch("data/corpus-index.txt")]);
   CORPUS = await r1.json();
   const b64 = (await r2.text()).trim(), raw = atob(b64), bin = new Uint8Array(raw.length);   /* index binaire transmis en base64 */
@@ -1160,7 +1167,7 @@ function myCrit(){ try { return JSON.parse(localStorage.getItem("aj-crit")||"nul
 function critOk(j, c){ if (!c || !Object.keys(c).length) return true; const g = (typeof GUIDES !== "undefined" && GUIDES[j.i]) || {};
   if (c.free && feeState(j, g) === "paid") return false;
   if (c.fn && !(j.fn && FNO.indexOf(j.fn) > -1 && FNO.indexOf(j.fn) <= FNO.indexOf(c.fn))) return false;
-  if (c.words && typeof g.mots_max === "number" && g.mots_max < c.words) return false;
+  if (c.words && wmax(g) && wmax(g) < c.words) return false;
   if (c.ev && g.evaluation && !g.evaluation.startsWith(c.ev)) return false;
   if (c.hl && g.highlights === "obligatoire") return false;
   return true; }
@@ -1227,7 +1234,8 @@ function renderMatch(){
   const ar = arts.map(x => `<tr><td>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener">${esc(x.a[0])}</a>`:esc(x.a[0])}</td><td>${esc(J[x.i].t)}</td><td>${x.a[2]}</td><td>${Math.round(Math.min(1,x.s)*100)}</td></tr>`).join("");
   $("#cout").innerHTML = `<h2 style="margin:6px 0 10px">Comparer les 5 premières revues</h2>
     <div class="tablewrap panel"><table><thead><tr><th>Revue</th><th>Pertinence</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Scopus</th><th>Accès</th><th>Solidité</th></tr></thead><tbody>${top5}</tbody></table>
-    <p class="note">« Fragile » : la revue doit surtout son rang à un seul article proche du vôtre ; vérifiez ses aims & scope.</p></div>
+    <p class="note">« Fragile » : la revue doit surtout son rang à un seul article proche du vôtre ; vérifiez ses aims & scope.</p>
+    <p class="note" style="margin:0">L'ordre suit le score global, qui mêle la pertinence et le prestige selon le curseur : une revue mieux classée peut passer devant une revue plus pertinente.</p></div>
     <h2 style="margin:20px 0 10px">Journaux cibles</h2><div class="list">${jr}</div>
     <h2 style="margin:20px 0 10px">Articles les plus proches du vôtre</h2>
     <div class="tablewrap panel"><table><thead><tr><th>Article</th><th>Journal</th><th>Année</th><th>Proximité</th></tr></thead><tbody>${ar}</tbody></table></div>`;

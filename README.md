@@ -10,6 +10,19 @@ Site publié : https://claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE (artefact `d082
 > Contrôle de qualité après mise à jour : `node validation/rang_vraie_revue.js site/index.html site/data validation/test_100_articles_2026.json`
 > doit donner top10 ≥ 55 (67 le 25 nov. 2026 ; score optimiste car certains articles tests sont dans les données : simple contrôle anti-régression).
 
+## Publication (depuis le 25 décembre 2026)
+Fichiers à publier : `index.html`, `outils.js`, `i18n.js`, `data/journaux.json`, `data/guides.json`, `data/appels.json`, `data/corpus.json`, `data/corpus-index.txt`.
+1. Contrôle de la recherche par résumé : la commande ci-dessus doit donner top10 = 67 (jamais moins).
+2. Contrôle dans un navigateur sans tête : `cd site && python3 -m http.server 8765`, puis `python3 validation/controle_navigateur.py` → « ERRORS: 0 » et aucune phrase française non traduite en anglais ou en espagnol.
+3. Dépôt googGPT/atlas-journaux (GitHub Pages) : copier les fichiers, puis `python3 guides/pages_revues.py <clone>` (pages par revue et sitemap), commit, push.
+4. Artefact Claude : publier les fichiers modifiés (capacités déclarées : `sample`, `downloads`).
+
+Règles de l'interface :
+- Tout texte français ajouté dans `index.html` ou `outils.js` doit avoir sa traduction dans `i18n.js` (dictionnaire, ou motif si le texte contient un nombre).
+- La page doit fonctionner sans `window.claude` (GitHub Pages). Dans la page Claude, pas de `prompt()`, `print()` ni téléchargement direct : utiliser `saveFile()` et `copyDialog()`.
+- « aucun mentionné » (frais de soumission) n'est pas une gratuité : passer par `feeState()`. Une limite de mots sous 2 000 n'est pas utilisée par les filtres : passer par `wmax()`.
+- `guides/corrections_acces.json` : corrections d'accès et d'APC recoupées avec DOAJ et OpenAlex, appliquées par `guides/appliquer_corrections.py` (lancé à la fin de `update.sh`).
+
 ## Contenu
 - `sources/` : fichiers fournis à la main — `fnege.xlsx` (FNEGE 2025), `abs.xlsx` (AJG 2024), `fees.json` (frais de soumission).
 - `merge.py` → fusion des classements (+ corrections manuelles d'ISSN dans `MANUAL`).
