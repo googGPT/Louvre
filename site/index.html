@@ -677,8 +677,14 @@ function guideHTML(i){
   const dj = g.delais_jours || {}, DK = {d1:"premiere_decision_j", d2:"decision_apres_revue_j", d3:"acceptation_j", d4:"publication_en_ligne_j"};
   const val = k => DK[k] ? dj[DK[k]] : Array.isArray(g[k]) ? g[k].join(" ; ") : g[k];
   const rows = GLAB.map(([k,l]) => { const v = val(k); return v==null||v==="" ? "" : `<div class="kv"><span>${l}</span><b>${esc(String(v))}</b></div>`; }).join("");
+  const jj = J[i] || {}, warn = [], ga = /^(\d+) USD/.exec(g.apc||""), gf = /^(\d+) USD/.exec(g.frais_soumission||"");
+  if ((jj.oa||"").startsWith("Diamant") && ga && +ga[1] > 0) warn.push("classée « Diamant » (sans frais) mais un APC figure sur la page de la revue");
+  if ((jj.oa||"").startsWith("Diamant") && gf && +gf[1] > 0) warn.push("classée « Diamant » mais des frais de soumission sont indiqués");
+  if (g.modele_acces === "libre accès complet" && jj.oa === "Abonnement / hybride") warn.push("la page dit « libre accès complet », les bases disent « abonnement / hybride »");
+  if (jj.apc && ga && Math.abs(+ga[1] - jj.apc) / jj.apc > 0.1) warn.push(`deux montants d'APC différents (${jj.apc} USD dans les bases, ${ga[1]} USD sur la page)`);
   return `<div class="panel" style="padding:12px"><b>Guide aux auteurs : l'essentiel</b>
     <p class="note" style="margin:4px 0 8px">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
+    ${warn.length?`<div class="warn-box">À vérifier : ${esc(warn.join(" ; "))}.</div>`:""}
     <div class="grid2">${rows}</div>
     ${g.page?`<p class="note" style="margin:8px 0 0"><a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a></p>`:""}</div>`;
 }
