@@ -1,0 +1,18 @@
+{
+ "782": {
+  "references": "auteur-date (règles de la revue)",
+  "latex": "modèle ou consignes LaTeX",
+  "systeme_soumission": "par courriel",
+  "page": "https://nowpublishers.com/Journal/AuthorInstructions/MIC",
+  "verifie_le": "2026-12-25"
+ },
+ "2300": {
+  "resume_mots": 250,
+  "evaluation": "simple anonyme",
+  "lettre_accompagnement": "obligatoire",
+  "latex": "modèle ou consignes LaTeX",
+  "orcid": "mentionné",
+  "page": "https://epubs.siam.org/journal/sifin/instructions-for-authors",
+  "verifie_le": "2026-12-25"
+ }
+}

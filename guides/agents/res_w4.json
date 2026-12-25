@@ -1,0 +1,44 @@
+{
+ "1119": {
+  "pages_max": 30,
+  "resume_mots": 150,
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "page_titre_separee": "oui",
+  "page": "https://fitpublishing.com/journals/ijsf/international-journal-sport-finance-submission-guidelines",
+  "verifie_le": "2026-12-25"
+ },
+ "1039": {
+  "mots_max": 1500,
+  "references": "Chicago",
+  "page": "https://intosaijournal.org/submit-an-article/",
+  "verifie_le": "2026-12-25"
+ },
+ "780": {
+  "references": "Harvard",
+  "resume_structure": "obligatoire",
+  "codes_jel": "demandés ou mentionnés",
+  "systeme_soumission": "par courriel",
+  "latex": "modèle ou consignes LaTeX",
+  "page": "https://www.emerald.com/fteco/pages/author-guidelines",
+  "verifie_le": "2026-12-25"
+ },
+ "2494": {
+  "mots_max": 14000,
+  "pages_max": 40,
+  "resume_mots": 99,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "ScholarOne",
+  "donnees": "politique de données",
+  "orcid": "obligatoire",
+  "ia": "déclaration d'usage de l'IA générative",
+  "page": "https://www.cambridge.org/core/journals/journal-of-economic-history/information/author-instructions/preparing-your-materials",
+  "verifie_le": "2026-12-25"
+ },
+ "3092": {
+  "evaluation": "double anonyme",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://informahealthcare.com/journals/whsp20/about-this-journal",
+  "verifie_le": "2026-12-25"
+ }
+}

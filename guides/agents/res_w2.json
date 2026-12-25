@@ -1,0 +1,57 @@
+{
+ "485": {
+  "frais_soumission": "400 USD",
+  "systeme_soumission": "Editorial Express",
+  "page": "https://cfr.ivo-welch.org/submit/",
+  "verifie_le": "2026-12-25"
+ },
+ "955": {
+  "resume_mots": 250,
+  "resume_structure": "obligatoire",
+  "mots_cles": "jusqu'à 6",
+  "modele_acces": "libre accès complet",
+  "systeme_soumission": "ScholarOne",
+  "orcid": "mentionné",
+  "page": "https://www.emerald.com/journals/author-guidance/1652/eps-author-guidelines",
+  "verifie_le": "2026-12-25"
+ },
+ "1892": {
+  "resume_mots": 300,
+  "mots_cles": "4-5",
+  "codes_jel": "demandés ou mentionnés",
+  "references": "APA",
+  "preprints": "politique mentionnée",
+  "page": "https://cst.episciences.org/page/recommandations-aux-auteurs",
+  "verifie_le": "2026-12-25"
+ },
+ "2484": {
+  "resume_mots": 120,
+  "mots_cles": "5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://iupindia.in/author-guidelines.asp",
+  "verifie_le": "2026-12-25"
+ },
+ "43": {
+  "resume_mots": 100,
+  "systeme_soumission": "par courriel",
+  "page": "https://www.soa.org/globalassets/assets/files/static-pages/research/arch/2027/arch-2027-iss-1-editor-comments.pdf",
+  "verifie_le": "2026-12-25"
+ },
+ "2808": {
+  "resume_mots": 300,
+  "mots_cles": "jusqu'à 9",
+  "evaluation": "double anonyme",
+  "modele_acces": "libre accès complet",
+  "page": "https://academicjournals.org/journal/JAT/authors",
+  "verifie_le": "2026-12-25"
+ },
+ "3058": {
+  "mots_max": 2000,
+  "systeme_soumission": "par courriel",
+  "page_titre_separee": "oui",
+  "page": "https://bps.org.uk/contribute-psychologist",
+  "verifie_le": "2026-12-25"
+ }
+}

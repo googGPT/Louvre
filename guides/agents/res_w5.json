@@ -1,0 +1,28 @@
+{
+ "781": {
+  "resume_mots": 200,
+  "codes_jel": "demandés ou mentionnés",
+  "references": "auteur-date (règles de la revue)",
+  "latex": "modèle ou consignes LaTeX",
+  "systeme_soumission": "par courriel",
+  "page": "https://nowpublishers.com/Journal/AuthorInstructions/FIN",
+  "verifie_le": "2026-12-25"
+ },
+ "1046": {
+  "resume_mots": 200,
+  "resume_structure": "obligatoire",
+  "mots_cles": "jusqu'à 5",
+  "references": "APA",
+  "evaluation": "double anonyme",
+  "systeme_soumission": "par courriel",
+  "page": "https://ifhe.org/ejournal/author-information/submission-requirements-review-process",
+  "verifie_le": "2026-12-25"
+ },
+ "2920": {
+  "systeme_soumission": "ScholarOne",
+  "latex": "modèle ou consignes LaTeX",
+  "modele_acces": "hybride (libre accès optionnel)",
+  "page": "https://academic.oup.com/comjnl/pages/General_Instructions",
+  "verifie_le": "2026-12-25"
+ }
+}
