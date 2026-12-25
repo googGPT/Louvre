@@ -18,4 +18,5 @@ python3 extra_metrics.py                            # pays des auteurs, rétract
 python3 years.py                                    # nombre d'articles par année
 # 3. Fichiers du site
 python3 build_data.py                               # site/data/journaux.json et corpus.json
+python3 guides/appliquer_corrections.py                # corrections d'accès vérifiées (DOAJ, OpenAlex)
 echo "Terminé : $(date)"

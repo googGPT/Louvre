@@ -1,0 +1,31 @@
+{
+ "_lisez_moi": "Corrections du modèle d'accès et de l'APC quand la base (OpenAlex, 24 nov. 2026) contredisait la page officielle de la revue. Chaque ligne a été recoupée le 25 déc. 2026 avec le registre DOAJ (API publique doaj.org) ou la fiche OpenAlex du jour ; aucune valeur n'est estimée. Appliqué par appliquer_corrections.py après build_data.py.",
+ "verifie_le": "2026-12-25",
+ "revues": {
+  "865":  {"t": "IATSS Research", "oa": "Accès ouvert (APC)", "apc": 1450, "src": "DOAJ : APC 1 450 USD, exonérations possibles"},
+  "753":  {"t": "Financial Innovation", "oa": "Accès ouvert (APC)", "apc": 1750, "src": "DOAJ : APC 1 750 USD"},
+  "1711": {"t": "Journal of Real Estate Practice and Education", "oa": "Accès ouvert (APC)", "apc": 1350, "src": "DOAJ : APC 1 350 USD, exonérations possibles"},
+  "1775": {"t": "Journal of Sustainable Real Estate", "oa": "Accès ouvert (APC)", "apc": 1815, "src": "DOAJ : APC 1 815 USD, exonérations possibles"},
+  "2163": {"t": "Quantitative Economics", "oa": "Accès ouvert (APC)", "apc": 1000, "src": "DOAJ : APC 1 000 USD et autres frais, exonérations possibles"},
+  "2541": {"t": "Theoretical Economics", "oa": "Accès ouvert (APC)", "apc": 840, "src": "DOAJ : APC 840 USD et autres frais, exonérations possibles"},
+  "972":  {"t": "International Journal of Automation Technology", "oa": "Accès ouvert (APC)", "apc": 938, "src": "DOAJ : APC 150 000 JPY ; OpenAlex : 938 USD"},
+  "1849": {"t": "Jurnal Akuntansi dan Keuangan Indonesia", "oa": "Accès ouvert (APC)", "apc": 27, "src": "DOAJ : APC 500 000 IDR ; OpenAlex : 27 USD"},
+  "2069": {"t": "Pakistan Journal of Applied Economics", "oa": "Accès ouvert (APC)", "apc": 150, "src": "DOAJ : APC 150 USD"},
+  "1265": {"t": "Journal of Asia Entrepreneurship and Sustainability", "oa": "Accès ouvert (APC)", "apc": 1000, "src": "DOAJ : APC 1 000 USD"},
+  "279":  {"t": "Baltic Journal of Economics", "apc": 2370, "src": "DOAJ : APC 2 370 USD (même montant que la page de la revue)"},
+  "2939": {"t": "Journal of Responsible Innovation", "apc": 2840, "src": "DOAJ : APC 2 840 USD (même montant que la page de la revue)"},
+  "1252": {"t": "Journal of Applied Economics", "apc": 2840, "src": "DOAJ : APC 2 840 USD (même montant que la page de la revue)"},
+  "2188": {"t": "Regional Studies, Regional Science", "apc": 2370, "src": "DOAJ : APC 2 370 USD (même montant que la page de la revue)"},
+  "1824": {"t": "Journal of Transport and Land Use", "apc": 1500, "src": "DOAJ : APC 1 500 USD (même montant que la page de la revue)"},
+  "2746": {"t": "Journal of Medical Internet Research", "apc": 3350, "src": "DOAJ : APC 3 350 USD (même montant que la page de la revue)"},
+  "405":  {"t": "Cogent Business & Management", "apc": 2840, "src": "DOAJ : APC 2 840 USD (même montant que la page de la revue)"},
+  "406":  {"t": "Cogent Economics and Finance", "apc": 2840, "src": "DOAJ : APC 2 840 USD (même montant que la page de la revue)"},
+  "94":   {"t": "Algorithmic Finance", "apc": 4170, "src": "OpenAlex (25 déc. 2026) : 4 170 USD (même montant que la page de la revue)"},
+  "907":  {"t": "Information Polity", "apc": 4170, "src": "OpenAlex (25 déc. 2026) : 4 170 USD (même montant que la page de la revue)"},
+  "863":  {"t": "Human Systems Management", "apc": 4170, "src": "OpenAlex (25 déc. 2026) : 4 170 USD (même montant que la page de la revue)"},
+  "2577": {"t": "Transportation Journal", "apc": 3240, "src": "OpenAlex (25 déc. 2026) : 3 240 USD (même montant que la page de la revue)"},
+  "1000": {"t": "International Journal of Disaster Risk Reduction", "oa": "Accès ouvert (APC)", "apc": 2760, "src": "OpenAlex (25 déc. 2026) : revue en accès ouvert, comme l'indique sa page"},
+  "203":  {"t": "Asia-Pacific Management Review", "oa": "Accès ouvert (APC)", "apc": 2000, "src": "page de la revue relue le 25 déc. 2026 : accès ouvert, frais pris en charge par l'université éditrice pour une partie des articles"},
+  "1323": {"t": "Journal of Communication", "guide": {"modele_acces": "hybride (libre accès optionnel)"}, "src": "page de la revue relue le 25 déc. 2026 : libre accès optionnel"}
+ }
+}

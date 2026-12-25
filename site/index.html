@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
+<meta name="claude:search" content="Atlas Journaux est un annuaire de plus de 3 100 revues de gestion, d'économie et de finance avec leurs classements FNEGE, AJG/ABS, ABDC, FT50 et Scopus. On y filtre les revues, on lit leurs consignes aux auteurs, et on colle un résumé pour obtenir les revues les plus proches. Page claire à en-tête bleu nuit, en français, anglais et espagnol. Journal finder, journal ranking list, choix de revue.">
+<meta name="description" content="Choisir une revue de gestion, d'économie ou de finance : classements FNEGE, AJG/ABS, ABDC, FT50 et Scopus, consignes aux auteurs, frais, délais, et recherche de revues à partir d'un résumé.">
+<meta name="theme-color" content="#13233b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8922f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%2314202f'%3EAJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -30,6 +34,13 @@
     --hdr:#0a1220; --hdr2:#122038; --shadow:0 1px 2px rgba(0,0,0,.3); --shadow-hi:0 6px 24px rgba(0,0,0,.45);
     color-scheme: dark;
   }
+}
+:root[data-theme="dark"]{
+  --paper:#0e131a; --card:#161d27; --ink:#e8edf4; --muted:#9ba7b8; --line:#253041; --line2:#33405a;
+  --accent:#86b5f2; --accent-soft:#1b2b42; --gold:#e2b55e; --gold-soft:#33291a;
+  --good:#62cc98; --good-soft:#15301f; --warn:#f2b65c; --warn-soft:#33270f; --bad:#f28b81; --bad-soft:#3a1d1b;
+  --hdr:#0a1220; --hdr2:#122038; --shadow:0 1px 2px rgba(0,0,0,.3); --shadow-hi:0 6px 24px rgba(0,0,0,.45);
+  color-scheme: dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--body)}
@@ -156,13 +167,48 @@ th{font-weight:600}
 #v-sources .prose{max-width:1100px}
 footer{max-width:1440px;margin:10px auto 0;padding:22px 24px 34px;color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line)}
 footer a{color:var(--muted)}
+/* ---- compléments (déc. 2026) : accessibilité, fiches en sections, formulaires ---- */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:6px;background:var(--card);color:var(--ink);padding:8px 12px;border-radius:8px;z-index:30}
+.skip:focus{left:8px}
+.brand .bn{display:block;font-family:var(--display);font-weight:600;font-size:22px;line-height:1.1;color:var(--hdr-ink);letter-spacing:-.01em}
+@media (max-width:700px){.brand .bn{font-size:19px}}
+.rt{all:unset;cursor:pointer;font:inherit;color:inherit;display:inline}
+.rt:hover{text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+.rt:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.fgroup>label.ck,.ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--ink);text-transform:none;letter-spacing:0;cursor:pointer}
+.ck input{margin-top:3px;accent-color:var(--accent);flex:none}
+.quick button.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.hero.slim{padding:18px 22px 16px}
+.hero.slim h2{font-size:clamp(20px,2.4vw,26px);max-width:none}
+.hero.slim p{margin:4px 0 10px}
+details.opts{border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper)}
+details.opts>summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:14px}
+details.opts[open]{padding-bottom:12px}
+details.opts>.in{display:flex;flex-direction:column;gap:14px}
+.sec{display:flex;flex-direction:column;gap:8px}
+.sec>h3{font-family:var(--body);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);display:flex;align-items:center;gap:10px}
+.sec>h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.kv.tpl{border-style:dashed}
+.kv small{display:block;font-size:11.5px;color:var(--muted);font-weight:400;margin-top:2px}
+.cover{border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 8px 8px 0;padding:8px 11px;font-size:13px;color:var(--ink)}
+.dlgtop{display:flex;justify-content:space-between;gap:10px;align-items:start;position:sticky;top:-22px;background:var(--card);padding:10px 0 8px;margin-top:-10px;z-index:2;border-bottom:1px solid var(--line)}
+.copybox{width:100%;min-height:180px;font-family:var(--mono);font-size:12.5px}
+tr.row{display:table-row;box-shadow:none;border-radius:0;border:0}
+a.btn{text-decoration:none;display:inline-block}
+tr.row:hover{transform:none;background:var(--accent-soft)}
+.pick{flex:1;min-width:240px}
+@media (max-width:700px){.dlg{padding:16px 16px}.dlg h2{font-size:21px}.dlgtop{top:-16px}}
+@media print{header,footer,aside.filters,#otabs,.hero,.btn,#ftoggle,.toast{display:none !important} body{background:#fff} .panel,.row{box-shadow:none;border-color:#bbb} main{padding:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Aller au contenu</a>
 <header>
   <div class="top">
-    <a class="brand" href="#journaux"><span class="mark" aria-hidden="true">AJ</span><span><h1>Atlas Journaux</h1><small id="stamp" class="noi18n">chargement…</small></span></a>
-    <nav id="nav">
+    <a class="brand" href="#journaux"><span class="mark" aria-hidden="true">AJ</span><div><h1>Atlas Journaux</h1><small id="stamp" class="noi18n">chargement…</small></div></a>
+    <nav id="nav" aria-label="Rubriques">
       <a href="#journaux" data-v="journaux">Journaux</a>
       <a href="#ciblage" data-v="ciblage">Trouver mon journal</a>
       <a href="#outils" data-v="outils">Outils de soumission</a>
@@ -171,24 +217,24 @@ footer a{color:var(--muted)}
       <a href="#guide" data-v="guide">Mode d'emploi</a>
       <a href="#sources" data-v="sources">Sources et mentions</a>
     </nav>
-    <div class="langbox"><label for="lang" aria-hidden="true">🌐</label>
+    <div class="langbox"><label for="lang" class="sr">Langue</label>
     <select id="lang" aria-label="Langue / Language / Idioma"><option value="0">Français</option><option value="1">English</option><option value="2">Español</option></select></div>
   </div>
 </header>
 
-<main>
+<main id="main">
 <!-- ================= CATALOGUE ================= -->
 <section class="view" id="v-journaux">
   <div class="hero">
     <h2>Trouvez la bonne revue pour votre article</h2>
-    <p>Classements FNEGE, AJG/ABS, ABDC et FT50, indicateurs Scopus et OpenAlex, frais de soumission et accès ouvert, réunis sur une seule fiche par revue.</p>
+    <p>Classements FNEGE, AJG/ABS, ABDC et FT50, indicateurs Scopus et OpenAlex, consignes aux auteurs, frais de soumission et accès ouvert, réunis sur une seule fiche par revue.</p>
     <div class="searchbig"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input type="search" id="q" placeholder="Titre, ISSN, éditeur, thème…" aria-label="Recherche"></div>
-    <div class="quick"><button data-quick="ft">FT50</button><button data-quick="fn1">FNEGE 1* et 1</button><button data-quick="ajg4">AJG 4* et 4</button><button data-quick="diam">Accès ouvert sans frais</button><button data-quick="fr">Revues francophones</button><a class="btn ghost" href="#ciblage" style="padding:5px 12px;font-size:13px;border-radius:99px;text-decoration:none">Trouver mon journal à partir de mon résumé →</a></div>
+    <div class="quick"><button type="button" data-quick="ft">FT50</button><button type="button" data-quick="fn1">FNEGE 1* et 1</button><button type="button" data-quick="ajg4">AJG 4* et 4</button><button type="button" data-quick="diam">Accès ouvert sans frais</button><button type="button" data-quick="fr">Revues francophones</button><a class="btn ghost" href="#ciblage" style="padding:5px 12px;font-size:13px;border-radius:99px;text-decoration:none">Trouver mon journal à partir de mon résumé →</a><a class="btn ghost" href="#outils" style="padding:5px 12px;font-size:13px;border-radius:99px;text-decoration:none">Outils de soumission →</a></div>
   </div>
   <div class="summary" id="tiles"></div>
   <div class="layout">
-    <button class="btn ghost" id="ftoggle" aria-controls="filters" aria-expanded="false">Filtres</button>
+    <button type="button" class="btn ghost" id="ftoggle" aria-controls="filters" aria-expanded="false">Filtres</button>
     <aside class="filters closed" id="filters">
       <div class="fgroup"><span>FNEGE 2025</span><div class="chips" data-f="fn"></div></div>
       <div class="fgroup"><span>AJG / ABS 2024</span><div class="chips" data-f="ajg"></div></div>
@@ -200,7 +246,7 @@ footer a{color:var(--muted)}
       <div class="fgroup"><label for="apcmax">APC maximum (USD)</label><input type="number" id="apcmax" min="0" step="500" placeholder="sans limite"></div>
       <div class="fgroup"><label for="fnd">Domaine FNEGE</label><select id="fnd"><option value="">Tous</option></select></div>
       <div class="fgroup"><label for="ajgf">Champ AJG</label><select id="ajgf"><option value="">Tous</option></select></div>
-      <button class="btn ghost" id="reset">Effacer les filtres</button>
+      <button type="button" class="btn ghost" id="reset">Effacer les filtres</button>
     </aside>
     <div>
       <div class="bar"><span id="count"></span>
@@ -212,7 +258,7 @@ footer a{color:var(--muted)}
           <option value="h">h-index</option>
           <option value="apc">APC croissant</option>
           <option value="fee">Frais de soumission croissants</option>
-          <option value="t1">Délai de 1re décision (saisi)</option>
+          <option value="t1">Délai de 1re décision (quand il est connu)</option>
           <option value="frp">Part d'auteurs en France</option>
           <option value="gr">Croissance du volume publié</option>
           <option value="oap">Part en accès ouvert</option>
@@ -220,7 +266,7 @@ footer a{color:var(--muted)}
         </select>
       </div>
       <div class="list" id="list"></div>
-      <div class="more" id="morewrap"><button class="btn ghost" id="more">Afficher 50 de plus</button></div>
+      <div class="more" id="morewrap"><button type="button" class="btn ghost" id="more">Afficher 50 de plus</button></div>
     </div>
   </div>
 </section>
@@ -236,21 +282,23 @@ footer a{color:var(--muted)}
       <div class="fgroup"><label for="ca">Résumé</label><textarea id="ca" placeholder="Collez le résumé de votre article (en anglais)"></textarea></div>
       <div class="fgroup"><label for="ck">Mots-clés</label><input type="text" id="ck" placeholder="mot-clé 1; mot-clé 2; …"></div>
       <div class="fgroup"><label for="cm">Méthode (facultatif)</label><input type="text" id="cm" placeholder="ex. large language models; text analysis; difference-in-differences"><p class="note">Ces mots comptent 4 fois moins : ils décrivent votre méthode, pas votre sujet.</p></div>
+      <button type="button" class="btn" id="go">Trouver les journaux</button>
+      <button class="btn ghost" id="demo" type="button">Essayer avec un exemple</button>
+      <p class="note" style="margin:0">Le texte est analysé dans votre navigateur ; il n'est ni enregistré ni envoyé, sauf si vous cliquez sur « Affiner avec Claude ».</p>
+      <div class="fgroup"><label for="cw">Pertinence ← → prestige : <b id="cwv">30 %</b> prestige</label><input type="range" id="cw" min="0" max="80" value="30"></div>
+      <details class="opts" id="copts"><summary>Filtres et contraintes (facultatif)</summary><div class="in">
       <div class="fgroup"><span>Disciplines</span><div class="chips" data-c="disc"></div><p class="note">Aucune sélection : toutes les disciplines.</p></div>
       <div class="fgroup"><span>Garder seulement</span><div class="chips" data-c="keep"></div></div>
       <div class="fgroup"><label for="capc">APC maximum (USD)</label><input type="number" id="capc" min="0" step="500" placeholder="sans limite"></div>
       <div class="fgroup"><span>Contraintes de soumission (consignes des revues)</span>
-        <label><input type="checkbox" id="cs_free"> Soumission gratuite</label>
+        <label class="ck"><input type="checkbox" id="cs_free"> Écarter les revues à frais de soumission</label>
         <label for="cs_fn">FNEGE au moins</label><select id="cs_fn"><option value="">—</option><option>1*</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
         <label for="cs_words">Mon article fait (mots)</label><input type="number" id="cs_words" min="0" step="500" placeholder="ex. 9000">
         <label for="cs_eval">Évaluation</label><select id="cs_eval"><option value="">Peu importe</option><option>double anonyme</option><option>simple anonyme</option></select>
-        <label><input type="checkbox" id="cs_hl"> Pas de highlights obligatoires</label>
+        <label class="ck"><input type="checkbox" id="cs_hl"> Pas de highlights obligatoires</label>
         <button class="btn ghost" id="cs_save" type="button">Enregistrer comme mes critères</button>
         <p class="note">Une revue dont la consigne est inconnue n'est pas écartée.</p></div>
-      <div class="fgroup"><label for="cw">Pertinence ← → prestige : <b id="cwv">30 %</b> prestige</label><input type="range" id="cw" min="0" max="80" value="30"></div>
-      <button class="btn" id="go">Trouver les journaux</button>
-      <button class="btn ghost" id="demo" type="button">Essayer avec un exemple</button>
-      <p class="note">Le texte est analysé dans votre navigateur ; il n'est ni enregistré ni envoyé, sauf si vous cliquez sur « Affiner avec Claude ».</p>
+      </div></details>
     </aside>
     <div class="res">
       <div class="panel" id="cstatus"><p class="note">Le corpus de comparaison (articles 2021 et après, environ 100 par journal) se charge à la première recherche.</p></div>
@@ -287,7 +335,7 @@ footer a{color:var(--muted)}
 <!-- ================= FAVORIS ================= -->
 <section class="view" id="v-favoris">
   <div class="panel"><h2>Mes soumissions en cours</h2><div class="tablewrap" id="subtable"></div></div>
-  <div class="panel" style="margin-top:14px"><h2>Mes favoris</h2><p class="note" id="favnote"></p><div class="list" id="favlist"></div></div>
+  <div class="panel" style="margin-top:14px"><h2>Mes favoris</h2><p class="note" id="favnote"></p><div><button class="btn ghost" id="favcsv" type="button">Exporter mes favoris (CSV)</button></div><div class="list" id="favlist"></div></div>
 </section>
 
 <!-- ================= ACTUALISER ================= -->
@@ -315,7 +363,7 @@ footer a{color:var(--muted)}
   <div class="panel prose noi18n">
 <div data-lang="fr">
   <h2>Sources et mentions</h2>
-  <p>Atlas Journaux rassemble, pour plus de 3 100 revues, des classements et des indicateurs publiés par d'autres organisations. Chaque donnée reste la propriété de sa source. Dernière mise à jour des données : 23 novembre 2026.</p>
+  <p>Atlas Journaux rassemble, pour plus de 3 100 revues, des classements, des indicateurs et des consignes aux auteurs publiés par d'autres organisations. Chaque donnée reste la propriété de sa source. Dernière mise à jour : <span class="aj-built"></span> pour les classements et les indicateurs, <span class="aj-guides"></span> pour les consignes aux auteurs.</p>
   <h3>Classements</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Classement des revues scientifiques en sciences de gestion, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), éditions 2019, 2022 et 2025. Reproduit avec l'accord de la FNEGE.</p></div>
@@ -328,6 +376,9 @@ footer a{color:var(--muted)}
     <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, quartile et h-index, calculés par SCImago à partir de Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener">scimagojr.com</a></p></div>
     <div class="src"><h4>OpenAlex</h4><p>Éditeur, citations, nombre d'articles par année, pays des auteurs, accès ouvert, APC, statut DOAJ et articles utilisés pour la recherche par résumé. Données libres (CC0). Priem, Piwowar et Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener">openalex.org</a></p></div>
     <div class="src"><h4>Frais de soumission</h4><p>Compilation publique et collaborative des frais de soumission (consultée en avril 2026), complétée par les pages officielles de l'American Finance Association (Journal of Finance) et de la Society for Financial Studies (Review of Financial Studies), consultées en novembre 2026.</p></div>
+    <div class="src"><h4>Consignes aux auteurs</h4><p>Faits relevés sur la page officielle de chaque revue ou de son éditeur : longueurs, résumé, références, évaluation, frais, délais, taux d'acceptation. Aucun texte d'éditeur n'est recopié. Les délais et les taux d'acceptation ne sont publiés que par une minorité de revues, presque toutes chez Taylor &amp; Francis. Certaines règles (IA générative, prépublications, données) viennent du modèle commun de l'éditeur : elles sont signalées sur la fiche.</p></div>
+    <div class="src"><h4>Appels à contributions</h4><p>Relevés sur les pages officielles des éditeurs, des revues ou des sociétés savantes, pour les revues FNEGE 1*, 1, 2 et AJG 4*, 4. Liste partielle.</p></div>
+    <div class="src"><h4>Contrôle des accès (DOAJ, OpenAlex)</h4><p>Quand la base et la page d'une revue se contredisaient sur le libre accès ou sur l'APC, la fiche a été recoupée le 25 décembre 2026 avec le registre DOAJ et avec OpenAlex : 25 fiches ont été corrigées, les autres restent signalées « À vérifier ». <a href="https://doaj.org/" target="_blank" rel="noopener">doaj.org</a></p></div>
     <div class="src"><h4>Liens externes</h4><p>SciRev, Clarivate Master Journal List et les outils de recherche des éditeurs sont proposés en lien seulement : leur contenu n'est pas copié dans l'atlas.</p></div>
   </div>
   <h3>Méthodes</h3>
@@ -345,7 +396,7 @@ footer a{color:var(--muted)}
 </div>
 <div data-lang="en" hidden>
   <h2>Sources and credits</h2>
-  <p>Atlas Journaux brings together, for more than 3,100 journals, rankings and indicators published by other organisations. Each piece of data remains the property of its source. Data last updated: 23 November 2026.</p>
+  <p>Atlas Journaux brings together, for more than 3,100 journals, rankings, indicators and author guidelines published by other organisations. Each piece of data remains the property of its source. Last updated: <span class="aj-built"></span> for rankings and indicators, <span class="aj-guides"></span> for author guidelines.</p>
   <h3>Rankings</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Ranking of scientific journals in management, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), 2019, 2022 and 2025 editions. Reproduced with FNEGE's agreement.</p></div>
@@ -358,6 +409,9 @@ footer a{color:var(--muted)}
     <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, quartile and h-index, computed by SCImago from Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener">scimagojr.com</a></p></div>
     <div class="src"><h4>OpenAlex</h4><p>Publisher, citations, articles per year, author countries, open access, APC, DOAJ status and the articles used for abstract-based search. Open data (CC0). Priem, Piwowar and Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener">openalex.org</a></p></div>
     <div class="src"><h4>Submission fees</h4><p>Public collaborative compilation of submission fees (checked April 2026), supplemented by the official pages of the American Finance Association (Journal of Finance) and the Society for Financial Studies (Review of Financial Studies), checked November 2026.</p></div>
+    <div class="src"><h4>Author guidelines</h4><p>Facts recorded from the official page of each journal or its publisher: lengths, abstract, references, peer review, fees, turnaround, acceptance rate. No publisher text is copied. Turnaround times and acceptance rates are published by a minority of journals only, nearly all at Taylor &amp; Francis. Some rules (generative AI, preprints, data) come from the publisher's common template: the card flags them.</p></div>
+    <div class="src"><h4>Calls for papers</h4><p>Recorded from the official pages of publishers, journals or learned societies, for FNEGE 1*, 1, 2 and AJG 4*, 4 journals. Partial list.</p></div>
+    <div class="src"><h4>Access check (DOAJ, OpenAlex)</h4><p>Where the database and a journal's page disagreed on open access or on the APC, the card was cross-checked on 25 December 2026 against the DOAJ registry and OpenAlex: 25 cards were corrected, the others remain flagged "To check". <a href="https://doaj.org/" target="_blank" rel="noopener">doaj.org</a></p></div>
     <div class="src"><h4>External links</h4><p>SciRev, Clarivate Master Journal List and publishers' journal finders are offered as links only: their content is not copied into the atlas.</p></div>
   </div>
   <h3>Methods</h3>
@@ -375,7 +429,7 @@ footer a{color:var(--muted)}
 </div>
 <div data-lang="es" hidden>
   <h2>Fuentes y créditos</h2>
-  <p>Atlas Journaux reúne, para más de 3 100 revistas, clasificaciones e indicadores publicados por otras organizaciones. Cada dato sigue siendo propiedad de su fuente. Última actualización de los datos: 23 de noviembre de 2026.</p>
+  <p>Atlas Journaux reúne, para más de 3 100 revistas, clasificaciones, indicadores y normas para autores publicados por otras organizaciones. Cada dato sigue siendo propiedad de su fuente. Última actualización: <span class="aj-built"></span> para las clasificaciones y los indicadores, <span class="aj-guides"></span> para las normas para autores.</p>
   <h3>Clasificaciones</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Clasificación de revistas científicas en ciencias de gestión, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), ediciones 2019, 2022 y 2025. Reproducida con el acuerdo de la FNEGE.</p></div>
@@ -388,6 +442,9 @@ footer a{color:var(--muted)}
     <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, cuartil e índice h, calculados por SCImago a partir de Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener">scimagojr.com</a></p></div>
     <div class="src"><h4>OpenAlex</h4><p>Editorial, citas, artículos por año, países de los autores, acceso abierto, APC, estado DOAJ y artículos usados para la búsqueda por resumen. Datos abiertos (CC0). Priem, Piwowar y Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener">openalex.org</a></p></div>
     <div class="src"><h4>Tasas de envío</h4><p>Recopilación pública y colaborativa de tasas de envío (consultada en abril de 2026), completada con las páginas oficiales de la American Finance Association (Journal of Finance) y de la Society for Financial Studies (Review of Financial Studies), consultadas en noviembre de 2026.</p></div>
+    <div class="src"><h4>Normas para autores</h4><p>Datos recogidos en la página oficial de cada revista o de su editorial: extensión, resumen, referencias, evaluación, tasas, plazos, tasa de aceptación. No se copia ningún texto de las editoriales. Solo una minoría de revistas publica sus plazos y su tasa de aceptación, casi todas de Taylor &amp; Francis. Algunas reglas (IA generativa, preprints, datos) proceden del modelo común de la editorial: la ficha las señala.</p></div>
+    <div class="src"><h4>Convocatorias de artículos</h4><p>Recogidas en las páginas oficiales de editoriales, revistas o sociedades científicas, para las revistas FNEGE 1*, 1, 2 y AJG 4*, 4. Lista parcial.</p></div>
+    <div class="src"><h4>Control del acceso (DOAJ, OpenAlex)</h4><p>Cuando la base y la página de una revista se contradecían sobre el acceso abierto o el APC, la ficha se contrastó el 25 de diciembre de 2026 con el registro DOAJ y con OpenAlex: se corrigieron 25 fichas y las demás siguen marcadas «Por verificar». <a href="https://doaj.org/" target="_blank" rel="noopener">doaj.org</a></p></div>
     <div class="src"><h4>Enlaces externos</h4><p>SciRev, Clarivate Master Journal List y los buscadores de las editoriales se ofrecen solo como enlaces: su contenido no se copia en el atlas.</p></div>
   </div>
   <h3>Métodos</h3>
@@ -417,10 +474,22 @@ footer a{color:var(--muted)}
       <li><b>Scopus</b> : un journal est marqué « Scopus » s'il a un SJR dans la dernière année SCImago. Le quartile affiché est recalculé par catégorie à partir des valeurs SJR (meilleur quartile du journal), il peut différer de quelques rangs du quartile officiel de SCImago.</li>
       <li><b>Accès et coût</b> (OpenAlex) : abonnement/hybride, accès ouvert avec frais de publication (APC) ou accès ouvert sans frais (« diamant »), présence dans le DOAJ, montant de l'APC en dollars.</li>
       <li><b>Activité et influence</b> : citations moyennes à 2 ans (proche d'un facteur d'impact), h-index, nombre d'articles par an, année de création.</li>
-      <li><b>Frais de soumission</b> : 91 revues (surtout finance, économie, comptabilité). Source : pages officielles pour le Journal of Finance et la Review of Financial Studies ; pour les autres, une compilation publique (« submission-fees-public », consultée en avril 2026) qui renvoie à chaque page éditeur. Vérifiez toujours avant de soumettre : les montants changent, et beaucoup de revues remboursent en cas de rejet rapide.</li>
+      <li><b>Frais de soumission</b> : montant connu pour environ 90 revues (surtout finance, économie, comptabilité), complété par ce que disent les consignes aux auteurs. « Aucun mentionné » veut dire que la page de la revue n'en parle pas : ce n'est pas une gratuité confirmée. Source : pages officielles pour le Journal of Finance et la Review of Financial Studies ; pour les autres, une compilation publique (« submission-fees-public », consultée en avril 2026) qui renvoie à chaque page éditeur. Vérifiez toujours avant de soumettre : les montants changent, et beaucoup de revues remboursent en cas de rejet rapide.</li>
       <li><b>Auteurs et activité</b> (OpenAlex, articles depuis 2021) : pays des auteurs, part d'articles avec un auteur en France, croissance du volume publié sur 3 ans, part en accès ouvert, articles rétractés.</li>
-      <li><b>Délais et taux d'acceptation</b> : aucune base publique ne les donne pour toutes les revues. Les éditeurs les affichent sur la page de chaque revue (Elsevier « Journal insights », Springer « Submission to first decision », Taylor &amp; Francis « Speed/acceptance »). Recopiez-les dans la fiche : ils sont gardés dans votre navigateur. Votre propre suivi de soumission calcule vos délais réels.</li>
+      <li><b>Consignes aux auteurs</b> : pour environ 2 500 revues, la fiche résume les consignes de la page officielle (longueur, résumé, mots-clés, style de références, type d'évaluation, frais, pièces à joindre). Une case absente veut dire « non trouvé », pas « non exigé ». Un cadre en pointillés signale une règle commune à presque toutes les revues du même éditeur (IA générative, prépublications, données) : elle vient du modèle de l'éditeur. Un encadré « À vérifier » apparaît quand deux sources se contredisent.</li>
+      <li><b>Délais et taux d'acceptation</b> : seule une minorité de revues les publie. L'atlas les a pour environ 360 revues (délai de 1re décision) et 325 revues (taux d'acceptation), presque toutes chez Taylor &amp; Francis, plus quelques revues Elsevier. Les filtres et les outils qui s'appuient sur ces chiffres ne couvrent donc que ces revues. Pour les autres, vous pouvez recopier dans la fiche les chiffres de la page de l'éditeur : ils sont gardés dans votre navigateur. Votre propre suivi de soumission calcule vos délais réels.</li>
       <li><b>Thématiques</b> : à défaut des « aims & scope » rédigés par les éditeurs (non disponibles en masse), chaque fiche montre les thèmes OpenAlex les plus fréquents et les mots-clés propres au journal, calculés sur ses articles récents. Le lien « site du journal » mène aux aims & scope officiels.</li>
+    </ul>
+    <h3>Les outils de soumission</h3>
+    <ul>
+      <li><b>Filtrer par consignes</b> : revues qui respectent vos contraintes (longueur, type d'évaluation, frais, délai, classement). La liste s'exporte en CSV.</li>
+      <li><b>Mon manuscrit passe-t-il ?</b> : vous décrivez votre manuscrit, l'outil range les revues selon le nombre de changements à faire.</li>
+      <li><b>Liste de contrôle</b> : pièces à préparer pour une revue et squelette de lettre à l'éditeur.</li>
+      <li><b>Cascade de soumissions</b> : chance d'acceptation et temps passé pour une suite de revues. Calcul simplifié, limité aux revues qui publient leur taux et leur délai.</li>
+      <li><b>Comparer des revues</b> : jusqu'à 5 revues ligne par ligne.</li>
+      <li><b>Après un refus</b> : revues où l'article repart avec le moins de remise en forme.</li>
+      <li><b>Revues sous-cotées</b> : bon classement, taux d'acceptation élevé et réponse rapide. Limité aux revues qui publient ces chiffres.</li>
+      <li><b>Appels à contributions</b> : numéros spéciaux ouverts, triés par date limite.</li>
     </ul>
     <h3>Le score de prestige (tri)</h3>
     <p>Il sert seulement à trier. Points : FNEGE 1* = 5, 1 = 4, 2 = 3, 3 = 2, 4 = 1 ; AJG 4* = 5, 4 = 4, 3 = 3, 2 = 2, 1 = 1 ; ABDC A* = 4, A = 3, B = 2, C = 1 ; FT50 = +2 ; le meilleur des trois classements compte en entier, les autres pour un quart.</p>
@@ -436,7 +505,7 @@ footer a{color:var(--muted)}
     </ol>
     <p class="note"><b>Test (novembre 2026)</b> : 500 articles publiés en 2026, tirés au hasard dans 500 revues de l'atlas et retirés des données de l'outil pendant le test. Plusieurs approches ont été comparées sur les mêmes articles : TF-IDF seul, centroïde de Rocchio, BM25, vraisemblance avec lissage de Dirichlet (Zhai et Lafferty, 2001), plus proches voisins (Yang, 1999) et leurs mélanges. Le mélange retenu place la vraie revue parmi les 10 premières propositions pour 51 % des articles (38 % avec l'algorithme d'origine), parmi les 25 premières pour 63 % (51 %), avec un rang médian de 9 (25). La vraie revue n'est pas toujours la meilleure cible : ce test mesure surtout que l'outil reconnaît le domaine d'un article. Les réglages ont été choisis sur 200 autres articles.</p>
     <p class="note">Limites : la comparaison repose sur les mots (le bouton Claude ajoute le sens) ; un journal très récent ou peu présent dans OpenAlex peut être sous-estimé ; vérifiez toujours les aims & scope et les derniers numéros avant de soumettre.</p>
-  <h3>Corrections apportées aux données (novembre 2026)</h3>
+  <h3>Corrections apportées aux données (novembre et décembre 2026)</h3>
 <ul>
 <li><b>ISSN erronés dans le fichier FNEGE 2025</b>, corrigés : Appetite, Systems Research and Behavioral Science, Current Sociology, IEEE Transactions on Human-Machine Systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems figure deux fois dans le fichier (rangs 3 et 2) : le rang 3 est retenu. Trois revues apparaissent en double sous deux graphies (Business Ethics, the Environment &amp; Responsibility ; Data Base for Advances in Information Systems ; The Learning Organization) : une seule fiche est gardée.</li>
 <li><b>Revues renommées reliées à leur fiche OpenAlex actuelle</b> : Latin American Journal of Economics, Management &amp; Prospective, Asia-Pacific Sustainable Development Journal, Career Development and Transition for Exceptional Individuals, Computer Law &amp; Security Review, Environment and Planning B et C, IISE Transactions, IUP Journal of Accounting Research &amp; Audit Practices, Journal of Management History, Journal of Statistics and Data Science Education, Schmalenbach Journal of Business Research.</li>
@@ -444,6 +513,7 @@ footer a{color:var(--muted)}
 <li><b>Revues distinctes séparées</b> : Evolutionary Computation et IEEE Transactions on Evolutionary Computation ; Eurasian Economic Review et Eurasian Business Review ; IISE Transactions et sa revue d'ergonomie.</li>
 <li><b>Vérification des 99 écarts de nom avec OpenAlex</b> : 92 sont la même revue sous un nom abrégé, une autre langue (portugais, espagnol, italien, allemand, roumain, coréen, bulgare, arabe) ou un ancien nom (ex. Journal of Management Education, anciennement Organizational Behavior Teaching Review) ; les autres ont été corrigés ci-dessus.</li>
 <li><b>Doublons AJG supprimés</b> : 26 revues de l'AJG 2024 apparaissaient deux fois parce que l'AJG les nomme autrement (par exemple « MIS Quarterly: Management Information Systems », « Voluntas », « Transportation Research, Series B »). Chacune est maintenant rattachée à sa fiche unique, avec ses rangs FNEGE, AJG et ABDC réunis. Les totaux correspondent exactement aux fichiers sources : 889 FNEGE, 1 822 AJG, 2 649 ABDC, 50 FT50.</li>
+<li><b>Décembre 2026</b> : 25 fiches où la base et la page de la revue se contredisaient sur le libre accès ou sur l'APC ont été corrigées après recoupement avec le registre DOAJ et OpenAlex (par exemple, dix revues classées « sans frais » alors qu'elles facturent un APC). Les frais « non mentionnés » ne sont plus comptés comme une soumission gratuite. Les ISSN répétés deux fois ont été dédoublonnés.</li>
 <li><b>Garde-fous</b> : pas de pourcentage calculé sur moins de 20 articles ; croissance affichée seulement si l'année de référence compte au moins 20 articles ; un avertissement signale les revues sans aucun article indexé par OpenAlex depuis 2024 (compté année par année).</li>
 </ul><h3>Autres outils pour choisir une revue</h3>
 <p class="note">Ces outils complètent l'atlas ; aucun ne réunit à la fois les classements français et anglais, les frais et la recherche par résumé.</p>
@@ -461,10 +531,22 @@ footer a{color:var(--muted)}
 <li><b>Scopus</b>: a journal is marked "Scopus" if it has an SJR in the latest SCImago year. The quartile shown is recomputed by category from SJR values (the journal's best quartile) and may differ slightly from SCImago's official quartile.</li>
 <li><b>Access and cost</b> (OpenAlex): subscription/hybrid, open access with article processing charges (APC) or fee-free open access ("diamond"), DOAJ listing, APC amount in dollars.</li>
 <li><b>Activity and influence</b>: 2-year mean citations (close to an impact factor), h-index, articles per year, founding year.</li>
-<li><b>Submission fees</b>: 91 journals (mainly finance, economics, accounting). Source: official pages for the Journal of Finance and the Review of Financial Studies; for the others, a public compilation ("submission-fees-public", checked in April 2026) linking to each publisher page. Always check before submitting.</li>
+<li><b>Submission fees</b>: amount known for about 90 journals (mainly finance, economics, accounting), supplemented by what the author guidelines say. "None mentioned" means the journal's page is silent: it is not a confirmed absence of fees. Source: official pages for the Journal of Finance and the Review of Financial Studies; for the others, a public compilation ("submission-fees-public", checked in April 2026) linking to each publisher page. Always check before submitting.</li>
 <li><b>Authors and output</b> (OpenAlex, articles since 2021): authors' countries, share of articles with an author in France, 3-year growth in output, open access share, retracted articles.</li>
-<li><b>Turnaround and acceptance rates</b>: no public database covers all journals. Publishers show them on each journal page (Elsevier "Journal insights", Springer "Submission to first decision", Taylor &amp; Francis "Speed/acceptance"). Copy them into the card: they are saved in your browser. Your own submission log computes your real turnaround times.</li>
+<li><b>Author guidelines</b>: for about 2,500 journals, the card summarises the official page (length, abstract, keywords, reference style, type of peer review, fees, documents to attach). A missing box means "not found", not "not required". A dashed frame marks a rule shared by nearly all journals of the same publisher (generative AI, preprints, data): it comes from the publisher's template. A "To check" box appears when two sources disagree.</li>
+<li><b>Turnaround and acceptance rates</b>: only a minority of journals publish them. The atlas has them for about 360 journals (time to first decision) and 325 journals (acceptance rate), nearly all at Taylor &amp; Francis, plus a few Elsevier journals. Filters and tools that rely on these figures therefore cover those journals only. For the others, you can copy the figures from the publisher's page into the card: they are saved in your browser. Your own submission log computes your real turnaround times.</li>
 <li><b>Topics</b>: since publishers' aims &amp; scope are not available in bulk, each card shows the most frequent OpenAlex topics and journal-specific keywords computed from recent articles. The "journal website" link leads to the official aims &amp; scope.</li>
+</ul>
+<h3>Submission tools</h3>
+<ul>
+<li><b>Filter by guidelines</b>: journals that meet your constraints (length, type of peer review, fees, turnaround, ranking). The list can be exported as CSV.</li>
+<li><b>Does my manuscript fit?</b>: describe your manuscript; the tool sorts journals by the number of changes needed.</li>
+<li><b>Checklist</b>: documents to prepare for a journal and a cover letter skeleton.</li>
+<li><b>Submission cascade</b>: chance of acceptance and time spent for a sequence of journals. Simplified calculation, limited to journals that publish their rate and turnaround.</li>
+<li><b>Compare journals</b>: up to 5 journals line by line.</li>
+<li><b>After a rejection</b>: journals where the article can go with the least reformatting.</li>
+<li><b>Underrated journals</b>: good ranking, high acceptance rate and fast answer. Limited to journals that publish these figures.</li>
+<li><b>Calls for papers</b>: open special issues, sorted by deadline.</li>
 </ul>
 <h3>Prestige score (sorting)</h3>
 <p>Used for sorting only. Points: FNEGE 1* = 5, 1 = 4, 2 = 3, 3 = 2, 4 = 1; AJG 4* = 5, 4 = 4, 3 = 3, 2 = 2, 1 = 1; ABDC A* = 4, A = 3, B = 2, C = 1; FT50 = +2; the best of the three rankings counts in full, the others for a quarter.</p>
@@ -479,7 +561,7 @@ footer a{color:var(--muted)}
 <li>"Refine with Claude" sends your abstract and the top 15 journals to Claude, which re-ranks them by meaning (not just words) and justifies each choice.</li>
 </ol>
 <p class="note"><b>Test (November 2026)</b>: 500 articles published in 2026, drawn at random from 500 atlas journals and removed from the tool's data during the test. Several approaches were compared on the same articles: TF-IDF alone, Rocchio centroid, BM25, query likelihood with Dirichlet smoothing (Zhai and Lafferty, 2001), nearest neighbours (Yang, 1999) and blends of these. The retained blend places the actual journal among the top 10 suggestions for 51% of articles (38% with the original algorithm) and among the top 25 for 63% (51%), with a median rank of 9 (25). The actual journal is not always the best target: this test mainly shows that the tool recognises an article's field. Settings were chosen on 200 other articles.</p>
-<p class="note">Limits: the comparison relies on words (the Claude button adds meaning); a very new journal or one poorly covered by OpenAlex may be underrated; always check the aims &amp; scope and recent issues before submitting.</p><h3>Data corrections (November 2026)</h3>
+<p class="note">Limits: the comparison relies on words (the Claude button adds meaning); a very new journal or one poorly covered by OpenAlex may be underrated; always check the aims &amp; scope and recent issues before submitting.</p><h3>Data corrections (November and December 2026)</h3>
 <ul>
 <li><b>Wrong ISSNs in the FNEGE 2025 file</b>, corrected: Appetite, Systems Research and Behavioral Science, Current Sociology, IEEE Transactions on Human-Machine Systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems appears twice in the file (ranks 3 and 2): rank 3 is kept. Journals listed twice under two spellings are kept as a single record.</li>
 <li><b>Renamed journals linked to their current OpenAlex record</b>: Latin American Journal of Economics, Management &amp; Prospective, Asia-Pacific Sustainable Development Journal, Career Development and Transition for Exceptional Individuals, Computer Law &amp; Security Review, Environment and Planning B and C, IISE Transactions, IUP Journal of Accounting Research &amp; Audit Practices, Journal of Management History, Journal of Statistics and Data Science Education, Schmalenbach Journal of Business Research.</li>
@@ -487,6 +569,7 @@ footer a{color:var(--muted)}
 <li><b>Distinct journals separated</b>: Evolutionary Computation and IEEE Transactions on Evolutionary Computation; Eurasian Economic Review and Eurasian Business Review; IISE Transactions and its ergonomics journal.</li>
 <li><b>Check of the 99 name differences with OpenAlex</b>: 92 are the same journal under an abbreviated name, another language or a former name; the others were corrected above.</li>
 <li><b>AJG duplicates removed</b>: 26 AJG 2024 journals appeared twice because the AJG names them differently (for example "MIS Quarterly: Management Information Systems", "Voluntas", "Transportation Research, Series B"). Each is now attached to its single card, with its FNEGE, AJG and ABDC ranks together. Totals match the source files exactly: 889 FNEGE, 1,822 AJG, 2,649 ABDC, 50 FT50.</li>
+<li><b>December 2026</b>: 25 cards where the database and the journal's page disagreed on open access or on the APC were corrected after a cross-check with the DOAJ registry and OpenAlex (for example, ten journals listed as "no fees" although they charge an APC). Fees that are "not mentioned" no longer count as a free submission. ISSNs repeated twice were deduplicated.</li>
 <li><b>Safeguards</b>: no percentage computed on fewer than 20 articles; growth shown only if the base year has at least 20 articles; a warning flags journals with no article indexed by OpenAlex since 2024 (counted year by year).</li>
 </ul><h3>Other tools for choosing a journal</h3>
 <p class="note">These tools complement the atlas; none combines French and English rankings, fees and abstract-based search.</p>
@@ -504,10 +587,22 @@ footer a{color:var(--muted)}
 <li><b>Scopus</b>: una revista aparece como «Scopus» si tiene SJR en el último año de SCImago. El cuartil mostrado se recalcula por categoría a partir de los valores SJR (mejor cuartil de la revista) y puede diferir ligeramente del cuartil oficial de SCImago.</li>
 <li><b>Acceso y coste</b> (OpenAlex): suscripción/híbrida, acceso abierto con tasas de publicación (APC) o acceso abierto sin tasas («diamante»), presencia en DOAJ, importe del APC en dólares.</li>
 <li><b>Actividad e influencia</b>: citas medias a 2 años (cercanas a un factor de impacto), índice h, artículos por año, año de fundación.</li>
-<li><b>Tasas de envío</b>: 91 revistas (sobre todo finanzas, economía, contabilidad). Fuente: páginas oficiales del Journal of Finance y de la Review of Financial Studies; para las demás, una recopilación pública («submission-fees-public», consultada en abril de 2026) que enlaza con cada página editorial. Verifique siempre antes de enviar.</li>
+<li><b>Tasas de envío</b>: importe conocido para unas 90 revistas (sobre todo finanzas, economía, contabilidad), completado con lo que dicen las normas para autores. «Ninguna mencionada» significa que la página de la revista no dice nada: no es una gratuidad confirmada. Fuente: páginas oficiales del Journal of Finance y de la Review of Financial Studies; para las demás, una recopilación pública («submission-fees-public», consultada en abril de 2026) que enlaza con cada página editorial. Verifique siempre antes de enviar.</li>
 <li><b>Autores y volumen</b> (OpenAlex, artículos desde 2021): países de los autores, proporción de artículos con un autor en Francia, crecimiento del volumen en 3 años, proporción en acceso abierto, artículos retractados.</li>
-<li><b>Plazos y tasas de aceptación</b>: ninguna base pública los ofrece para todas las revistas. Las editoriales los muestran en la página de cada revista (Elsevier «Journal insights», Springer «Submission to first decision», Taylor &amp; Francis «Speed/acceptance»). Cópielos en la ficha: se guardan en su navegador. Su propio seguimiento de envío calcula sus plazos reales.</li>
+<li><b>Normas para autores</b>: para unas 2 500 revistas, la ficha resume la página oficial (extensión, resumen, palabras clave, estilo de referencias, tipo de evaluación, tasas, documentos que adjuntar). Una casilla ausente significa «no encontrado», no «no exigido». Un marco punteado señala una regla común a casi todas las revistas de la misma editorial (IA generativa, preprints, datos): procede del modelo de la editorial. Aparece un recuadro «Por verificar» cuando dos fuentes se contradicen.</li>
+<li><b>Plazos y tasas de aceptación</b>: solo una minoría de revistas los publica. El atlas los tiene para unas 360 revistas (plazo de 1.ª decisión) y 325 revistas (tasa de aceptación), casi todas de Taylor &amp; Francis, más algunas de Elsevier. Los filtros y las herramientas que usan estas cifras solo cubren esas revistas. Para las demás, puede copiar en la ficha las cifras de la página de la editorial: se guardan en su navegador. Su propio seguimiento de envío calcula sus plazos reales.</li>
 <li><b>Temas</b>: como el aims &amp; scope de las editoriales no está disponible de forma masiva, cada ficha muestra los temas OpenAlex más frecuentes y las palabras clave propias de la revista, calculados con sus artículos recientes. El enlace «web de la revista» lleva al aims &amp; scope oficial.</li>
+</ul>
+<h3>Herramientas de envío</h3>
+<ul>
+<li><b>Filtrar por normas</b>: revistas que cumplen sus condiciones (extensión, tipo de evaluación, tasas, plazo, clasificación). La lista se exporta en CSV.</li>
+<li><b>¿Encaja mi manuscrito?</b>: describa su manuscrito; la herramienta ordena las revistas según el número de cambios necesarios.</li>
+<li><b>Lista de control</b>: documentos que preparar para una revista y esquema de carta al editor.</li>
+<li><b>Cascada de envíos</b>: probabilidad de aceptación y tiempo empleado para una serie de revistas. Cálculo simplificado, limitado a las revistas que publican su tasa y su plazo.</li>
+<li><b>Comparar revistas</b>: hasta 5 revistas línea por línea.</li>
+<li><b>Tras un rechazo</b>: revistas a las que el artículo puede ir con el menor cambio de formato.</li>
+<li><b>Revistas infravaloradas</b>: buena clasificación, tasa de aceptación alta y respuesta rápida. Limitado a las revistas que publican estas cifras.</li>
+<li><b>Convocatorias de artículos</b>: números especiales abiertos, ordenados por fecha límite.</li>
 </ul>
 <h3>Puntuación de prestigio (orden)</h3>
 <p>Sirve solo para ordenar. Puntos: FNEGE 1* = 5, 1 = 4, 2 = 3, 3 = 2, 4 = 1; AJG 4* = 5, 4 = 4, 3 = 3, 2 = 2, 1 = 1; ABDC A* = 4, A = 3, B = 2, C = 1; FT50 = +2; la mejor de las tres clasificaciones cuenta entera, las demás un cuarto.</p>
@@ -522,7 +617,7 @@ footer a{color:var(--muted)}
 <li>«Afinar con Claude» envía su resumen y las 15 primeras revistas a Claude, que las reordena según el sentido (no solo las palabras) y justifica cada elección.</li>
 </ol>
 <p class="note"><b>Prueba (noviembre de 2026)</b>: 500 artículos publicados en 2026, extraídos al azar de 500 revistas del atlas y retirados de los datos de la herramienta durante la prueba. Se compararon varios enfoques con los mismos artículos: TF-IDF solo, centroide de Rocchio, BM25, verosimilitud con suavizado de Dirichlet (Zhai y Lafferty, 2001), vecinos más cercanos (Yang, 1999) y sus mezclas. La mezcla elegida sitúa la revista real entre las 10 primeras propuestas para el 51 % de los artículos (38 % con el algoritmo original) y entre las 25 primeras para el 63 % (51 %), con un puesto mediano de 9 (25). La revista real no siempre es el mejor objetivo: esta prueba muestra sobre todo que la herramienta reconoce el campo de un artículo. Los ajustes se eligieron con otros 200 artículos.</p>
-<p class="note">Límites: la comparación se basa en palabras (el botón de Claude añade el sentido); una revista muy reciente o poco presente en OpenAlex puede quedar infravalorada; verifique siempre el aims &amp; scope y los últimos números antes de enviar.</p><h3>Correcciones de los datos (noviembre de 2026)</h3>
+<p class="note">Límites: la comparación se basa en palabras (el botón de Claude añade el sentido); una revista muy reciente o poco presente en OpenAlex puede quedar infravalorada; verifique siempre el aims &amp; scope y los últimos números antes de enviar.</p><h3>Correcciones de los datos (noviembre y diciembre de 2026)</h3>
 <ul>
 <li><b>ISSN erróneos en el archivo FNEGE 2025</b>, corregidos: Appetite, Systems Research and Behavioral Science, Current Sociology, IEEE Transactions on Human-Machine Systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems aparece dos veces en el archivo (rangos 3 y 2): se conserva el rango 3. Las revistas listadas dos veces con dos grafías se conservan como una sola ficha.</li>
 <li><b>Revistas renombradas enlazadas con su ficha OpenAlex actual</b>: Latin American Journal of Economics, Management &amp; Prospective, Asia-Pacific Sustainable Development Journal, Career Development and Transition for Exceptional Individuals, Computer Law &amp; Security Review, Environment and Planning B y C, IISE Transactions, IUP Journal of Accounting Research &amp; Audit Practices, Journal of Management History, Journal of Statistics and Data Science Education, Schmalenbach Journal of Business Research.</li>
@@ -530,6 +625,7 @@ footer a{color:var(--muted)}
 <li><b>Revistas distintas separadas</b>: Evolutionary Computation e IEEE Transactions on Evolutionary Computation; Eurasian Economic Review y Eurasian Business Review; IISE Transactions y su revista de ergonomía.</li>
 <li><b>Revisión de las 99 diferencias de nombre con OpenAlex</b>: 92 son la misma revista con un nombre abreviado, en otro idioma o con un nombre anterior; las demás se corrigieron arriba.</li>
 <li><b>Duplicados AJG eliminados</b>: 26 revistas del AJG 2024 aparecían dos veces porque el AJG las nombra de otra forma (por ejemplo «MIS Quarterly: Management Information Systems», «Voluntas», «Transportation Research, Series B»). Cada una queda ahora unida a su ficha única, con sus rangos FNEGE, AJG y ABDC juntos. Los totales coinciden exactamente con los archivos fuente: 889 FNEGE, 1 822 AJG, 2 649 ABDC, 50 FT50.</li>
+<li><b>Diciembre de 2026</b>: se corrigieron 25 fichas en las que la base y la página de la revista se contradecían sobre el acceso abierto o el APC, tras contrastarlas con el registro DOAJ y con OpenAlex (por ejemplo, diez revistas clasificadas «sin tasas» aunque cobran un APC). Las tasas «no mencionadas» ya no cuentan como envío gratuito. Los ISSN repetidos dos veces se han unificado.</li>
 <li><b>Salvaguardas</b>: ningún porcentaje calculado con menos de 20 artículos; el crecimiento solo se muestra si el año base tiene al menos 20 artículos; un aviso señala las revistas sin ningún artículo indexado por OpenAlex desde 2024 (contado año por año).</li>
 </ul><h3>Otras herramientas para elegir revista</h3>
 <p class="note">Estas herramientas complementan el atlas; ninguna combina clasificaciones francesas e inglesas, tasas y búsqueda por resumen.</p>
@@ -545,10 +641,10 @@ footer a{color:var(--muted)}
 </main>
 <footer><span>Atlas Journaux</span><span>·</span><a href="#sources">Sources et mentions</a><span>·</span><a href="#guide">Mode d'emploi</a><span>·</span><span>Données indicatives : vérifiez toujours sur le site officiel de la revue.</span></footer>
 
-<dialog id="dlg"><div class="dlg" id="dlgc"></div></dialog>
+<dialog id="dlg" aria-labelledby="dlgt"><div class="dlg" id="dlgc"></div></dialog>
+<dialog id="cpd" aria-labelledby="cpdt"><div class="dlg"><div style="display:flex;justify-content:space-between;gap:10px;align-items:start"><h2 id="cpdt" style="font-size:20px"></h2><button class="btn ghost" id="cpdx" type="button">Fermer</button></div><p class="note" id="cpdn" style="margin:0"></p><textarea id="cpdta" class="copybox" readonly aria-labelledby="cpdt"></textarea><div><button class="btn" id="cpdc" type="button">Copier</button></div></div></dialog>
 <div class="toast" id="toast"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script src="i18n.js"></script>
 <script>
 "use strict";
@@ -565,6 +661,27 @@ let db = null, uid = null, sampleFn = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const toast = m => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 2600); };
+/* Dans la page Claude (artefact), les téléchargements directs, prompt() et print() sont refusés :
+   on passe par la capacité « downloads » si elle existe, sinon par une fenêtre « Copier ». Hors Claude, téléchargement classique. */
+const IN_CLAUDE = () => !!(window.claude && window.claude.use);
+function copyDialog(title, text, note){
+  $("#cpdt").textContent = title; $("#cpdn").textContent = note || ""; $("#cpdta").value = text;
+  $("#cpdx").onclick = () => $("#cpd").close();
+  $("#cpdc").onclick = () => { const ok = () => toast("Copié."), ko = () => { $("#cpdta").select(); toast("Texte sélectionné : copiez-le avec Ctrl+C."); };
+    try { navigator.clipboard.writeText(text).then(ok, ko); } catch(e){ ko(); } };
+  $("#cpd").showModal(); $("#cpdta").focus(); $("#cpdta").select();
+}
+async function saveFile(name, text){
+  if (IN_CLAUDE()) {
+    let dl = null; try { dl = await window.claude.use("downloads"); } catch(e){}
+    if (dl) try { await dl.save({ filename: name, data: "\ufeff" + text }); toast("Fichier enregistré."); return; } catch(e){ if (e && e.code === "declined") return; }
+    copyDialog(name, text, "Le téléchargement direct n'est pas possible dans cette page : copiez ce contenu, puis collez-le dans un tableur."); return;
+  }
+  const blob = new Blob(["\ufeff" + text], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+const plur = (n, one, many) => `${n.toLocaleString("fr-FR")} ${n > 1 ? many : one}`;
 
 /* ---------------- libellés ---------------- */
 const FOR = {"3501":"Comptabilité, audit","3502":"Banque, finance, investissement","3503":"Systèmes d'information de gestion","3504":"Services commerciaux","3505":"RH et relations sociales","3506":"Marketing","3507":"Stratégie, management, comportement organisationnel","3508":"Tourisme","3509":"Transport, logistique, supply chain","3599":"Autres (commerce, management)","3801":"Économie appliquée","3802":"Économétrie","3803":"Théorie économique","3899":"Autres (économie)"};
@@ -593,19 +710,20 @@ function badges(j){
   if (j.oa) out.push(`<span class="b ${j.oa.startsWith("Diamant")?"good":j.oa.startsWith("Accès")?"warn":""}">${esc(j.oa)}${j.apc?` · ${j.apc.toLocaleString("fr-FR")} $`:""}</span>`);
   if (j.fee===0) out.push(`<span class="b good">Soumission gratuite</span>`);
   else if (j.fee) out.push(`<span class="b warn">Soumission ${j.fee} $</span>`);
-  const fx = FACTS[j.i]; if (fx && fx.t1) out.push(`<span class="b">1re décision ~${esc(fx.t1)} j</span>`);
+  const t1 = d1Of(j); if (t1 != null) out.push(`<span class="b">1re décision ~${esc(t1)} j</span>`);
+  const st = STATUT(GUIDES[j.i] || {}); if (st) out.push(`<span class="b bad">${st}</span>`);
   if (j.fr) out.push(`<span class="b">Francophone</span>`);
   return out.join("");
 }
 function rowHTML(j, extra=""){
   const on = favs.has(j.i);
   const tier = (j.ft||j.fn==="1*"||j.ajg==="4*"||j.abdc==="A*") ? " t-top" : (j._p>=3 ? " t-hi" : "");
-  return `<div class="row${tier}" data-i="${j.i}" tabindex="0" role="button" aria-label="${esc(j.t)}">
-    <div><h3>${esc(j.t)}</h3>
+  return `<div class="row${tier}" data-i="${j.i}">
+    <div><h3><button type="button" class="rt">${esc(j.t)}</button></h3>
       <div class="sub">${esc(j.pub||"Éditeur inconnu")}${j.is&&j.is.length?` · <span class="mono">${esc(j.is.join(" / "))}</span>`:""}${j.fnd?` · ${esc(j.fnd)}`:""}${j.ajgf?` · ${esc(j.ajgf)}`:""}</div>
       <div class="badges" style="margin-top:6px">${badges(j)}</div>${extra}</div>
     <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px">
-      <button class="star ${on?"on":""}" data-fav="${j.i}" aria-label="${on?"Retirer des":"Ajouter aux"} favoris">${on?"★":"☆"}</button>
+      <button type="button" class="star ${on?"on":""}" data-fav="${j.i}" aria-pressed="${on}" aria-label="${on?"Retirer des favoris":"Ajouter aux favoris"}" title="${on?"Retirer des favoris":"Ajouter aux favoris"}">${on?"★":"☆"}</button>
       ${j.cit2!=null?`<span class="note">${j.cit2.toFixed(2)} cit./art.</span>`:""}
       ${j.sjr!=null?`<span class="note">SJR ${j.sjr}</span>`:""}
     </div></div>`;
@@ -613,27 +731,27 @@ function rowHTML(j, extra=""){
 
 /* ---------------- catalogue ---------------- */
 function buildFilters(){
-  for (const [k, vals] of Object.entries(RANKS)) $(`[data-f="${k}"]`).innerHTML = vals.map(v=>`<button class="chip" data-k="${k}" data-v="${v}">${v}</button>`).join("");
-  $(`[data-f="lists"]`).innerHTML = LISTS.map(([k,l])=>`<button class="chip" data-k="lists" data-v="${k}">${l}</button>`).join("");
-  $(`[data-f="fee"]`).innerHTML = FEEF.map(([k,l])=>`<button class="chip" data-k="fee" data-v="${k}">${l}</button>`).join("");
-  $(`[data-f="oa"]`).innerHTML = OAS.map(v=>`<button class="chip" data-k="oa" data-v="${v}">${v}</button>`).join("");
+  for (const [k, vals] of Object.entries(RANKS)) $(`[data-f="${k}"]`).innerHTML = vals.map(v=>`<button type="button" class="chip" aria-pressed="false" data-k="${k}" data-v="${v}">${v}</button>`).join("");
+  $(`[data-f="lists"]`).innerHTML = LISTS.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-k="lists" data-v="${k}">${l}</button>`).join("");
+  $(`[data-f="fee"]`).innerHTML = FEEF.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-k="fee" data-v="${k}">${l}</button>`).join("");
+  $(`[data-f="oa"]`).innerHTML = OAS.map(v=>`<button type="button" class="chip" aria-pressed="false" data-k="oa" data-v="${v}">${v}</button>`).join("");
   const dom = [...new Set(J.map(j=>j.fnd).filter(Boolean))].sort(), fld = [...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort();
   $("#fnd").insertAdjacentHTML("beforeend", dom.map(d=>`<option>${esc(d)}</option>`).join(""));
   $("#ajgf").insertAdjacentHTML("beforeend", fld.map(d=>`<option>${esc(d)}</option>`).join(""));
   $("#filters").addEventListener("click", e => {
     const c = e.target.closest(".chip"); if (!c) return;
     const s = F[c.dataset.k]; s.has(c.dataset.v) ? s.delete(c.dataset.v) : s.add(c.dataset.v);
-    c.classList.toggle("on"); shown = 50; render();
+    c.setAttribute("aria-pressed", String(c.classList.toggle("on"))); shown = 50; render();
   });
   for (const id of ["q","apcmax","fnd","ajgf","sort"]) $("#"+id).addEventListener("input", () => { shown = 50; render(); });
-  $("#reset").onclick = () => { for (const s of Object.values(F)) s.clear(); document.querySelectorAll("#filters .chip.on").forEach(c=>c.classList.remove("on")); for (const id of ["q","apcmax","fnd","ajgf"]) $("#"+id).value=""; render(); };
+  $("#reset").onclick = () => { for (const s of Object.values(F)) s.clear(); document.querySelectorAll("#filters .chip.on").forEach(c=>{ c.classList.remove("on"); c.setAttribute("aria-pressed","false"); }); for (const id of ["q","apcmax","fnd","ajgf"]) $("#"+id).value=""; render(); };
   $("#more").onclick = () => { shown += 50; render(); };
   $("#ftoggle").onclick = () => { const f = $("#filters"); const open = f.classList.toggle("closed") === false; $("#ftoggle").setAttribute("aria-expanded", String(open)); };
 }
 /* recherche insensible aux accents, à la ponctuation et aux espaces insécables */
 function fold(x){ return String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9@*]+/g," ").trim(); }
 function filtered(){
-  const q = fold($("#q").value), apc = parseFloat($("#apcmax").value), fnd = $("#fnd").value, ajgf = $("#ajgf").value;
+  const q = fold($("#q").value), qt = q.split(" ").filter(Boolean), apc = parseFloat($("#apcmax").value), fnd = $("#fnd").value, ajgf = $("#ajgf").value;
   return J.filter(j => {
     if (F.fn.size && !F.fn.has(j.fn)) return false;
     if (F.ajg.size && !F.ajg.has(j.ajg)) return false;
@@ -641,24 +759,24 @@ function filtered(){
     if (F.q.size && !F.q.has(j.q)) return false;
     for (const l of F.lists) if (!j[l]) return false;
     if (F.oa.size && !F.oa.has(j.oa)) return false;
-    if (F.fee.has("free") && j.fee !== 0) return false;
-    if (F.fee.has("paid") && !(j.fee > 0)) return false;
+    if (F.fee.has("free") && feeState(j) !== "free") return false;
+    if (F.fee.has("paid") && feeState(j) !== "paid") return false;
     if (F.fee.has("known") && j.fee == null) return false;
     if (!isNaN(apc) && (j.apc||0) > apc) return false;
     if (fnd && j.fnd !== fnd) return false;
     if (ajgf && j.ajgf !== ajgf) return false;
-    if (q) { const hay = j._hay || (j._hay = fold([j.t, j.fo||"", j.pub, (j.is||[]).join(" "), (j.top||[]).map(t=>t[0]+" "+t[1]).join(" "), (j.kw||[]).join(" ")].join(" "))); if (!hay.includes(q)) return false; }
+    if (q) { const hay = j._hay || (j._hay = fold([j.t, j.fo||"", j.pub, (j.is||[]).join(" "), (j.top||[]).map(t=>t[0]+" "+t[1]).join(" "), (j.kw||[]).join(" ")].join(" "))); if (!qt.every(t => hay.includes(t))) return false; }
     return true;
   });
 }
 function sorter(k){
   const num = (f, asc) => (a,b) => { const x=a[f], y=b[f]; if (x==null&&y==null) return 0; if (x==null) return 1; if (y==null) return -1; return asc? x-y : y-x; };
   return { prest:(a,b)=>b._p-a._p||((b.sjr||0)-(a.sjr||0)), sjr:num("sjr"), cit2:num("cit2"), h:num("h"), apc:num("apc",true), fee:num("fee",true), frp:num("frp"), gr:num("gr"), oap:num("oap"),
-    t1:(a,b)=>{ const x=+(FACTS[a.i]||{}).t1||null, y=+(FACTS[b.i]||{}).t1||null; if(!x&&!y) return 0; if(!x) return 1; if(!y) return -1; return x-y; }, t:(a,b)=>a.t.localeCompare(b.t) }[k];
+    t1:(a,b)=>{ const x=d1Of(a), y=d1Of(b); if(x==null&&y==null) return b._p-a._p; if(x==null) return 1; if(y==null) return -1; return x-y; }, t:(a,b)=>a.t.localeCompare(b.t) }[k];
 }
 function render(){
   const r = filtered().sort(sorter($("#sort").value));
-  $("#count").textContent = r.length > 1 ? `${r.length.toLocaleString("fr-FR")} journaux` : `${r.length} journal`;
+  $("#count").textContent = plur(r.length, "journal", "journaux");
   const nf = Object.values(F).reduce((a,s)=>a+s.size,0) + ["q","apcmax","fnd","ajgf"].filter(id=>$("#"+id).value).length;
   $("#ftoggle").textContent = nf ? `Filtres (${nf})` : "Filtres";
   $("#list").innerHTML = r.slice(0, shown).map(j=>rowHTML(j)).join("") || `<p class="note">Aucun journal ne correspond à ces filtres.</p>`;
@@ -680,61 +798,134 @@ function finderFor(j){
   return null;
 }
 const GLAB = [["mots_max","Longueur maximale (mots)"],["pages_max","Longueur maximale (pages)"],["autres_formats","Autres formats"],["resume_mots","Résumé (mots max.)"],["resume_structure","Résumé structuré"],["mots_cles","Mots-clés"],["codes_jel","Codes JEL"],["highlights","Highlights"],["resume_graphique","Résumé graphique"],["references","Style de références"],["evaluation","Évaluation"],["frais_soumission","Frais de soumission"],["apc","APC (libre accès)"],["modele_acces","Modèle d'accès"],["d1","1re décision (jours)"],["d2","Décision après évaluation (jours)"],["d3","Soumission → acceptation (jours)"],["d4","Acceptation → en ligne (jours)"],["publication_semaines","Soumission → publication (semaines, DOAJ)"],["taux_acceptation","Taux d'acceptation"],["systeme_soumission","Système de soumission"],["lettre_accompagnement","Lettre d'accompagnement"],["suggestion_evaluateurs","Suggestion d'évaluateurs"],["page_titre_separee","Page de titre séparée"],["orcid","ORCID"],["credit","Contributions des auteurs"],["donnees","Données"],["ia","IA générative"],["preprints","Prépublications"],["anglais","Anglais"],["latex","LaTeX"],["frais_couleur_ou_pages","Frais de couleur ou de pages"],["appels_a_contributions","Appels à contributions"],["source_fiche","Source de la fiche"],["consignes_en_ligne","Consignes en ligne"],["derniere_parution","Dernier article indexé"],["statut_revue","Statut de la revue"]];
+const GLABEL = Object.fromEntries(GLAB);
+/* Les consignes sont rangées par étape du travail de l'auteur. */
+const GGROUPS = [
+  ["Manuscrit", ["mots_max","pages_max","autres_formats","resume_mots","resume_structure","mots_cles","codes_jel","highlights","resume_graphique","references","anglais","latex"]],
+  ["Soumission et évaluation", ["evaluation","systeme_soumission","lettre_accompagnement","suggestion_evaluateurs","page_titre_separee","orcid","credit","donnees","ia","preprints"]],
+  ["Frais et accès", ["frais_soumission","apc","modele_acces","frais_couleur_ou_pages"]],
+  ["Délais et sélectivité", ["d1","d2","d3","d4","publication_semaines","taux_acceptation"]],
+  ["Autres informations", ["appels_a_contributions","source_fiche","consignes_en_ligne","derniere_parution","statut_revue"]]];
+/* Frais de soumission : « aucun mentionné » veut dire que la page n'en parle pas. Ce n'est pas une gratuité confirmée. */
+function feeState(j, g){
+  g = g || GUIDES[j.i] || {}; const f = g.frais_soumission || "";
+  if (j.fee > 0 || /^\d|^oui/.test(f)) return "paid";
+  if (j.fee === 0 || /^aucun \(indiqué/.test(f)) return "free";
+  return "unknown";
+}
+/* Délai de 1re décision : chiffre saisi par l'utilisateur, sinon chiffre publié par la revue. */
+function d1Of(j){ const f = +(FACTS[j.i] || {}).t1; if (f) return f; const d = (GUIDES[j.i] || {}).delais_jours; return d && d.premiere_decision_j != null ? d.premiere_decision_j : null; }
+/* Règles communes à un éditeur : un champ est marqué ainsi quand au moins 90 % des fiches de l'éditeur (20 fiches ou plus)
+   portent la même valeur. La valeur vient alors du gabarit de l'éditeur, pas d'un choix propre à la revue. */
+const TPL_FIELDS = ["ia","preprints","donnees","credit","orcid","anglais","references","evaluation","latex","page_titre_separee"];
+const TPL = new Map(), COVER = { real:0, taux:0, d1:0, tauxTF:0 };
+function prepGuides(){
+  const by = new Map(), TF = /Taylor & Francis|Routledge|Cogent|Informa/;
+  for (const [k, g] of Object.entries(GUIDES)){
+    const j = J[+k]; if (!j) continue;
+    if (/^\d+ ?%/.test(g.taux_acceptation || "")) { COVER.taux++; if (TF.test(j.pub || "")) COVER.tauxTF++; }
+    if ((g.delais_jours || {}).premiere_decision_j != null) COVER.d1++;
+    if (g.consignes_en_ligne || g.source_fiche) continue;
+    COVER.real++;
+    if (!j.pub) continue;
+    let p = by.get(j.pub); if (!p) by.set(j.pub, p = {});
+    for (const f of TPL_FIELDS){ const v = g[f]; if (v == null || v === "") continue; const m = p[f] || (p[f] = new Map()), s = String(v); m.set(s, (m.get(s) || 0) + 1); }
+  }
+  for (const [pub, p] of by){ const o = {};
+    for (const f of TPL_FIELDS){ const m = p[f]; if (!m) continue; let n = 0, best = null, bn = 0; for (const [v, c] of m){ n += c; if (c > bn){ bn = c; best = v; } } if (n >= 20 && bn / n >= 0.9) o[f] = best; }
+    if (Object.keys(o).length) TPL.set(pub, o); }
+}
+const isTpl = (j, g, f) => { const o = TPL.get(j.pub); return !!(o && o[f] != null && String(g[f]) === o[f]); };
+const STATUT = g => /cessé/.test(g.statut_revue || "") ? "A cessé de paraître" : g.statut_revue ? "N'accepte plus de soumissions" : "";
+function guideWarn(i){
+  const g = GUIDES[i] || {}, jj = J[i] || {}, warn = [], ga = /^(\d+) USD/.exec(g.apc||""), gf = /^(\d+) USD/.exec(g.frais_soumission||"");
+  if ((jj.oa||"").startsWith("Diamant") && ga && +ga[1] > 0) warn.push("Les bases (OpenAlex, DOAJ) classent la revue en accès ouvert sans frais, mais sa page affiche un APC. Il arrive qu'une institution paie ces frais à la place des auteurs : vérifiez sur la page de la revue.");
+  if ((jj.oa||"").startsWith("Diamant") && gf && +gf[1] > 0) warn.push("La revue est classée « Diamant » (sans frais), mais sa page indique des frais de soumission.");
+  if (g.modele_acces === "libre accès complet" && jj.oa === "Abonnement / hybride") warn.push("La page de la revue annonce un libre accès complet ; OpenAlex et le DOAJ ne le confirment pas.");
+  if (jj.apc && ga && Math.abs(+ga[1] - jj.apc) / jj.apc > 0.1) warn.push(`Deux montants d'APC différents : ${jj.apc} USD dans les bases, ${ga[1]} USD sur la page de la revue.`);
+  return warn;
+}
 function guideHTML(i){
   const g = GUIDES[i]; if (!g) return "";
-  const dj = g.delais_jours || {}, DK = {d1:"premiere_decision_j", d2:"decision_apres_revue_j", d3:"acceptation_j", d4:"publication_en_ligne_j"};
+  const jj = J[i] || {}, dj = g.delais_jours || {}, DK = {d1:"premiere_decision_j", d2:"decision_apres_revue_j", d3:"acceptation_j", d4:"publication_en_ligne_j"};
   const val = k => DK[k] ? dj[DK[k]] : Array.isArray(g[k]) ? g[k].join(" ; ") : g[k];
-  const rows = GLAB.map(([k,l]) => { const v = val(k); return v==null||v==="" ? "" : `<div class="kv"><span>${l}</span><b>${esc(String(v))}</b></div>`; }).join("");
-  const jj = J[i] || {}, warn = [], ga = /^(\d+) USD/.exec(g.apc||""), gf = /^(\d+) USD/.exec(g.frais_soumission||"");
-  if ((jj.oa||"").startsWith("Diamant") && ga && +ga[1] > 0) warn.push("classée « Diamant » (sans frais) mais un APC figure sur la page de la revue");
-  if ((jj.oa||"").startsWith("Diamant") && gf && +gf[1] > 0) warn.push("classée « Diamant » mais des frais de soumission sont indiqués");
-  if (g.modele_acces === "libre accès complet" && jj.oa === "Abonnement / hybride") warn.push("la page dit « libre accès complet », les bases disent « abonnement / hybride »");
-  if (jj.apc && ga && Math.abs(+ga[1] - jj.apc) / jj.apc > 0.1) warn.push(`deux montants d'APC différents (${jj.apc} USD dans les bases, ${ga[1]} USD sur la page)`);
-  return `<div class="panel" style="padding:12px"><b>Guide aux auteurs : l'essentiel</b>
-    <p class="note" style="margin:4px 0 8px">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
-    ${warn.length?`<div class="warn-box">À vérifier : ${esc(warn.join(" ; "))}.</div>`:""}
-    <div class="grid2">${rows}</div>
-    <p class="note" style="margin:8px 0 0">${g.page?`<a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a> · `:""}<a href="https://github.com/googGPT/atlas-journaux/issues/new?title=${encodeURIComponent("Correction : " + ((J[i]||{}).t||""))}&body=${encodeURIComponent("Revue : " + ((J[i]||{}).t||"") + " (id " + i + ")\nChamp à corriger :\nValeur exacte :\nSource (lien officiel) :")}" target="_blank" rel="noopener">Signaler une erreur</a></p></div>`;
+  let anyTpl = false, hasSel = false;
+  const groups = GGROUPS.map(([title, keys]) => {
+    const rows = keys.map(k => { const v = val(k); if (v == null || v === "") return "";
+      const tpl = isTpl(jj, g, k); if (tpl) anyTpl = true;
+      if (title === "Délais et sélectivité") hasSel = true;
+      const more = tpl ? `<small>Règle commune à l'éditeur</small>` : (k === "frais_soumission" && v === "aucun mentionné" ? `<small>La page n'en parle pas : à confirmer</small>` : "");
+      return `<div class="kv${tpl ? " tpl" : ""}"><span>${GLABEL[k]}</span><b>${esc(String(v))}</b>${more}</div>`; }).join("");
+    return rows ? `<div class="sec"><h3>${title}</h3><div class="grid2">${rows}</div></div>` : ""; }).join("");
+  const warn = guideWarn(i), real = !g.consignes_en_ligne && !g.source_fiche;
+  return `<div class="panel" style="padding:14px;gap:12px"><b>Consignes aux auteurs : l'essentiel</b>
+    <p class="note" style="margin:0">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
+    ${warn.length?`<div class="warn-box"><b>À vérifier</b><ul style="margin:4px 0 0;padding-left:18px">${warn.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
+    ${groups}
+    ${real && !hasSel?`<p class="cover" style="margin:0">Cette revue ne publie pas ses délais ni son taux d'acceptation sur sa page. Ces chiffres sont connus pour ${COVER.taux} revues seulement, presque toutes chez Taylor &amp; Francis.</p>`:""}
+    ${anyTpl?`<p class="note" style="margin:0">Cadre en pointillés : règle identique pour presque toutes les revues de cet éditeur dans l'atlas. Elle vient du modèle de l'éditeur ; la revue peut ajouter ses propres exigences.</p>`:""}
+    <p class="note" style="margin:0">${g.page?`<a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a> · `:""}<a href="https://github.com/googGPT/atlas-journaux/issues/new?title=${encodeURIComponent("Correction : " + (jj.t||""))}&body=${encodeURIComponent("Revue : " + (jj.t||"") + " (id " + i + ")\nChamp à corriger :\nValeur exacte :\nSource (lien officiel) :")}" target="_blank" rel="noopener">Signaler une erreur</a></p></div>`;
 }
 function openCard(i){
   const j = J[i]; if (!j) return;
-  const kv = (l,v) => v==null||v===""?"":`<div class="kv"><span>${l}</span><b>${v}</b></div>`;
+  const g = GUIDES[i] || {};
+  const kv = (l,v,small) => v==null||v===""?"":`<div class="kv"><span>${l}</span><b>${v}</b>${small?`<small>${small}</small>`:""}</div>`;
   const evol = (a,b,c) => [c,b,a].filter(x=>x!=null).join(" → ");
+  const sec = (t, body) => body.trim() ? `<div class="sec"><h3>${t}</h3><div class="grid2">${body}</div></div>` : "";
+  const fs = feeState(j, g), fx0 = FACTS[i] || {}, sb0 = SUBS[i] || {};
   $("#dlgc").innerHTML = `
-    <div style="display:flex;justify-content:space-between;gap:10px;align-items:start">
-      <h2>${esc(j.t)}</h2><button class="btn ghost" id="dlgx">Fermer</button></div>
+    <div class="dlgtop">
+      <h2 id="dlgt">${esc(j.t)}</h2><button class="btn ghost" id="dlgx" type="button">Fermer</button></div>
     <div class="badges">${badges(j)}</div>
+    ${g.statut_revue?`<div class="warn-box"><span>Statut de la revue :</span> <span>${esc(g.statut_revue)}</span></div>`:""}
     ${j.nt?`<div class="warn-box">Correction : ${esc(j.nt)}</div>`:""}
     ${j.noa?`<div class="warn-box">Revue non couverte par OpenAlex : pas de métriques de citations, d'auteurs ni d'articles.</div>`:""}
     ${j.oly===0?`<div class="warn-box">OpenAlex n'indexe aucun article de cette revue depuis 2018 : citations, pays des auteurs et articles proches sont absents ou anciens.</div>`:""}
     ${j.oly?`<div class="warn-box">OpenAlex n'indexe plus les articles de cette revue depuis ${j.oly} : citations, pays des auteurs et articles proches sont incomplets.</div>`:""}
-    <div class="grid2">
+    ${sec("Classements", `
       ${kv("FNEGE (2019 → 2022 → 2025)", j.fn||j.fn22||j.fn19 ? esc(evol(j.fn,j.fn22,j.fn19)) + (j.fnd?` · ${esc(j.fnd)}`:"") : "")}
       ${kv("AJG / ABS (2018 → 2021 → 2024)", j.ajg ? esc(evol(j.ajg,j.ajg21,j.ajg18)) + (j.ajgf?` · ${esc(j.ajgf)}`:"") : "")}
       ${kv("ABDC (2022 → 2025)", j.abdc ? esc(evol(j.abdc,j.abdc22,null)) + (j.for?` · ${esc(FOR[j.for]||"FoR "+j.for)}`:"") : "")}
       ${kv("FT50", j.ft ? "Oui (liste 2026)" : j.ftx ? "Retiré en avril 2026" : "")}
-      ${kv("Scopus (SCImago)", j.sc ? `Oui${j.q?` · ${j.q}`:""}${j.sjr!=null?` · SJR ${j.sjr}`:""}${j.sjry?` (${j.sjry})`:""}` : "Non trouvé")}
-      ${kv("Accès et frais", j.oa ? esc(j.oa) + (j.apc?` · APC ${j.apc.toLocaleString("fr-FR")} $`:"") + (j.doaj?" · DOAJ":"") : "")}
+      ${kv("Scopus (SCImago)", j.sc ? `Oui${j.q?` · ${j.q}`:""}${j.sjr!=null?` · SJR ${j.sjr}`:""}${j.sjry?` (${j.sjry})`:""}` : "Non trouvé")}`)}
+    ${sec("Accès et coûts", `
+      ${kv("Accès et frais", j.oa ? esc(j.oa) + (j.apc?` · APC ${j.apc.toLocaleString("fr-FR")} $`:"") + (j.doaj?" · DOAJ":"") : "", j.av ? esc("Recoupé : " + j.av) : "")}
+      ${kv("Frais de soumission", fs === "unknown" ? (g.frais_soumission === "aucun mentionné" ? "Aucun mentionné sur la page de la revue (à confirmer)" : "Inconnus (voir les instructions aux auteurs)") : (j.fee === 0 ? "Aucun" : j.fee ? `${j.fee} $` : esc(g.frais_soumission||"")) + (j.feeg ? " (guide aux auteurs)" : ""))}
+      ${kv("Articles en accès ouvert", j.oap!=null ? j.oap+" %" : "")}`)}
+    ${sec("Activité et influence", `
       ${kv("Citations moyennes à 2 ans", j.cit2!=null ? j.cit2.toFixed(2) : "")}
       ${kv("h-index", j.h)}
       ${kv("Articles l'an dernier", j.wy!=null ? j.wy : (j.noa ? "" : "0"))}
       ${kv("Articles au total", j.nw!=null ? j.nw.toLocaleString("fr-FR") : "")}
+      ${kv("Articles depuis 2021", j.n21!=null ? j.n21.toLocaleString("fr-FR") : "")}
+      ${kv("Croissance du volume (3 ans)", j.gr!=null ? (j.gr>0?"+":"")+j.gr+" %" : "")}
+      ${kv("Articles avec un auteur en France", j.frp!=null ? j.frp.toLocaleString("fr-FR")+" %" : (j.n21!=null && j.n21<20 ? "Trop peu d'articles pour calculer" : ""))}
+      ${kv("Articles rétractés (total)", j.ret ? j.ret : (j.oaid ? "0" : ""))}`)}
+    ${sec("Identité", `
       ${kv("Éditeur", esc(j.pub||""))}
       ${kv("Pays · création", [j.cc, j.y0].filter(Boolean).join(" · "))}
       ${kv("Ancien nom", esc(j.fo||""))}
       ${kv("ISSN", j.is ? `<span class="mono">${esc(j.is.join(" / "))}</span>` : "")}
-      ${kv("Société savante", esc((j.soc||[]).join(" ; ")))}
-      ${kv("Frais de soumission", j.fee==null ? "Inconnus (voir les instructions aux auteurs)" : (j.fee===0 ? "Aucun" : `${j.fee} $`) + (j.feeg ? " (guide aux auteurs)" : ""))}
-      ${kv("Articles depuis 2021", j.n21!=null ? j.n21.toLocaleString("fr-FR") : "")}
-      ${kv("Croissance du volume (3 ans)", j.gr!=null ? (j.gr>0?"+":"")+j.gr+" %" : "")}
-      ${kv("Articles en accès ouvert", j.oap!=null ? j.oap+" %" : "")}
-      ${kv("Articles avec un auteur en France", j.frp!=null ? j.frp.toLocaleString("fr-FR")+" %" : (j.n21!=null && j.n21<20 ? "Trop peu d'articles pour calculer" : ""))}
-      ${kv("Articles rétractés (total)", j.ret ? j.ret : (j.oaid ? "0" : ""))}
-    </div>
+      ${kv("Société savante", esc((j.soc||[]).join(" ; ")))}`)}
     ${guideHTML(i)}
     ${j.feed||j.feeu?`<p class="note" style="margin:0"><span>Frais :</span> <span>${esc(j.feed||"")}</span> ${j.feeu?`<a href="${esc(j.feeu)}" target="_blank" rel="noopener">Source</a>`:""} · ${j.fees==="officiel"?"page officielle consultée en novembre 2026":"compilation publique consultée en avril 2026, à vérifier avant de soumettre"}</p>`:""}
     ${j.ctry&&j.ctry.length?`<div><b>Pays des auteurs</b> <span class="note">(part des ${j.n21.toLocaleString("fr-FR")} articles 2021+ avec au moins un auteur du pays)</span><div class="badges" style="margin-top:6px">${j.ctry.map(c=>`<span class="b">${esc(c[0])} ${c[1]} %</span>`).join("")}</div></div>`:""}
-    <div class="panel" style="padding:12px"><b>Délais et taux publiés par la revue</b>
+    ${j.top&&j.top.length?`<div><b>Thèmes les plus publiés</b><div class="badges" style="margin-top:6px">${j.top.map(t=>`<span class="b">${esc(t[0])}</span>`).join("")}</div></div>`:""}
+    ${j.kw&&j.kw.length?`<div><b>Mots-clés propres au journal</b> <span class="note">(calculés sur ses articles 2021+)</span><div class="badges" style="margin-top:6px">${j.kw.map(t=>`<span class="b">${esc(t)}</span>`).join("")}</div></div>`:""}
+    <div id="dlgart"></div>
+    <details class="opts"${Object.keys(sb0).some(k=>sb0[k])?" open":""}><summary>Mon suivi de soumission</summary><div class="in">
+      <p class="note" style="margin:0">Notez vos dates : l'atlas calcule vos délais réels (visibles par vous seul).</p>
+      <div class="grid2">
+        <div class="fgroup"><label for="s_sub">Soumis le</label><input type="date" id="s_sub"></div>
+        <div class="fgroup"><label for="s_dec">1re décision le</label><input type="date" id="s_dec"></div>
+        <div class="fgroup"><label for="s_res">Décision</label><select id="s_res"><option value="">—</option><option>Rejet sans évaluation</option><option>Rejet après évaluation</option><option>Révision majeure</option><option>Révision mineure</option><option>Acceptation</option></select></div>
+        <div class="fgroup"><label for="s_rev">Révision renvoyée le</label><input type="date" id="s_rev"></div>
+        <div class="fgroup"><label for="s_acc">Accepté le</label><input type="date" id="s_acc"></div>
+        <div class="fgroup"><label for="s_pub">Publié en ligne le</label><input type="date" id="s_pub"></div>
+      </div>
+      <p class="note" id="s_out" style="margin:0" aria-live="polite"></p>
+    </div></details>
+    <details class="opts"${Object.keys(fx0).some(k=>!["date","key"].includes(k))?" open":""}><summary>Saisir les délais et taux publiés par la revue</summary><div class="in">
       <p class="note" style="margin:0">Recopiez ici les chiffres de la page « Journal insights » ou « About this journal » de l'éditeur : ils restent enregistrés dans votre navigateur.</p>
       <div class="grid2" id="factform">
         <div class="fgroup"><label for="f_t1">Jours jusqu'à la 1re décision</label><input type="number" id="f_t1" min="0"></div>
@@ -746,23 +937,8 @@ function openCard(i){
         <div class="fgroup"><label for="f_if">Impact factor (Clarivate)</label><input type="number" id="f_if" min="0" step="0.1"></div>
         <div class="fgroup"><label for="f_src">Source et date</label><input type="text" id="f_src" placeholder="Page éditeur, nov. 2026"></div>
       </div>
-      <button class="btn ghost" id="factsave">Enregistrer ces chiffres</button>
-    </div>
-    <div class="panel" style="padding:12px"><b>Mon suivi de soumission</b>
-      <p class="note" style="margin:0">Notez vos dates : l'atlas calcule vos délais réels (visibles par vous seul).</p>
-      <div class="grid2">
-        <div class="fgroup"><label for="s_sub">Soumis le</label><input type="date" id="s_sub"></div>
-        <div class="fgroup"><label for="s_dec">1re décision le</label><input type="date" id="s_dec"></div>
-        <div class="fgroup"><label for="s_res">Décision</label><select id="s_res"><option value="">—</option><option>Rejet sans évaluation</option><option>Rejet après évaluation</option><option>Révision majeure</option><option>Révision mineure</option><option>Acceptation</option></select></div>
-        <div class="fgroup"><label for="s_rev">Révision renvoyée le</label><input type="date" id="s_rev"></div>
-        <div class="fgroup"><label for="s_acc">Accepté le</label><input type="date" id="s_acc"></div>
-        <div class="fgroup"><label for="s_pub">Publié en ligne le</label><input type="date" id="s_pub"></div>
-      </div>
-      <p class="note" id="s_out" style="margin:0"></p>
-    </div>
-    ${j.top&&j.top.length?`<div><b>Thèmes les plus publiés</b><div class="badges" style="margin-top:6px">${j.top.map(t=>`<span class="b">${esc(t[0])}</span>`).join("")}</div></div>`:""}
-    ${j.kw&&j.kw.length?`<div><b>Mots-clés propres au journal</b> <span class="note">(calculés sur ses articles 2021+)</span><div class="badges" style="margin-top:6px">${j.kw.map(t=>`<span class="b">${esc(t)}</span>`).join("")}</div></div>`:""}
-    <div id="dlgart"></div>
+      <div><button class="btn ghost" id="factsave" type="button">Enregistrer ces chiffres</button></div>
+    </div></details>
     <div class="fgroup"><label for="dlgnote">Mes notes sur ce journal</label><textarea id="dlgnote" placeholder="Délais, retours d'éditeurs, numéros spéciaux…">${esc(notes[i]||"")}</textarea></div>
     <div class="badges">
       ${j.url?`<a class="btn ghost" href="${esc(j.url)}" target="_blank" rel="noopener">Site du journal (aims & scope)</a>`:""}
@@ -771,10 +947,13 @@ function openCard(i){
       <a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent('site:scirev.org "'+j.t+'"')}" target="_blank" rel="noopener">Expériences SciRev</a>
       ${j.is&&j.is[0]?`<a class="btn ghost" href="https://mjl.clarivate.com/search-results?issn=${encodeURIComponent(j.is[0])}" target="_blank" rel="noopener">Web of Science (Clarivate)</a>`:""}
       ${finderFor(j)?`<a class="btn ghost" href="${finderFor(j)}" target="_blank" rel="noopener">Outil de l'éditeur pour cibler une revue</a>`:""}
-      <button class="btn" data-fav="${i}">${favs.has(i)?"Retirer des favoris":"Ajouter aux favoris"}</button>
+      ${typeof OT !== "undefined"?`<button class="btn ghost" type="button" id="dlgchk">Préparer ma soumission (liste de contrôle)</button><button class="btn ghost" type="button" id="dlgcmp">Ajouter au comparateur</button>`:""}
+      <button class="btn" type="button" data-fav="${i}">${favs.has(i)?"Retirer des favoris":"Ajouter aux favoris"}</button>
     </div>`;
   if (CORPUS && CORPUS.art[i]) $("#dlgart").innerHTML = `<b>Articles récents les plus cités</b><ul>${CORPUS.art[i].slice(0,5).map(a=>`<li>${a[1]?`<a href="https://doi.org/${esc(a[1])}" target="_blank" rel="noopener">${esc(a[0])}</a>`:esc(a[0])} <span class="note">(${a[2]}, ${a[3]} cit.)</span></li>`).join("")}</ul>`;
   $("#dlgx").onclick = () => $("#dlg").close();
+  if ($("#dlgchk")) $("#dlgchk").onclick = () => { OT.chk = i; OT.tab = "checklist"; $("#dlg").close(); if (location.hash === "#outils") renderOutils(); else location.hash = "#outils"; };
+  if ($("#dlgcmp")) $("#dlgcmp").onclick = () => { if (!OT.cmp.includes(i) && OT.cmp.length < 5) { OT.cmp.push(i); toast("Ajoutée au comparateur (Outils de soumission)."); } else toast(OT.cmp.includes(i) ? "Déjà dans le comparateur." : "Le comparateur est plein (5 revues)."); };
   const fx = FACTS[i] || {};
   for (const k of ["t1","tr","ta","tp","acc","desk","if","src"]) $("#f_"+k).value = fx[k] ?? "";
   $("#factsave").onclick = () => saveFacts(i);
@@ -782,7 +961,8 @@ function openCard(i){
   for (const k of ["sub","dec","res","rev","acc","pub"]) { $("#s_"+k).value = sb[k] || ""; $("#s_"+k).onchange = () => { SUBS[i] = Object.fromEntries(["sub","dec","res","rev","acc","pub"].map(x=>[x,$("#s_"+x).value])); subOut(i); saveMine(); }; }
   subOut(i);
   $("#dlgnote").onchange = e => { notes[i] = e.target.value; saveMine(); };
-  $("#dlg").showModal();
+  if (!$("#dlg").open) $("#dlg").showModal();
+  $("#dlgc").scrollTop = 0;
 }
 
 /* ---------------- délais publiés (partagés) et suivi personnel ---------------- */
@@ -830,12 +1010,13 @@ async function saveMine(){
 }
 function toggleFav(i){
   i = +i; favs.has(i) ? favs.delete(i) : favs.add(i); saveMine();
-  document.querySelectorAll(`[data-fav="${i}"]`).forEach(b => { const on = favs.has(i); if (b.classList.contains("star")) { b.classList.toggle("on", on); b.textContent = on?"★":"☆"; } else b.textContent = on?"Retirer des favoris":"Ajouter aux favoris"; });
+  document.querySelectorAll(`[data-fav="${i}"]`).forEach(b => { const on = favs.has(i); if (b.classList.contains("star")) { b.classList.toggle("on", on); b.textContent = on?"★":"☆"; b.setAttribute("aria-pressed", String(on)); for (const a of ["aria-label","title"]) b.setAttribute(a, on?"Retirer des favoris":"Ajouter aux favoris"); } else b.textContent = on?"Retirer des favoris":"Ajouter aux favoris"; });
   if (location.hash === "#favoris") renderFavs();
 }
 function renderFavs(){
   const r = [...favs].map(i=>J[i]).filter(Boolean).sort((a,b)=>b._p-a._p);
-  $("#favnote").textContent = r.length ? `${r.length} journal(aux) suivi(s). Les notes s'ouvrent dans chaque fiche.` : "Cliquez sur ☆ à côté d'un journal pour le suivre ici.";
+  $("#favnote").textContent = r.length ? `${plur(r.length, "journal suivi", "journaux suivis")}. Les notes s'ouvrent dans chaque fiche.` : "Cliquez sur ☆ à côté d'un journal pour le suivre ici.";
+  $("#favcsv").style.display = r.length ? "" : "none"; $("#favcsv").onclick = () => { if (typeof exportCSV === "function") exportCSV(r, "atlas_favoris.csv"); };
   $("#favlist").innerHTML = r.map(j=>rowHTML(j, notes[j.i]?`<p class="note" style="margin:6px 0 0">Note : ${esc(notes[j.i])}</p>`:"")).join("");
   const subs = Object.entries(SUBS).filter(([i,s])=>s && s.sub && J[i]);
   $("#subtable").innerHTML = subs.length ? `<table><thead><tr><th>Revue</th><th>Soumis</th><th>1re décision</th><th>Décision</th><th>Jours</th><th>Acceptation (jours)</th></tr></thead><tbody>${subs.map(([i,s])=>`<tr><td>${esc(J[i].t)}</td><td>${esc(s.sub)}</td><td>${esc(s.dec||"en attente")}</td><td>${esc(s.res||"")}</td><td>${days(s.sub, s.dec||new Date().toISOString().slice(0,10))}${s.dec?"":" (en cours)"}</td><td>${days(s.sub,s.acc)??""}</td></tr>`).join("")}</tbody></table>` : `<p class="note">Aucune soumission suivie : ouvrez la fiche d'une revue et remplissez « Mon suivi de soumission ».</p>`;
@@ -977,7 +1158,7 @@ function fillCrit(p, c){ const el = id => document.getElementById(p+id); if (!el
   el("free").checked = !!c.free; el("fn").value = c.fn||""; el("words").value = c.words||""; el("eval").value = c.ev||""; el("hl").checked = !!c.hl; }
 function myCrit(){ try { return JSON.parse(localStorage.getItem("aj-crit")||"null"); } catch(e){ return null; } }
 function critOk(j, c){ if (!c || !Object.keys(c).length) return true; const g = (typeof GUIDES !== "undefined" && GUIDES[j.i]) || {};
-  if (c.free && !(j.fee === 0 || /^aucun/.test(g.frais_soumission||"")) && (j.fee > 0 || /^\d+ USD|^oui/.test(g.frais_soumission||""))) return false;
+  if (c.free && feeState(j, g) === "paid") return false;
   if (c.fn && !(j.fn && FNO.indexOf(j.fn) > -1 && FNO.indexOf(j.fn) <= FNO.indexOf(c.fn))) return false;
   if (c.words && typeof g.mots_max === "number" && g.mots_max < c.words) return false;
   if (c.ev && g.evaluation && !g.evaluation.startsWith(c.ev)) return false;
@@ -1079,12 +1260,16 @@ async function refine(){
   btn.disabled = false; btn.textContent = "Affiner avec Claude";
 }
 function buildCiblage(){
-  $(`[data-c="keep"]`).innerHTML = KEEP.map(([k,l])=>`<button class="chip" data-v="${k}">${l}</button>`).join("");
-  $(`[data-c="keep"]`).addEventListener("click", e => { const c = e.target.closest(".chip"); if (!c) return; CK.has(c.dataset.v)?CK.delete(c.dataset.v):CK.add(c.dataset.v); c.classList.toggle("on"); });
-  $(`[data-c="disc"]`).innerHTML = DISC.map(([k,l])=>`<button class="chip" data-v="${k}">${l}</button>`).join("");
-  $(`[data-c="disc"]`).addEventListener("click", e => { const c = e.target.closest(".chip"); if (!c) return; CD.has(c.dataset.v)?CD.delete(c.dataset.v):CD.add(c.dataset.v); c.classList.toggle("on"); });
+  $(`[data-c="keep"]`).innerHTML = KEEP.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-v="${k}">${l}</button>`).join("");
+  $(`[data-c="keep"]`).addEventListener("click", e => { const c = e.target.closest(".chip"); if (!c) return; CK.has(c.dataset.v)?CK.delete(c.dataset.v):CK.add(c.dataset.v); c.setAttribute("aria-pressed", String(c.classList.toggle("on"))); });
+  $(`[data-c="disc"]`).innerHTML = DISC.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-v="${k}">${l}</button>`).join("");
+  $(`[data-c="disc"]`).addEventListener("click", e => { const c = e.target.closest(".chip"); if (!c) return; CD.has(c.dataset.v)?CD.delete(c.dataset.v):CD.add(c.dataset.v); c.setAttribute("aria-pressed", String(c.classList.toggle("on"))); });
   $("#cw").oninput = e => $("#cwv").textContent = e.target.value + " %";
-  $("#go").onclick = runMatch;
+  const goRun = async () => { const b = $("#go"); if (b.disabled) return; b.disabled = true; try { await runMatch(); } finally { b.disabled = false; }
+    if (LAST && window.matchMedia && matchMedia("(max-width:900px)").matches) $("#cstatus").scrollIntoView({ behavior:"smooth", block:"start" }); };
+  $("#go").onclick = goRun;
+  for (const id of ["ct","ca","ck","cm"]) $("#"+id).addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); goRun(); } });
+  { const c = myCrit(); if (c && (c.free || c.fn || c.words || c.ev || c.hl)) $("#copts").open = true; }
   fillCrit("cs_", myCrit());
   $("#cs_save").onclick = () => { try { localStorage.setItem("aj-crit", JSON.stringify(readCrit("cs_"))); toast("Critères enregistrés : ils s'appliqueront aussi dans les outils."); } catch(e){} };
 }
@@ -1127,9 +1312,16 @@ function parseCSV(text){
   if (cur || row.length){ row.push(cur); rows.push(row); }
   return rows.filter(r => r.some(x => String(x).trim()));
 }
-function onFile(ev){
+/* La bibliothèque de lecture d'Excel (900 Ko) n'est chargée que si l'on importe un fichier Excel. */
+let xlsxP = null;
+function loadXLSX(){
+  if (typeof XLSX !== "undefined") return Promise.resolve();
+  return xlsxP || (xlsxP = new Promise((ok, ko) => { const sc = document.createElement("script"); sc.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"; sc.onload = ok; sc.onerror = () => { xlsxP = null; ko(); }; document.head.appendChild(sc); }));
+}
+async function onFile(ev){
   const f = ev.target.files[0]; if (!f) return;
   const isCSV = /\.csv$/i.test(f.name);
+  if (!isCSV) { $("#ulog").textContent = "Lecture du fichier…"; try { await loadXLSX(); } catch(e){} }
   if (!isCSV && typeof XLSX === "undefined") { $("#ulog").textContent = "La lecture des fichiers Excel n'a pas pu se charger : rechargez la page, ou enregistrez le fichier en CSV."; return; }
   const rd = new FileReader();
   rd.onload = () => {
@@ -1185,11 +1377,13 @@ async function loadImported(){
 
 /* ---------------- date et en-tête selon la langue ---------------- */
 function stamp(){
-  const L = (typeof LANG === "number") ? LANG : 0;
-  const loc = ["fr-FR","en-GB","es-ES"][L];
-  const d = new Date(META.built + "T12:00:00").toLocaleDateString(loc, { day:"numeric", month:"long", year:"numeric" });
-  const n = J.length.toLocaleString(loc);
-  $("#stamp").textContent = [`${n} revues · données du ${d}`, `${n} journals · data as of ${d}`, `${n} revistas · datos del ${d}`][L];
+  const L = (typeof LANG === "number") ? LANG : 0, LOC = ["fr-FR","en-GB","es-ES"];
+  const fmt = (iso, loc, m) => iso ? new Date(iso + "T12:00:00").toLocaleDateString(loc, { day:"numeric", month:m||"long", year:"numeric" }) : "";
+  let gd = ""; for (const g of Object.values(GUIDES)) if (g.verifie_le && g.verifie_le > gd) gd = g.verifie_le;
+  const n = J.length.toLocaleString(LOC[L]), d = fmt(META.built, LOC[L], "short"), dg = fmt(gd, LOC[L], "short");
+  $("#stamp").textContent = [`${n} revues · classements du ${d}${dg?` · consignes du ${dg}`:""}`, `${n} journals · rankings as of ${d}${dg?` · guidelines as of ${dg}`:""}`, `${n} revistas · clasificaciones del ${d}${dg?` · normas del ${dg}`:""}`][L];
+  /* dates écrites dans « Sources et mentions », dans la langue de chaque bloc */
+  document.querySelectorAll(".aj-built,.aj-guides").forEach(e => { const k = ["fr","en","es"].indexOf((e.closest("[data-lang]")||{dataset:{}}).dataset.lang); e.textContent = fmt(e.classList.contains("aj-built") ? META.built : gd, LOC[k < 0 ? 0 : k]); });
 }
 
 /* ---------------- routage ---------------- */
@@ -1197,7 +1391,7 @@ function route(){
   const v = (location.hash||"#journaux").slice(1).split("/")[0];
   const ok = ["journaux","ciblage","outils","favoris","actualiser","guide","sources"].includes(v) ? v : "journaux";
   document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-"+ok));
-  document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.dataset.v === ok));
+  document.querySelectorAll("#nav a").forEach(a => { const on = a.dataset.v === ok; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   if (ok === "favoris") renderFavs();
   if (ok === "outils" && J.length && window.renderOutils) renderOutils();
 }
@@ -1207,9 +1401,8 @@ document.addEventListener("click", e => {
   const r = e.target.closest(".row"); if (r) openCard(+r.dataset.i);
 });
 window.addEventListener("hashchange", route);
-document.addEventListener("keydown", e => {
-  if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("row")) { e.preventDefault(); openCard(+e.target.dataset.i); }
-});
+/* clic sur le fond assombri : ferme la fenêtre */
+for (const id of ["dlg","cpd"]) document.getElementById(id).addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 
 
 /* ---------------- exemple et raccourcis ---------------- */
@@ -1235,11 +1428,14 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   let L0 = 0; try { L0 = +(localStorage.getItem("aj-lang")||0) || 0; } catch(e){}
   $("#lang").value = String(L0); $("#lang").onchange = e => applyLang(+e.target.value);
   if (L0) applyLang(L0);
+  /* Les deux fichiers sont demandés en même temps. Fiches « consignes aux auteurs » : faits relevés sur les pages officielles (décembre 2026). */
+  const pG = fetch("data/guides.json").then(r => r.json()).catch(() => ({}));
   try { DATA = await (await fetch("data/journaux.json")).json(); }
-  catch(e){ $("#stamp").textContent = "données introuvables : rechargez la page"; return; }
+  catch(e){ $("#stamp").textContent = ["données introuvables : rechargez la page","data not found: reload the page","datos no encontrados: recargue la página"][L0] ; return; }
   J = DATA.J; META = DATA.meta;
-  /* Fiches « guide aux auteurs » (faits extraits des pages officielles des éditeurs, décembre 2026) */
-  try { GUIDES = await (await fetch("data/guides.json")).json(); } catch(e){ GUIDES = {}; }
+  GUIDES = await pG;
+  for (const j of J) if (j.is) j.is = [...new Set(j.is)];
+  prepGuides();
   for (const [k,g] of Object.entries(GUIDES)) { const j = J[+k]; if (!j || j.fee != null) continue;
     const m = /^(\d+) USD/.exec(g.frais_soumission||""); if (m) { j.fee = +m[1]; j.feeg = 1; }
     else if (/^aucun \(indiqué/.test(g.frais_soumission||"")) { j.fee = 0; j.feeg = 1; } }
@@ -1269,5 +1465,6 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
 })();
 </script>
 <script src="outils.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
