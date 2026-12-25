@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Lm9b0yOxSrBxkdt9UWPtqYImRBtBPZz8iFQq7lD27bo=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-HEgqNWvTOGnHR3+S9j98K3p6osmwI+T51LfRvlRJC1w=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -751,7 +751,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
   <h3>Méthodes</h3>
   <ul>
     <li><b>Score de prestige</b> : sert seulement à trier. Il retient le meilleur rang FNEGE, AJG ou ABDC, ajoute un quart des deux autres et un bonus FT50. Ce n'est pas un classement officiel.</li>
-    <li><b>Recherche par résumé</b> : mélange à parts égales de la similarité cosinus au centroïde de Rocchio de chaque revue (Rocchio, 1971 ; pondération TF-IDF de Salton et Buckley, 1988) et du score BM25 (Robertson et Zaragoza, 2009), calculés sur environ 100 articles les plus cités de chaque revue depuis 2021.</li>
+    <li><b>Recherche par résumé</b> : la pertinence mélange à parts égales un score lexical — similarité cosinus au centroïde de Rocchio de chaque revue (Rocchio, 1971 ; pondération TF-IDF de Salton et Buckley, 1988) et score BM25 (Robertson et Zaragoza, 2009) — et un modèle appris pour reconnaître la revue d'un article (classifieur linéaire à vecteurs de mots, de type fastText ; Joulin et al., 2017). Les deux sont calculés sur les articles publiés depuis 2021 dont le résumé figure dans OpenAlex (jusqu'à 1 000 par revue : les plus cités et un échantillon aléatoire).</li>
     <li><b>Volume et croissance</b> : nombre d'articles indexés par OpenAlex chaque année ; aucun pourcentage n'est calculé sur moins de 20 articles.</li>
   </ul>
   <h3>Avertissement</h3>
@@ -784,7 +784,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
   <h3>Methods</h3>
   <ul>
     <li><b>Prestige score</b>: used only for sorting. It takes the best FNEGE, AJG or ABDC rank, adds a quarter of the other two and an FT50 bonus. It is not an official ranking.</li>
-    <li><b>Abstract-based search</b>: an equal blend of cosine similarity to each journal's Rocchio centroid (Rocchio, 1971; TF-IDF weighting, Salton and Buckley, 1988) and the BM25 score (Robertson and Zaragoza, 2009), computed on about 100 of each journal's most-cited articles since 2021.</li>
+    <li><b>Abstract-based search</b>: relevance is an equal blend of a lexical score — cosine similarity to each journal's Rocchio centroid (Rocchio, 1971; TF-IDF weighting, Salton and Buckley, 1988) and the BM25 score (Robertson and Zaragoza, 2009) — and a model trained to recognise an article's journal (a fastText-style linear classifier on word vectors; Joulin et al., 2017). Both are computed on articles published since 2021 whose abstract is available in OpenAlex (up to 1,000 per journal: the most cited and a random sample).</li>
     <li><b>Volume and growth</b>: number of articles indexed by OpenAlex each year; no percentage is computed on fewer than 20 articles.</li>
   </ul>
   <h3>Disclaimer</h3>
@@ -817,7 +817,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
   <h3>Métodos</h3>
   <ul>
     <li><b>Puntuación de prestigio</b>: solo sirve para ordenar. Toma el mejor rango FNEGE, AJG o ABDC, añade un cuarto de los otros dos y una bonificación FT50. No es una clasificación oficial.</li>
-    <li><b>Búsqueda por resumen</b>: mezcla a partes iguales de la similitud del coseno con el centroide de Rocchio de cada revista (Rocchio, 1971; ponderación TF-IDF de Salton y Buckley, 1988) y de la puntuación BM25 (Robertson y Zaragoza, 2009), calculadas sobre unos 100 de los artículos más citados de cada revista desde 2021.</li>
+    <li><b>Búsqueda por resumen</b>: la pertinencia mezcla a partes iguales una puntuación léxica — similitud del coseno con el centroide de Rocchio de cada revista (Rocchio, 1971; ponderación TF-IDF de Salton y Buckley, 1988) y puntuación BM25 (Robertson y Zaragoza, 2009) — y un modelo entrenado para reconocer la revista de un artículo (clasificador lineal con vectores de palabras, de tipo fastText; Joulin et al., 2017). Ambas se calculan con los artículos publicados desde 2021 cuyo resumen figura en OpenAlex (hasta 1 000 por revista: los más citados y una muestra aleatoria).</li>
     <li><b>Volumen y crecimiento</b>: número de artículos indexados por OpenAlex cada año; no se calcula ningún porcentaje con menos de 20 artículos.</li>
   </ul>
   <h3>Aviso</h3>
@@ -865,12 +865,12 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
       <li>Votre titre, résumé et mots-clés sont découpés en mots, ramenés à leur racine (ex. « disclosures » → « disclosur »), puis complétés par les paires de mots voisins (ex. « climat_disclosur »). Le titre et les mots-clés comptent double.</li>
       <li>Chaque revue est décrite par environ 100 de ses articles les plus cités publiés depuis 2021, en ne gardant que les termes qu'elle emploie au moins deux fois.</li>
       <li>Deux scores sont calculés pour chaque revue : la similarité cosinus entre votre texte pondéré en TF-IDF (Salton et Buckley, 1988) et le centroïde de Rocchio de la revue, c'est-à-dire la moyenne de ses articles (Rocchio, 1971) ; et le score BM25 (Robertson et Zaragoza, 2009), qui tient compte de la fréquence des termes et de la taille du corpus de la revue.</li>
-      <li>Score de pertinence = 50 % cosinus + 50 % BM25, chacun rapporté au meilleur score. Ce mélange a fait le moins d'erreurs parmi les algorithmes comparés (voir le test ci-dessous). Le curseur mélange ensuite pertinence et prestige.</li>
+      <li>Score lexical = 50 % cosinus + 50 % BM25, chacun rapporté au meilleur score. Un modèle appris sur les articles de chaque revue (classifieur linéaire à vecteurs de mots, de type fastText ; Joulin et al., 2017 ; déséquilibre entre petites et grandes revues corrigé par l'ajustement des logits de Menon et al., 2021) donne un second score, qui reconnaît une revue même sans mot commun exact. Pertinence = 50 % score lexical + 50 % modèle appris. Le curseur module ensuite la pertinence par le prestige : score global = pertinence × (1 − poids + poids × prestige).</li>
       <li>Les mots du champ « Méthode » comptent 4 fois moins. Une revue doit partager au moins deux idées distinctes avec votre texte (des mots reliés par une expression, comme « large language model », forment une seule idée) ; elle est dite « fragile » quand une seule idée fait plus de 60 % de son score.</li>
       <li>Le filtre « Disciplines » s'appuie sur le domaine AJG, le domaine FNEGE et le code FoR de l'ABDC, ou à défaut sur le thème principal OpenAlex de la revue. Les « articles les plus proches » sont affichés à titre indicatif et n'entrent pas dans le score.</li>
       <li>« Affiner avec Claude » envoie votre résumé et les 15 premiers journaux à Claude, qui les reclasse selon le sens (et non plus seulement les mots) et justifie chaque choix.</li>
     </ol>
-    <p class="note"><b>Test (novembre 2026)</b> : 500 articles publiés en 2026, tirés au hasard dans 500 revues de l'atlas et retirés des données de l'outil pendant le test. Plusieurs approches ont été comparées sur les mêmes articles : TF-IDF seul, centroïde de Rocchio, BM25, vraisemblance avec lissage de Dirichlet (Zhai et Lafferty, 2001), plus proches voisins (Yang, 1999) et leurs mélanges. Le mélange retenu place la vraie revue parmi les 10 premières propositions pour 51 % des articles (38 % avec l'algorithme d'origine), parmi les 25 premières pour 63 % (51 %), avec un rang médian de 9 (25). La vraie revue n'est pas toujours la meilleure cible : ce test mesure surtout que l'outil reconnaît le domaine d'un article. Les réglages ont été choisis sur 200 autres articles.</p>
+    <p class="note"><b>Test (décembre 2026)</b> : 500 articles publiés en 2026, tirés au hasard dans 500 revues de l'atlas et retirés des données de l'outil pendant le test. Plusieurs approches ont été comparées sur les mêmes articles : TF-IDF seul, centroïde de Rocchio, BM25, vraisemblance avec lissage de Dirichlet (Zhai et Lafferty, 2001), plus proches voisins (Yang, 1999), modèle appris de type fastText (Joulin et al., 2017) et leurs mélanges. Le mélange retenu place la vraie revue parmi les 10 premières propositions pour 60 % des articles (50 % avec la version précédente), parmi les 25 premières pour 75 % (63 %), avec un rang médian de 6,5 (10). Sur 400 autres articles publiés en novembre et décembre 2026 : 64 % parmi les 10 premières (47 %). La vraie revue n'est pas toujours la meilleure cible : ce test mesure surtout que l'outil reconnaît le domaine d'un article. Les réglages ont été choisis sur 400 autres articles.</p>
     <p class="note">Limites : la comparaison repose sur les mots (le bouton Claude ajoute le sens) ; un journal très récent ou peu présent dans OpenAlex peut être sous-estimé ; vérifiez toujours les aims & scope et les derniers numéros avant de soumettre.</p>
   <h3>Corrections apportées aux données (novembre et décembre 2026)</h3>
 <ul>
@@ -922,12 +922,12 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
 <li>Your title, abstract and keywords are split into words, reduced to their stem (e.g. "disclosures" → "disclosur") and completed with pairs of neighbouring words (e.g. "climat_disclosur"). Title and keywords count twice.</li>
 <li>Each journal is described by about 100 of its most cited articles published since 2021, keeping only the terms it uses at least twice.</li>
 <li>Two scores are computed for each journal: the cosine similarity between your TF-IDF-weighted text (Salton and Buckley, 1988) and the journal's Rocchio centroid, i.e. the mean of its articles (Rocchio, 1971); and the BM25 score (Robertson and Zaragoza, 2009), which accounts for term frequency and the size of the journal's corpus.</li>
-<li>Relevance score = 50% cosine + 50% BM25, each relative to the best score. This blend made the fewest errors among the algorithms compared (see the test below). The slider then blends relevance and prestige.</li>
+<li>Lexical score = 50% cosine + 50% BM25, each relative to the best score. A model trained on each journal's articles (a fastText-style linear classifier on word vectors; Joulin et al., 2017; the imbalance between small and large journals is corrected with the logit adjustment of Menon et al., 2021) gives a second score, which recognises a journal even without an exact word in common. Relevance = 50% lexical score + 50% trained model. The slider then modulates relevance by prestige: overall score = relevance × (1 − weight + weight × prestige).</li>
 <li>Words in the "Method" field count 4 times less. A journal must share at least two distinct ideas with your text (words linked by a phrase, such as "large language model", form one idea); it is flagged "fragile" when a single idea makes up more than 60% of its score.</li>
 <li>The "Disciplines" filter relies on the AJG field, the FNEGE field and the ABDC FoR code, or otherwise on the journal's main OpenAlex topic. The "closest articles" are shown for information and do not enter the score.</li>
 <li>"Refine with Claude" sends your abstract and the top 15 journals to Claude, which re-ranks them by meaning (not just words) and justifies each choice.</li>
 </ol>
-<p class="note"><b>Test (November 2026)</b>: 500 articles published in 2026, drawn at random from 500 atlas journals and removed from the tool's data during the test. Several approaches were compared on the same articles: TF-IDF alone, Rocchio centroid, BM25, query likelihood with Dirichlet smoothing (Zhai and Lafferty, 2001), nearest neighbours (Yang, 1999) and blends of these. The retained blend places the actual journal among the top 10 suggestions for 51% of articles (38% with the original algorithm) and among the top 25 for 63% (51%), with a median rank of 9 (25). The actual journal is not always the best target: this test mainly shows that the tool recognises an article's field. Settings were chosen on 200 other articles.</p>
+<p class="note"><b>Test (December 2026)</b>: 500 articles published in 2026, drawn at random from 500 atlas journals and removed from the tool's data during the test. Several approaches were compared on the same articles: TF-IDF alone, Rocchio centroid, BM25, query likelihood with Dirichlet smoothing (Zhai and Lafferty, 2001), nearest neighbours (Yang, 1999), a fastText-style trained model (Joulin et al., 2017) and blends of these. The retained blend places the actual journal among the top 10 suggestions for 60% of articles (50% with the previous version) and among the top 25 for 75% (63%), with a median rank of 6.5 (10). On 400 other articles published in November and December 2026: 64% in the top 10 (47%). The actual journal is not always the best target: this test mainly shows that the tool recognises an article's field. Settings were chosen on 400 other articles.</p>
 <p class="note">Limits: the comparison relies on words (the Claude button adds meaning); a very new journal or one poorly covered by OpenAlex may be underrated; always check the aims &amp; scope and recent issues before submitting.</p><h3>Data corrections (November and December 2026)</h3>
 <ul>
 <li><b>Wrong ISSNs in the FNEGE 2025 file</b>, corrected: Appetite, Systems Research and Behavioral Science, Current Sociology, IEEE Transactions on Human-Machine Systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems appears twice in the file (ranks 3 and 2): rank 3 is kept. Journals listed twice under two spellings are kept as a single record.</li>
@@ -978,12 +978,12 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
 <li>Su título, resumen y palabras clave se dividen en palabras, se reducen a su raíz (p. ej. «disclosures» → «disclosur») y se completan con pares de palabras vecinas (p. ej. «climat_disclosur»). El título y las palabras clave cuentan doble.</li>
 <li>Cada revista se describe con unos 100 de sus artículos más citados publicados desde 2021, conservando solo los términos que usa al menos dos veces.</li>
 <li>Se calculan dos puntuaciones por revista: la similitud del coseno entre su texto ponderado en TF-IDF (Salton y Buckley, 1988) y el centroide de Rocchio de la revista, es decir, la media de sus artículos (Rocchio, 1971); y la puntuación BM25 (Robertson y Zaragoza, 2009), que tiene en cuenta la frecuencia de los términos y el tamaño del corpus de la revista.</li>
-<li>Puntuación de pertinencia = 50 % coseno + 50 % BM25, cada una relativa a la mejor puntuación. Esta mezcla fue la que cometió menos errores entre los algoritmos comparados (véase la prueba más abajo). El control deslizante mezcla después pertinencia y prestigio.</li>
+<li>Puntuación léxica = 50 % coseno + 50 % BM25, cada una relativa a la mejor puntuación. Un modelo entrenado con los artículos de cada revista (clasificador lineal con vectores de palabras, de tipo fastText; Joulin et al., 2017; el desequilibrio entre revistas pequeñas y grandes se corrige con el ajuste de logits de Menon et al., 2021) da una segunda puntuación, que reconoce una revista incluso sin una palabra exacta en común. Pertinencia = 50 % puntuación léxica + 50 % modelo entrenado. El control deslizante modula después la pertinencia por el prestigio: puntuación global = pertinencia × (1 − peso + peso × prestigio).</li>
 <li>Las palabras del campo «Método» cuentan 4 veces menos. Una revista debe compartir al menos dos ideas distintas con su texto (las palabras unidas por una expresión, como «large language model», forman una sola idea); se marca como «frágil» cuando una sola idea supone más del 60 % de su puntuación.</li>
 <li>El filtro «Disciplinas» se basa en el campo AJG, el campo FNEGE y el código FoR de ABDC, o en su defecto en el tema principal OpenAlex de la revista. Los «artículos más cercanos» se muestran a título indicativo y no entran en la puntuación.</li>
 <li>«Afinar con Claude» envía su resumen y las 15 primeras revistas a Claude, que las reordena según el sentido (no solo las palabras) y justifica cada elección.</li>
 </ol>
-<p class="note"><b>Prueba (noviembre de 2026)</b>: 500 artículos publicados en 2026, extraídos al azar de 500 revistas del atlas y retirados de los datos de la herramienta durante la prueba. Se compararon varios enfoques con los mismos artículos: TF-IDF solo, centroide de Rocchio, BM25, verosimilitud con suavizado de Dirichlet (Zhai y Lafferty, 2001), vecinos más cercanos (Yang, 1999) y sus mezclas. La mezcla elegida sitúa la revista real entre las 10 primeras propuestas para el 51 % de los artículos (38 % con el algoritmo original) y entre las 25 primeras para el 63 % (51 %), con un puesto mediano de 9 (25). La revista real no siempre es el mejor objetivo: esta prueba muestra sobre todo que la herramienta reconoce el campo de un artículo. Los ajustes se eligieron con otros 200 artículos.</p>
+<p class="note"><b>Prueba (diciembre de 2026)</b>: 500 artículos publicados en 2026, extraídos al azar de 500 revistas del atlas y retirados de los datos de la herramienta durante la prueba. Se compararon varios enfoques con los mismos artículos: TF-IDF solo, centroide de Rocchio, BM25, verosimilitud con suavizado de Dirichlet (Zhai y Lafferty, 2001), vecinos más cercanos (Yang, 1999), modelo entrenado de tipo fastText (Joulin et al., 2017) y sus mezclas. La mezcla elegida sitúa la revista real entre las 10 primeras propuestas para el 60 % de los artículos (50 % con la versión anterior) y entre las 25 primeras para el 75 % (63 %), con un puesto mediano de 6,5 (10). Con otros 400 artículos publicados en noviembre y diciembre de 2026: 64 % entre las 10 primeras (47 %). La revista real no siempre es el mejor objetivo: esta prueba muestra sobre todo que la herramienta reconoce el campo de un artículo. Los ajustes se eligieron con otros 400 artículos.</p>
 <p class="note">Límites: la comparación se basa en palabras (el botón de Claude añade el sentido); una revista muy reciente o poco presente en OpenAlex puede quedar infravalorada; verifique siempre el aims &amp; scope y los últimos números antes de enviar.</p><h3>Correcciones de los datos (noviembre y diciembre de 2026)</h3>
 <ul>
 <li><b>ISSN erróneos en el archivo FNEGE 2025</b>, corregidos: Appetite, Systems Research and Behavioral Science, Current Sociology, IEEE Transactions on Human-Machine Systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems aparece dos veces en el archivo (rangos 3 y 2): se conserva el rango 3. Las revistas listadas dos veces con dos grafías se conservan como una sola ficha.</li>
@@ -1475,6 +1475,9 @@ function renderFavs(){
 
 /* ---------------- algorithme de ciblage ---------------- */
 const STOP = new Set(`a about above after again against all also am an and any are as at be because been before being below between both but by can could did do does doing down during each few for from further had has have having he her here hers herself him himself his how i if in into is it its itself just me more most my myself no nor not now of off on once only or other our ours ourselves out over own same she should so some such than that the their theirs them themselves then there these they this those through to too under until up very was we were what when where which while who whom why will with would you your yours yourself yourselves using use used based study paper article research results result find findings show shows suggest suggests provide provides evidence effect effects analysis data model approach also however may new two one first within among across whether thus therefore furthermore moreover via toward towards per paper's examine examines investigate investigates literature implications findings purpose design methodology originality value practical theoretical contribution contributions extant prior current recent www http https doi org et al`.split(/\s+/));
+/* Mots vides français (sans accents) : les résumés des revues francophones sont indexés en français. */
+for (const w of `le la les un une des du de au aux ce cet cette ces mon son notre nos votre vos leur leurs je tu il elle nous vous ils elles on se sa ses ne pas ni que qui quoi dont ou mais donc ainsi comme dans par pour sur sous vers avec sans entre chez depuis pendant avant apres lors selon afin est sont etait etaient ete etre ont avait avaient avoir fait font faire peut peuvent permet permettent montre montrent propose proposons aussi tres bien tout tous toute toutes autre autres meme memes quel quelle quels quelles lequel laquelle auquel cependant toutefois alors lorsque puis encore deja peu moins tant tel telle tels telles chaque plusieurs certains certaines article etude recherche resultats resultat analyse donnees modele approche travail travaux papier objectif partir travers celui celle ceux celles ici cela ceci eux deux trois qu jusqu aujourd hui etc via`.split(/\s+/)) STOP.add(w);
+const deacc = s => s.replace(/œ/g,"oe").replace(/æ/g,"ae").normalize("NFD").replace(/[^\x00-\x7f]/g,"");
 const SUF = [["ational","ate"],["ization","ize"],["isation","ize"],["fulness","ful"],["ousness","ous"],["iveness","ive"],["ities","ity"],["ments","ment"],["ings",""],["ing",""],["ies","y"],["sses","ss"],["ed",""],["es","e"],["s",""]];
 function stem(w){
   for (const [s,r] of SUF) if (w.endsWith(s) && w.length - s.length >= 3) { w = w.slice(0, w.length - s.length) + r; break; }
@@ -1483,7 +1486,7 @@ function stem(w){
 }
 const SURF = new Map();
 function terms(text, keepSurface){
-  const toks = (String(text||"").toLowerCase().replace(/-/g," ").match(/[a-z][a-z-]+/g)||[]).filter(t => t.length > 2 && !STOP.has(t));
+  const toks = (deacc(String(text||"").toLowerCase().replace(/[-'’]/g," ")).match(/[a-z][a-z-]+/g)||[]).filter(t => t.length > 2 && !STOP.has(t));
   const st = toks.map(stem); const out = st.slice();
   if (keepSurface) st.forEach((x,k) => { if (!SURF.has(x)) SURF.set(x, toks[k]); });
   for (let k=0; k<st.length-1; k++) out.push(st[k]+"_"+st[k+1]);
@@ -1513,8 +1516,26 @@ function prepCorpus(){
 /* Index inversé construit à partir de data/corpus-index.txt (binaire en base64) : pour chaque terme, les revues qui l'emploient au moins deux fois,
    avec le poids de Rocchio (centroïde normalisé de leurs articles ; Rocchio, 1971) et le poids BM25
    (Robertson et Zaragoza, 2009). */
-let INV = null;
+let INV = null, EMB = null;
 const BM_K1 = 1.2, BM_B = 0.75;
+/* Modèle appris sur le corpus (régression logistique multinomiale de rang réduit, type fastText supervisé ; Joulin et al., 2017) :
+   le texte devient la somme pondérée (TF-IDF) des vecteurs de ses termes, comparée au vecteur de chaque revue. Il reconnaît
+   une revue même sans mot commun exact. L'ajustement beta × log(nombre d'articles) corrige le déséquilibre entre petites
+   et grandes revues (Menon et al., 2021). Renvoie exp((score − meilleur score) / T) par revue, ou null. */
+const W_EMB = 0.5;
+function embScores(q, kept){
+  if (!EMB || !CORPUS.emb) return null;
+  const { d, n, sE, sW, cls, bias, logn, beta, T } = CORPUS.emb, h = new Float32Array(d); let n2 = 0;
+  for (const [id,w] of q) if (id < n) n2 += w*w;
+  if (!n2) return null;
+  const nr = Math.sqrt(n2), E = EMB.E, W = EMB.W;
+  for (const [id,w] of q) if (id < n){ const o = id*d, x = w/nr; for (let k=0; k<d; k++) h[k] += x*E[o+k]; }
+  const out = new Float32Array(J.length), lg = new Float32Array(cls.length), sc = sE*sW, ok = new Uint8Array(J.length); let mx = -Infinity;
+  for (const i of kept) ok[i] = 1;
+  for (let c=0; c<cls.length; c++){ let v = 0; const o = c*d; for (let k=0; k<d; k++) v += h[k]*W[o+k]; lg[c] = v*sc + bias[c] + beta*logn[c]; if (ok[cls[c]] && lg[c] > mx) mx = lg[c]; }
+  for (let c=0; c<cls.length; c++) if (ok[cls[c]]) out[cls[c]] = Math.exp((lg[c]-mx)/T);
+  return out;
+}
 function buildIndex(bin){
   const NV = CORPUS.vocab.length, jx = CORPUS.jx, avgdl = jx.reduce((s,x)=>s+x[4],0)/jx.length;
   const cnt = new Uint32Array(NV), dec = [];
@@ -1576,9 +1597,9 @@ function artSim(q, vec){ const { s } = capSim(q, vec); return s > 0 ? s * pivot(
 /* Corpus gardé dans le cache du navigateur (Cache API) d'une visite à l'autre : la clé contient la version des données
    (date de construction de journaux.json), donc une nouvelle version est téléchargée une fois puis réutilisée.
    Sans Cache API (page Claude, navigation privée, ancien navigateur), repli silencieux sur un téléchargement normal. */
-const CORPUS_FILES = ["data/corpus.json", "data/corpus-index.txt"];
+const CORPUS_FILES = ["data/corpus.json", "data/corpus-index.txt", "data/corpus-emb.txt"];
 async function fetchCached(url){
-  const ver = (typeof META !== "undefined" && META && META.built) ? META.built : "0";
+  const ver = ((typeof META !== "undefined" && META && META.built) ? META.built : "0") + "-c2";   /* c2 : format du corpus de déc. 2026 (modèle appris) */
   let cache = null;
   try { if (typeof caches !== "undefined" && typeof location !== "undefined" && /^https?:/.test(location.protocol)) cache = await caches.open("atlas-corpus"); } catch(e){ cache = null; }
   const key = url + "?v=" + encodeURIComponent(ver);
@@ -1594,8 +1615,14 @@ let CORPUS_P = null;
 function loadCorpus(){
   if (CORPUS) return Promise.resolve();
   return CORPUS_P || (CORPUS_P = (async () => {
-    const [r1, r2] = await Promise.all(CORPUS_FILES.map(fetchCached));
+    const [r1, r2, r3] = await Promise.all(CORPUS_FILES.map(fetchCached));
     const C = await r1.json();
+    const unb64 = t => { const raw = atob(t.trim()), a = new Uint8Array(raw.length); for (let k=0; k<raw.length; k++) a[k] = raw.charCodeAt(k); return a; };
+    EMB = null;
+    if (C.emb) { const b = unb64(await r3.text()), m = C.emb, nE = m.n*m.d;
+      if (m.bits === 4) { const E = new Int8Array(nE), h = nE >> 1; for (let k=0; k<h; k++){ const x = b[k]; E[2*k] = (x >> 4) - 8; E[2*k+1] = (x & 15) - 8; }   /* 2 valeurs par octet */
+        EMB = { E, W: new Int8Array(b.buffer, h, m.cls.length*m.d) }; }
+      else EMB = { E: new Int8Array(b.buffer, 0, nE), W: new Int8Array(b.buffer, nE, m.cls.length*m.d) }; }
     const b64 = (await r2.text()).trim(), raw = atob(b64), bin = new Uint8Array(raw.length);   /* index binaire transmis en base64 */
     for (let k=0; k<raw.length; k++) bin[k] = raw.charCodeAt(k);
     CORPUS = C; VID = new Map(CORPUS.vocab.map((t,i)=>[t,i]));
@@ -1660,15 +1687,15 @@ async function runMatch(){
   const mtext = $("#cm").value;
   if (text.trim().length < 20) { const m = "Collez le résumé de votre article : il suffit, le titre et les mots-clés sont facultatifs."; $("#cstatus").innerHTML = `<p class="note" role="status">${m}</p>`; toast(m); $("#ca").focus(); return; }
   if (toast.hide) toast.hide();   /* le message d'erreur précédent ne doit pas masquer les résultats */
-  if (!CORPUS) $("#cstatus").innerHTML = `<p class="note">Chargement du corpus d'articles (environ 27 Mo, gardé ensuite dans votre navigateur)…</p>`;
+  if (!CORPUS) $("#cstatus").innerHTML = `<p class="note">Chargement du corpus d'articles (environ 38 Mo, gardé ensuite dans votre navigateur)…</p>`;
   try { await loadCorpus(); } catch(e){ $("#cstatus").innerHTML = `<p class="note">Le corpus n'a pas pu être chargé : rechargez la page puis réessayez.</p>`; return; }
   const FRW = new Set(["les","des","une","dans","pour","sur","avec","entre","nous","leur","leurs","est","sont","cette","qui","que","par","aux","du","entreprises","effet","résultats"]);
   const ENW = new Set(["the","of","and","in","we","our","this","with","for","on","firms","that","are","is","results","effect"]);
   const words = text.toLowerCase().match(/[a-zàâçéèêëîïôûùüÿœ]+/g) || [];
   const nFR = words.filter(w=>FRW.has(w)).length, nEN = words.filter(w=>ENW.has(w)).length;
-  if (nFR > nEN && nFR >= 3) { $("#cstatus").innerHTML = `<div class="warn-box">Votre résumé semble écrit en français. Les revues sont comparées à des articles en anglais : écrivez le titre, le résumé et les mots-clés en anglais pour obtenir des résultats fiables.</div>`; $("#cout").innerHTML = ""; return; }
+  const isFR = nFR > nEN && nFR >= 3;   /* résumé en français : comparé surtout aux revues francophones, indexées avec leurs résumés en français */
   const q = queryVec(text, mtext);
-  if (!q.size) { $("#cstatus").innerHTML = `<p class="note">Aucun mot reconnu : écrivez le résumé en anglais.</p>`; return; }
+  if (!q.size) { $("#cstatus").innerHTML = `<p class="note">Aucun mot reconnu : écrivez le résumé en anglais ou en français.</p>`; return; }
   const wP = (+$("#cw").value)/100;
   /* Score = 50 % similarité cosinus au centroïde de Rocchio + 50 % BM25, chacun rapporté au meilleur score.
      Ce mélange a fait le moins d'erreurs sur 500 articles tests de 2026 (voir le mode d'emploi). */
@@ -1676,11 +1703,12 @@ async function runMatch(){
   for (const [t,w] of q){ const f = q.F.get(t); for (let p=INV.start[t]; p<INV.start[t+1]; p++){ const j = INV.pj[p]; roc[j] += w*INV.pr[p]; bm[j] += f*INV.pb[p]; } }
   const kept = INV.journals.filter(i => J[i] && keepOk(J[i])), nComp = kept.length;
   let mR = 1e-12, mB = 1e-12; for (const i of kept){ if (roc[i] > mR) mR = roc[i]; if (bm[i] > mB) mB = bm[i]; }
-  let cand = kept.map(i => ({ i, rel: W_ROC*roc[i]/mR + (1-W_ROC)*bm[i]/mB })).filter(r => r.rel > 0).sort((x,y)=>y.rel-x.rel).slice(0, 400);
+  const em = embScores(q, kept), wL = em ? 1-W_EMB : 1;   /* pertinence = 50 % score lexical + 50 % modèle appris */
+  let cand = kept.map(i => ({ i, rel: wL*(W_ROC*roc[i]/mR + (1-W_ROC)*bm[i]/mB) + (em ? W_EMB*em[i] : 0) })).filter(r => r.rel > 0).sort((x,y)=>y.rel-x.rel).slice(0, 400);
   /* Idées partagées avec chaque revue candidate : mots reliés par une expression commune = une idée.
      Il en faut au moins MIN_IDEAS ; une revue est « fragile » si une seule idée fait plus de FRAG_SHARE de son score. */
   const cset = new Map(cand.map(r => [r.i, []]));
-  for (const [t,w] of q){ const f = q.F.get(t); for (let p=INV.start[t]; p<INV.start[t+1]; p++){ const L = cset.get(INV.pj[p]); if (L) L.push([t, W_ROC*w*INV.pr[p]/mR + (1-W_ROC)*f*INV.pb[p]/mB]); } }
+  for (const [t,w] of q){ const f = q.F.get(t); for (let p=INV.start[t]; p<INV.start[t+1]; p++){ const L = cset.get(INV.pj[p]); if (L) L.push([t, wL*(W_ROC*w*INV.pr[p]/mR + (1-W_ROC)*f*INV.pb[p]/mB)]); } }
   const res = [], arts = [];
   for (const r of cand){
     const hits = cset.get(r.i), par = new Map();
@@ -1696,13 +1724,14 @@ async function runMatch(){
   }
   if (!res.length) { $("#cstatus").innerHTML = `<p class="note">Aucune revue ne correspond à ces filtres : retirez une discipline ou un filtre.</p>`; $("#cout").innerHTML = ""; return; }
   const maxRel = Math.max(...res.map(r=>r.rel), 1e-9), maxP = Math.max(...J.map(j=>j._p), 1);
-  /* Score global = (1 − poids du prestige) × pertinence + poids × prestige, avec les mêmes nombres que les colonnes affichées :
-     à 0 % de prestige, score global = pertinence (l'ordre est celui de la pertinence, comme avant). */
-  for (const r of res) { r.relN = r.rel/maxRel; r.score = (1-wP)*r.rel + wP*(J[r.i]._p/maxP); }
+  /* Score global = pertinence × (1 − poids + poids × prestige) : le prestige module la pertinence au lieu de s'y ajouter,
+     donc une revue prestigieuse mais peu pertinente ne peut plus dépasser sa propre pertinence.
+     À 0 % de prestige, score global = pertinence. */
+  for (const r of res) { r.relN = r.rel/maxRel; r.score = r.rel * (1 - wP + wP*(J[r.i]._p/maxP)); }
   res.sort((a,b)=>b.score-a.score);
   arts.sort((a,b)=>b.s-a.s);
   LAST = { res: res.slice(0,40), arts: arts.slice(0,20) };
-  $("#cstatus").innerHTML = `<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="note">${nComp.toLocaleString("fr-FR")} journaux comparés · ${q.size} termes reconnus dans votre texte.</span>${cibFilters().map(f => `<span class="note fl">${esc(f)}</span>`).join("")}<button class="btn" id="refine">Affiner avec Claude</button></div><div id="refineout"></div>`;
+  $("#cstatus").innerHTML = `<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="note">${nComp.toLocaleString("fr-FR")} journaux comparés · ${q.size} termes reconnus dans votre texte.</span>${isFR ? `<span class="note fl">Résumé en français : les revues francophones ressortent en premier. Pour les revues internationales, écrivez le titre, le résumé et les mots-clés en anglais.</span>` : ""}${cibFilters().map(f => `<span class="note fl">${esc(f)}</span>`).join("")}<button class="btn" id="refine">Affiner avec Claude</button></div><div id="refineout"></div>`;
   if ($("#refine")) $("#refine").onclick = refine;
   renderMatch();
 }
@@ -1730,7 +1759,7 @@ function renderMatch(){
   $("#cout").innerHTML = `<h2 style="margin:6px 0 10px">Comparer les 5 premières revues</h2>
     <div class="tablewrap panel"><table><thead><tr><th>Revue</th><th>Score global</th><th>Pertinence</th><th>Prestige</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Scopus</th><th>Accès</th></tr></thead><tbody>${top5}</tbody></table>
     <p class="note">« Fragile » : la revue doit surtout son rang à un seul article proche du vôtre ; vérifiez ses aims & scope.</p>
-    <p class="note" style="margin:0">Le tableau est trié par score global (sur 100) : la pertinence et le prestige affichés, pondérés selon le curseur ; à 0 % de prestige, le score global est égal à la pertinence. Une revue mieux classée peut donc passer devant une revue plus pertinente. La pertinence (sur 100) mesure la proximité lexicale avec votre texte ; elle n'est pas rapportée à la 1re revue.</p>
+    <p class="note" style="margin:0">Le tableau est trié par score global (sur 100) : la pertinence, modulée par le prestige selon le curseur (score global = pertinence × (1 − poids + poids × prestige)) ; à 0 % de prestige, le score global est égal à la pertinence. Une revue mieux classée peut passer devant une revue un peu plus pertinente, mais pas devant une revue nettement plus pertinente. La pertinence (sur 100) combine la proximité lexicale avec votre texte et un modèle appris sur les articles de chaque revue ; elle n'est pas rapportée à la 1re revue.</p>
     <p class="note" style="margin:0">« Pertinence faible » : moins de 40/100, la revue n'est proposée que faute de mieux ; vérifiez ses aims & scope.</p></div>
     <h2 style="margin:20px 0 10px">Journaux cibles</h2><div class="list">${jr}</div>
     <h2 style="margin:20px 0 10px">Articles les plus proches du vôtre</h2>

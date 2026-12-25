@@ -18,6 +18,7 @@ python3 extra_metrics.py                            # pays des auteurs, rétract
 python3 years.py                                    # nombre d'articles par année
 # 3. Fichiers du site
 python3 build_data.py                               # site/data/journaux.json et corpus.json
+bash build/reconstruire.sh                          # corpus élargi + modèle appris du ciblage (≈45 min ; remplace le corpus de build_data.py)
 python3 guides/appliquer_corrections.py                # corrections d'accès vérifiées (DOAJ, OpenAlex)
 python3 guides/cache_openalex.py || echo "Cache OpenAlex non rafraîchi (réseau) : l'ancien cache sert de secours"
 python3 guides/nettoyage.py                            # règles de nettoyage rejouées (ISSN, frais, accès, adresses, éditeurs, mots-clés, appels)

@@ -1,0 +1,902 @@
+[
+{
+"i": 438,
+"journal": "Comptabilité - Contrôle - Audit",
+"t": "Questionner la neutralité pour dépasser le mythe de l’image fidèle en comptabilité : une nécessité pour responsabiliser la profession comptable",
+"a": "L’objectif de l’article est d’étudier dans quelle mesure le concept de neutralité en comptabilité participe à diffuser le « mythe de l’image fidèle » et de comprendre comment une remise en cause de ce mythe peut s’opérer au sein d’une partie de la profession comptable soucieuse des enjeux sociétaux. Il prend appui sur une étude qualitative reposant sur 28 entretiens semi-directifs menés auprès d’experts-comptables (EC) présentant des profils variés. Ces entretiens, analysés selon la méthode Gioia, permettent de révéler les enjeux associés au concept de neutralité tel que perçu par les EC. Nos résultats montrent qu’en appréhendant le concept de neutralité principalement du point de vue de leurs pratiques, la plupart des EC s’inscrivent dans une vision technicienne de la comptabilité qui masque sa dimension politique. Ce faisant, ils constituent les médiateurs d’une visée monologique de la comptabilité traductrice de l’idéologie dominante qui, sous couvert de neutralité, contribue à asseoir le mythe de l’image fidèle. Nos résultats révèlent toutefois que certains EC, conscients de l’incapacité d’une telle vision de la comptabilité à répondre aux enjeux sociétaux, questionnent le concept de neutralité et proposent des pistes de réflexion pour dépasser ce mythe, même si le dialogue avec le reste de la profession comptable s’avère difficile.",
+"doi": "10.3917/cca.301.0007",
+"id": "W4392984229",
+"k": "",
+"k_openalex": "faithful representation; accounting profession; professional responsibility; accounting and society"
+},
+{
+"i": 438,
+"journal": "Comptabilité - Contrôle - Audit",
+"t": "Les indicateurs de performance comme régulateurs et générateurs d’éthique dans le conseil au secteur public",
+"a": "Cet article explore les dimensions éthiques des indicateurs de performance. Notre étude de cas, menée dans un pôle de conseil en comptabilité et finance pour le secteur public d’un cabinet Big 4, porte sur les caractéristiques et les effets de deux indicateurs clés : le nombre d’heures passées par les consultants sur les missions de conseil et la marge de ces missions. Ces indicateurs sont conçus pour orienter l’action vers les normes de performance de l’organisation. Or, ils induisent aussi des dilemmes chez les consultants et rendent visibles les tensions au sein des systèmes d’évaluation de la performance. Nous montrons que l’éthique est à la fois inscrite au cœur des indicateurs, et résulte de leurs effets. Notre article contribue à la littérature comptable en soulignant le caractère à la fois régulateur et générateur d’éthique des indicateurs de performance.",
+"doi": "10.3917/cca.pa.0008",
+"id": "W7129222666",
+"k": "",
+"k_openalex": "performance indicators; public sector consulting; Big 4 auditors; ethical dilemmas; performance evaluation system; profit margin"
+},
+{
+"i": 438,
+"journal": "Comptabilité - Contrôle - Audit",
+"t": "La mesure de la performance dans les start-ups : Quels enseignements pour le contrôle de gestion en entreprise ?",
+"a": "Cet article présente une analyse empirique des systèmes de mesure de performance dans le domaine de l’entrepreneuriat. À partir d’entretiens, d’observations et d’analyses documentaires, nous constatons que, dans un contexte d’incertitude élevée, de ressources restreintes et d’abondance de données, les start-ups procèdent à une forte hiérarchisation de leurs priorités. Plus précisément, elles ont recours à un très petit nombre d’indicateurs de haut niveau axés sur les résultats (centrés sur le client), communément appelés North Star Metrics dans la littérature spécialisée. Dans ce cadre, nous élaborons le concept de priorisation radicale, qui consiste pour une start-up à privilégier délibérément certaines données de mesure de la performance au détriment d’autres données. De plus, notre réflexion théorique attribue le recours répandu aux North Star Metrics dans la pratique entrepreneuriale à leur caractère performatif (Revellino et Mouritsen, 2015) et à leur rôle d’objet-frontière (Star et Griesemer, 1989). Nos résultats soulèvent des implications pratiques pour les entreprises établies qui peuvent s’inspirer des pratiques entrepreneuriales afin d’améliorer leurs propres systèmes de mesure de performance.",
+"doi": "10.3917/cca.304.0101",
+"id": "W4406525163",
+"k": "",
+"k_openalex": "performance measurement; startups; management control; entrepreneurial practice; performance indicators; object boundaries; performativity; high uncertainty"
+},
+{
+"i": 746,
+"journal": "Finance",
+"t": "Do Blockchain Competent Investors’ Sentiments Drive Bitcoin Volatility: A Machine Learning and Nonlinear Analysis?",
+"a": "Cet article approfondit la littérature sur la finance comportementale concernant la relation entre le sentiment des investisseurs et la volatilité du bitcoin de deux manières. D’abord, nous proposons une procédure de traitement du langage naturel pour mesurer le sentiment des investisseurs compétents en matière de blockchain, tout en extrayant des informations des forums Reddit. Ensuite, nous étendons le modèle HAR-RV (Heterogeneous Autoregressive Realized Volatility ) à un contexte non-linéaire, en utilisant une approche à changement de régime de Markov, et nous étudions l'effet du sentiment des investisseurs compétents en matière de blockchain sur la volatilité du bitcoin au cours de la période 2018-2023. En outre, à l'aide du test FinBERT ( Financial Bidirectional Encoder Representations from Transformers ), nous analysons de manière comparative l'effet des commentaires des investisseurs compétents en matière de blockchain (BC) et non compétents en matière de blockchain (NBC) sur Reddit sur la volatilité du bitcoin. Nous montrons ainsi que le sentiment des investisseurs compétents en matière de blockchain a un effet significatif et non-linéaire sur la volatilité du bitcoin. En outre, la distinction entre sentiment positif et négatif, ainsi qu'entre sentiment des investisseurs compétents en matière de blockchain et sentiment des investisseurs non compétents en matière de blockchain, améliore considérablement la prévision de la volatilité du bitcoin. Classification JEL: C2, F10, G10",
+"doi": "10.3917/e.fina.pr.054",
+"id": "W7167591097",
+"k": "",
+"k_openalex": "Bitcoin volatility; investor sentiment; blockchain; behavioral finance; Reddit comments; FinBERT; Markov regime switching; nonlinear volatility"
+},
+{
+"i": 746,
+"journal": "Finance",
+"t": "The impact of IFRS 9 on bank lending: Evidence from Croatia",
+"a": "Cet article analyse l’impact de l’adoption d’IFRS 9 et du passage au modèle des pertes de crédit attendues (PCA), sur l’activité de prêt des banques. À partir de microdonnées au niveau des entreprises en Croatie sur la période 2014–2021, nous mettons en évidence un net ralentissement de la croissance des crédits accordés aux emprunteurs plus risqués. Cet effet n’est toutefois pas uniforme : IFRS 9 exerce un impact négatif marqué sur les entreprises de taille moyenne présentant un niveau de risque intermédiaire, tandis qu’aucun effet significatif n’est observé pour les emprunteurs très solides ou pour les emprunteurs très risqués. Les garanties ne compensent que partiellement cette contraction, les entreprises à risque intermédiaire semblant faire face à des exigences de garanties plus élevées depuis l’entrée en vigueur d’IFRS 9. Nous discutons enfin les implications de ces résultats pour l’allocation du capital et la croissance économique.",
+"doi": "10.3917/fina.pr.056",
+"id": "W7139157362",
+"k": "",
+"k_openalex": "IFRS 9; bank lending; credit risk; expected credit loss; collateral requirements; small and medium-sized enterprises; capital allocation; economic growth"
+},
+{
+"i": 746,
+"journal": "Finance",
+"t": "Does CSR Help Firms to Cope with Supply Chain Disruptions? Evidence from the Suez Canal Ever Given Obstruction",
+"a": "Le respect des exigences en matière de RSE réduit-il l’exposition des entreprises aux risques d’interruption de leur chaine d’approvisionnement ? L’obstruction du canal de Suez en Mars 2021 par le porte-conteneur Ever Given nous offre un choc exogène permettant d’étudier cette question. Après avoir collecté des mesures du degré de conformité des activités d’un large échantillon d’entreprises européennes aux critères RSE dans la base de données ESG Refinitiv, nous avons opté pour une approche de type difference-in-differences comme stratégie d’identification. L’analyse de la performance boursière indique que plus les firmes ont un rating RSE de qualité, mieux elles résistent à un choc exogène de ce type. En outre, ce sont les critères RSE spécifiques à la chaîne d’approvisionnement qui sont à l’origine de cet effet. En conclusion, notre analyse met ainsi en évidence un nouveau canal par lequel le respect des exigences RSE contribue à la création de valeur.",
+"doi": "10.3917/e.fina.452.0090",
+"id": "W4391076369",
+"k": "",
+"k_openalex": "corporate social responsibility; supply chain disruption; ESG ratings; European firms; stock market performance; value creation; external shocks"
+},
+{
+"i": 2190,
+"journal": "Relations Industrielles/Industrial Relations",
+"t": "Les interactions sociales favorisées par le travail en aire ouverte ? Le cas des espaces de coworking",
+"a": "Les espaces de coworking sont propices aux interactions sociales, influencées en partie par la configuration de l’environnement. Impliquant le partage des locaux et du mobilier, l’aire ouverte crée une coprésence entre les personnes. Néanmoins, cette coprésence ne suffit pas à stimuler les interactions professionnelles, moins nombreuses que les interactions informelles. De plus, le bruit de parole est la principale contrainte du travail en aire ouverte. Dans ce contexte, cette étude en ergonomie vise à relever les conditions et les caractéristiques des interactions se produisant en aire ouverte. La méthodologie a été déployée auprès de 87 personnes, pendant 44 demi-journées et dans cinq espaces de coworking. Les personnes ont été observées dans l’aire ouverte pendant deux heures : toutes leurs interactions ont été relevées avec une grille d’observation papier et un plan d’observation informatisé. Ensuite, elles ont été interrogées individuellement dans une entrevue basée sur la technique de l’autoconfrontation. D’après les résultats, les interactions sont de courte durée (3 ± 6,55 ; 0,5-52) et se produisent surtout entre des personnes installées à la même table. Les trois quarts des interactions avec un-e collègue ont concerné des travailleur-ses salarié-es alors que les trois quarts des interactions avec un-e autre coworkeur-e ont concerné des travailleur-ses autonomes. Les interactions portant sur le contenu du travail ont été les plus nombreuses, suivies de près par les interactions informelles. L’étude propose plusieurs pistes d’amélioration de la dynamique sociale pour les responsables de la gestion, de l’animation, de l’architecture et de l’aménagement des espaces de coworking : repérer celles et ceux qui souhaitent s’installer en groupe, sélectionner les profils selon les caractéristiques de l’espace, ou organiser le mobilier selon ces profils.",
+"doi": "10.7202/1118797ar",
+"id": "W4413279676",
+"k": "",
+"k_openalex": "coworking spaces; workplace interaction; informal interaction; professional interaction; co-presence; speech noise; coworker relationships; autonomous workers"
+},
+{
+"i": 2190,
+"journal": "Relations Industrielles/Industrial Relations",
+"t": "Éclairage par le commun des conditions organisationnelles pour la pérennité des communautés de pratique",
+"a": "Objectif de la recherche : Cet article interroge la pérennité des communautés de pratique (CoP), généralement considérée par des approches déterministes, en utilisant le cadre théorique des communs. Cet article propose donc par analogie d’analyser les CoP en tant qu’organization et organizing. Cette approche doit permettre d’identifier les conditions internes pour une reproduction d’une CoP. L’objectif de cette recherche est ainsi de comprendre les conditions d’auto-organisation et de pérennité d’une CoP. Méthodologie : Pour ce faire, nous utilisons une méthodologie mixte. Après une étude qualitative de plusieurs mois à observer et analyser deux CoP, nous nous appuyons sur une étude quantitative menée auprès de sept CoP au sein d’une entreprise, MUTUALIS. Un questionnaire permettant d’analyser l’organization et l’organizing des CoP a été envoyé aux membres. 76 réponses ont été retenues et analysées avec SMART PLS. Contribution : Si cet article identifie un potentiel de reproduction interne des CoP et donc de pérennité, il souligne également que celle-ci demeure partielle par son usage instrumental. En raison de ce dernier, les CoP minimisent leur reproduction organisationnelle et donc leur auto-organisation. Pour dépasser cette limite, le cadre du commun propose in fine une approche intégrative de l’organisation d’une action collective auto-organisée qui nous amène à penser la démocratisation à une échelle multiniveaux. Finalement, cette étude démontre l’impératif d’une transformation organisationnelle plus générale de l’entreprise qui ne peut être réduite à des dispositifs ou des communautés sporadiques. Précis Les communautés de pratique (CoP) semblent aujourd’hui amplement étudiées par la littérature académique depuis une vingtaine d’années, en particulier leur rôle en knowledge management. Cependant, parfois considérées comme des formes auto-organisées et émancipatrices au sein de l’entreprise, les approches traditionnellement développées concernant leur pérennité nous semblent discutables. Elles proposent en effet une conception déterministe : les CoP sont vouées à dégénérer, soit à se banaliser par contrôle de la structure managériale soit par banalisation interne. Cet article propose alors une relecture de la pérennité des CoP, à l’aide d’une approche renouvelée en sciences de gestion et non déterministe de l’action collective organisée : les communs.",
+"doi": "10.7202/1101314ar",
+"id": "W4384080519",
+"k": "",
+"k_openalex": "communities of practice; commons; organizational persistence; self-organization; organizing; knowledge management; organizational change; democratization"
+},
+{
+"i": 2190,
+"journal": "Relations Industrielles/Industrial Relations",
+"t": "Conjuguer distance et présence : la réponse du personnel de la fonction publique à l’égard du travail hybride",
+"a": "Dans la foulée de l’expérience de télétravail obligatoire vécue pendant la pandémie de COVID-19 et pour tirer profit à la fois des avantages du télétravail et du travail en présence, de nombreuses organisations ont récemment embrassé le travail hybride. La fonction publique québécoise s’est engagée dans cette voie, en déployant une politique-cadre en matière de télétravail qui régule le nombre de jours de télétravail hebdomadaires. La récence du déploiement à large échelle de cette modalité d’organisation du travail appelle à mieux comprendre ses effets sur la réponse attitudinale du personnel. Prenant appui sur le modèle d’acceptation de la technologie et sur la théorie du signal, cet article vise à examiner la réponse perceptuelle et attitudinale du personnel au travail hybride. À partir de données quantitatives et qualitatives collectées en octobre 2022 auprès du personnel professionnel de la fonction publique et parapublique (n = 3 904), les résultats montrent l’effet positif de l’agréabilité perçue et de l’utilité perçue d’une journée de travail en présence sur la satisfaction à l’égard du travail hybride. La satisfaction à l’endroit du travail hybride influence positivement l’adéquation personne/organisation. L’adéquation personne/organisation exerce un effet positif sur l’engagement organisationnel ainsi que sur la satisfaction au travail. Elle joue un rôle médiateur dans la relation entre la satisfaction envers l’expérience de travail hybride et l’engagement organisationnel, ainsi qu’entre la satisfaction envers l’expérience de travail hybride et la satisfaction au travail. Les résultats qualitatifs témoignent de l’absence de valeur ajoutée des jours de travail en présence, d’une insatisfaction à l’égard du manque de flexibilité et d’une perception positive à l’égard des avantages du télétravail. Ces résultats ajoutent aux connaissances empiriques quant à l’appréciation de l’adéquation personne/organisation dans un contexte de travail hybride. Ils contribuent aux connaissances managériales en soulignant l’importance de considérer les attentes et les valeurs du personnel dans le déploiement des pratiques et politiques organisationnelles.",
+"doi": "10.7202/1112837ar",
+"id": "W4401459803",
+"k": "",
+"k_openalex": "hybrid work; remote work; public sector employees; Quebec public service; person-organization fit; organizational commitment; job satisfaction; technology acceptance model"
+},
+{
+"i": 2649,
+"journal": "GRH",
+"t": "L’inclusion organisationnelle perçue des personnes en situation de handicap : validation d’une échelle de mesure en contexte français",
+"a": "L’inclusion des personnes en situation de handicap au sein des organisations publiques et privées présente un enjeu sociétal majeur. L’objet de la recherche est de tester une échelle générale de l’inclusion pour savoir si elle est pertinente pour mesurer l’inclusion organisationnelle perçue de personnes en situation de handicap, échelle construite initialement par Chung et al. (2020) sur une population générale de salariés. Cette étude s’appuie sur la théorie de la distinction optimale (Brewer, 1991) et mobilise le cadre d’analyse de Shore et al. (2011) qui sollicite les concepts d’appartenance et d’unicité au service d’une définition de l’inclusion au croisement d’une appartenance forte et d’une unicité élevée. Après diffusion et traitement d’un questionnaire sur une population de 272 répondants, une double analyse factorielle exploratoire et confirmatoire permet de valider cette échelle comme un instrument adapté à la mesure de l’inclusion organisationnelle perçue (IOP) des personnes en situation de handicap (PESH) tout en dégageant des spécificités. Cela signifie que cette échelle, qui se veut universelle, est validée sur la population des PESH, dans un contexte français. Le facteur appartenance, composé de 5 items, est confirmé dans sa totalité. Concernant le facteur dénommé unicité de l’inclusion générale, il se décline sur la population spécifique des PESH en deux facteurs distincts que nous avons dénommés respectivement unicité et autonomie assertive. En ce sens, la confrontation de nos résultats à la littérature sur le management de la diversité permet une analyse plus fine des trois sous-dimensions de l’inclusion. L’échelle validée pourra ainsi être utilisée par les managers pour mesurer le niveau d’inclusion organisationnelle perçue des personnes en situation de handicap. Enfin, la validation de cette échelle donne lieu à la proposition d’un kit opérationnel à destination des directeurs des ressources humaines afin qu’ils puissent mener des pratiques inclusives en fonction du niveau d’IOP mesuré.",
+"doi": "10.3917/grh.pr.0013",
+"id": "W7137712207",
+"k": "",
+"k_openalex": "people with disabilities; scale validation; optimal distinctiveness theory; sense of belonging; uniqueness; diversity management; inclusive practices; human resource management"
+},
+{
+"i": 2649,
+"journal": "GRH",
+"t": "La composante allocentrée du bien-être au travail pour les professeurs de l’enseignement public secondaire en France",
+"a": "À partir des récits de vie professionnelle de 22 professeurs de l’enseignement public secondaire en France, cette recherche a pour objectif de mieux comprendre le bien-être au travail (BET) pour les enseignants. Nos résultats montrent que la conception eudémonique du BET repose sur le dépassement du matérialisme, mais revêt aussi et surtout un aspect allocentré (au sens de « tourné vers les autres »), que nous proposons d’étudier dans cet article. On constate en effet dans les discours des narrateurs que le BET est alimenté non pas seulement par des éléments matériels et/ou égocentrés tels que le confort ou la carrière et ses conséquences sur la rémunération, mais aussi par des éléments à la fois non matériels et allocentrés. Nous proposons alors d’enrichir les conceptions actuellement connues du BET, par la prise en compte d’une nouvelle composante du BET eudémonique : l’allocentrisme au service d’un bien-être collectif. Sur le plan pratique, les implications managériales de cet enrichissement sont envisagées et discutées.",
+"doi": "10.3917/grh.053.0035",
+"id": "W4405509893",
+"k": "",
+"k_openalex": "employee well-being; allocentrism; eudaimonic well-being; secondary school teachers; public education; materialism; community welfare; teacher management"
+},
+{
+"i": 2649,
+"journal": "GRH",
+"t": "Exploration du potentiel inclusif des technologies dans un contexte de télétravail intensif : entre règles, outils et acteurs",
+"a": "Partant d’une recherche exploratoire et longitudinale en trois temps menée au cours de la crise sanitaire, cet article investigue la manière dont un contexte caractérisé par une absence d’espaces physiques partagés et de dépendance extrême aux TIC, constitue un enjeu pour l’inclusion des personnes. A travers une démarche compréhensive des dynamiques socio-matérielles à l’œuvre, nous questionnons le jeu qui s’opère entre les espaces virtuels (matérialisation), les règles encadrant l’usage des outils (élicitation), et les usages réels des outils (création de sens). Nos résultats révèlent d’abord une opportunité d’inclusion des personnes à distance avant d’observer des phénomènes de dés-inclusion et d’exclusion. Ces constats permettent d’aborder le phénomène de dés-inclusion comme une stratégie temporaire de désinvestissement du collectif, et d’autre part, d’illustrer le potentiel inclusif des TIC médiés par des dynamiques d’acteurs autour des outils.",
+"doi": "10.3917/grh.053.0103",
+"id": "W4405509710",
+"k": "",
+"k_openalex": "inclusive technology; remote work; COVID-19 pandemic; social exclusion; information and communication technologies; virtual space; rules and regulations; tool use"
+},
+{
+"i": 2667,
+"journal": "Communication & management",
+"t": "Rôle des artefacts symboliques dans l’innovation à l’hôpital : les enseignements de trois cas",
+"a": "Les hôpitaux tentent de répondre aux nombreuses tensions auxquelles ils sont confrontés par de l’innovation organisationnelle. Le présent article s’intéresse à ses modalités pratiques et à un aspect souvent négligé dans la littérature, le rôle des artefacts symboliques. Il s’appuie pour cela sur l’étude de cas multiple quasi ethnographique de trois établissements hospitaliers, situés en France et au Brésil. Au-delà des singularités propres à ces cas, leur analyse révèle de fortes convergences. Elle montre que ces artefacts symboliques sont communicationnels par l’usage qui en est fait et qu’ils jouent ainsi un rôle clé dans le processus d’innovation.",
+"doi": "10.54695/comma.231.art002",
+"id": "W7160316472",
+"k": "",
+"k_openalex": "symbolic objects; organizational innovation; hospitals; hospital management; organizational communication; innovation process; healthcare organizations"
+},
+{
+"i": 2667,
+"journal": "Communication & management",
+"t": "Travailleurs de plateforme et réseau national d’internet en Iran : le management algorithmique comme enjeu politique",
+"a": "Depuis plus d’une décennie, l’Iran construit un réseau national d’internet (RNI) dans le cadre d’un projet de protectionnisme numérique. Ce projet a donné naissance à des plateformes numériques locales proposant les mêmes services que leurs homologues mondiales. L’une des plus importantes est Snapp !, la plateforme de transport à la demande, en position de monopole dans le secteur du transport. Pour gérer sa flotte de travailleurs, l’entreprise utilise les mêmes méthodes de management algorithmique que les plateformes internationales. Dans cet article, nous examinons la relation entre le RNI et le management algorithmique pratiqué par Snapp !, et ses conséquences sur les conditions de travail des travailleurs de plateforme.",
+"doi": "10.3917/comma.204.0041",
+"id": "W4400776629",
+"k": "",
+"k_openalex": "platform workers; algorithmic management; digital protectionism; SNAPP; ride-hailing platforms; gig economy; working conditions; platform capitalism"
+},
+{
+"i": 2667,
+"journal": "Communication & management",
+"t": "Le choix des stratégies de légitimation des contrôleurs de gestion : les enseignements d’une étude de cas",
+"a": "Cet article traite des choix de stratégie de légitimation déployée par les contrôleurs de gestion en vue d’obtenir le pouvoir d’influence nécessaire à leur métier. Notre étude empirique qualitative au sein d’un groupe industriel français montre des régularités entre la présence ou l’absence systématique de certaines ressources individuelles ou organisationnelles à disposition du contrôleur et la stratégie qu’il a choisie pour gagner en légitimité. Ces résultats permettent d’approfondir la caractérisation des différentes stratégies de légitimation identifiées par la littérature, afin de mieux guider les contrôleurs de gestion dans leur quête de légitimité au sein de leur organisation.",
+"doi": "10.3917/comma.192.0029",
+"id": "W4323669477",
+"k": "",
+"k_openalex": "management control; legitimation strategies; legitimacy; influence; power; management resources; organizational resources; industrial groups"
+},
+{
+"i": 2672,
+"journal": "Décisions Marketing",
+"t": "Appropriation des outils numériques pour l’achat de produits alimentaires locaux : proposition d’une typologie",
+"a": "• Objectifs Cette recherche examine la manière dont les consommateurs s’approprient les outils numériques pour l’achat de produits alimentaires locaux. Elle vise à identifier les principaux facteurs d’acceptation et de résistance à ces outils, ainsi que les profils de consommateurs qui en résultent. • Méthodologie Un questionnaire a été conçu pour mesurer, sous le prisme de l’ambivalence, simultanément les facteurs d’acceptation et de résistance aux outils numériques. Il a été administré auprès de 424 consommateurs français représentatifs de la population selon le genre, l’âge et la région. Les données ont été analysées à l’aide d’analyses factorielles et d’une analyse typologique. • Résultats Quatre facteurs d’acceptation/résistance structurent la relation aux outils numériques : utilité, autonomie, lien social et données personnelles. L’analyse typologique met en évidence quatre profils de consommateurs différenciés selon leur rapport au numérique : les utilisateurs ambivalents, les technophobes critiques du numérique, les utilisateurs distants mais connectés, et les idéalistes déconnectés. • Implications managériales Des actions sont suggérées à l’attention des détaillants et producteurs locaux pour favoriser une meilleure intégration des outils numériques dans l’expérience d’achat de produits alimentaires locaux. Ces actions sont adaptées aux profils de consommateurs identifiés. • Originalité Cette recherche enrichit la littérature sur l’ambivalence du consommateur face au numérique dans un contexte encore peu étudié : celui de l’achat de produits alimentaires locaux. Elle propose une typologie originale reliant simultanément les facteurs d’acceptation et de résistance aux comportements d’usage.",
+"doi": "10.3917/dm.123.0013",
+"id": "W7223174677",
+"k": "",
+"k_openalex": "digital tools; local food; food purchasing; ambivalence toward technology; technology acceptance; resistance to technology; consumer typology; consumer profile"
+},
+{
+"i": 2672,
+"journal": "Décisions Marketing",
+"t": "La gestion des business models soutenables par les entrepreneurs responsables",
+"a": "• ObjectifsAlors que l’urgence climatique se fait de plus en plus pressante, les entreprises sont sommées de participer aux transitions environnementales et d’adapter leur business model pour le rendre soutenable. Les entrepreneurs responsables porteurs de tels projets se trouvent alors confrontés à des tensions pour concilier dimensions économique et sociétale. Notre recherche s’intéresse à la manière dont leur identité d’entrepreneur responsable permet de résoudre ces tensions.• MéthodologieCette recherche s’appuie sur une étude qualitative reposant sur des entretiens (N = 31) avec des dirigeants, collaborateurs et sociétaires de six entreprises. Elle s’inscrit dans une démarche compréhensive fondée sur l’analyse du discours et des représentations des entrepreneurs.• RésultatsNos résultats montrent la diversité des modes de résolution des tensions dans les Business Models Soutenables (BMS) et la manière dont l’identité des dirigeants influence cette gestion des tensions. Ils révèlent des entrepreneurs « darwiniens » adeptes du « dépassement », des entrepreneurs « communautaires » à la recherche du meilleur compromis, des entrepreneurs « missionnaires » porteurs d’un modèle économique « sacrificiel » et des entrepreneurs « tempérants » qui prônent le retrait recentré sur l’épanouissement personnel.• Implications managérialesNotre travail contribue à une meilleure compréhension de la gestion des tensions dans les BMS et ouvre des pistes pour la gestion stratégique et opérationnelle de ces modèles économiques. Il réaffirme l’idée qu’il n’existe pas une solution qui s’imposerait d’elle-même, mais propose plutôt un registre d’actions dans lequel les chefs d’entreprise peuvent piocher pour développer un BMS en lien avec leur identité sociale d’entrepreneur responsable. Notre recherche ouvre enfin des pistes à destination des individus en reconversion et en quête de sens pour qu’ils trouvent l’épanouissement dans leur travail.• OriginalitéCette recherche au plus près du terrain donne accès aux défis que rencontrent les entrepreneurs dans la conception de leur BMS et la façon dont ils les relèvent. En s’intéressant à leur vécu et à la manière dont ils alignent valeurs personnelles et projet entrepreneurial, notre travail fait le lien, au niveau individuel, entre l’identité sociale de l’entrepreneur et sa manière de gérer les tensions inhérentes aux BMS.",
+"doi": "10.3917/dm.116.0015",
+"id": "W4406674760",
+"k": "",
+"k_openalex": "sustainable business models; entrepreneurial identity; tension management; environmental transition; human development; career change; meaningful work"
+},
+{
+"i": 2672,
+"journal": "Décisions Marketing",
+"t": "La place des marques dans la société",
+"a": "Des entreprises aux marquesJamais les marques n'ont occupé une place aussi visible, aussi discutée et aussi débattue dans nos sociétés contemporaines. Dans le domaine de la recherche, nous avons même tendance à considérer les marques comme des acteurs agissants (Kervyn, Fiske et Malone, 2012). Les marques deviennent les porte-parole des organisations. Cette personnification des marques -fréquente dans les travaux académiques et dans le discours public -reflète sa puissance symbolique dans la société (Aaker, 1997 ;Batra, Ahuvia et Bagozzi, 2012 ;Fournier, 1998). Mais l'humanisation des marques comporte un risque, celui d'occulter la responsabilité organisationnelle et managériale derrière une entité intangible. Dans le cadre de ce numéro spécial, partant du principe que les marques sont une représentation symbolique des entreprises, nous considérons que ce sont les entreprises et leurs dirigeants qui assument (ou non) des responsabilités. Reconnaître cette distinction entre marques et entreprises est essentiel pour éviter de déresponsabiliser les organisations et leurs acteurs et pour se focaliser ici sur le rôle des marques dans la société en tant que représentation symbolique des entreprises.",
+"doi": "10.3917/dm.120.0005",
+"id": "W7125501405",
+"k": "",
+"k_openalex": "brand; corporate social responsibility; management responsibility"
+},
+{
+"i": 2674,
+"journal": "Entreprendre & Innover",
+"t": "La maturité équirepreneuriale : d’un facteur clé de succès de la reprise d’entreprise en SCOP à un outil actionnable",
+"a": "Cet article s’intéresse aux facteurs de succès des reprises d’entreprises par une équipe de salariés en SCOP. En mobilisant 6 études de cas, réalisées à travers 46 entretiens semi-directifs avec les membres des équipes de reprises et les experts qui les ont accompagnés, il met en exergue l’importance d’un facteur jusqu’ici ignoré par les chercheurs : « la maturité équirepreneuriale » de l’équipe de reprise. Au-delà de cet apport théorique, cet article aboutit à des contributions managériales qui s’adressent tant aux équipes de reprises qu’aux institutions qui les accompagnent, notamment grâce à l’élaboration d’une grille d’évaluation de cette maturité.",
+"doi": "10.3917/entin.057.0008",
+"id": "W4389609242",
+"k": "",
+"k_openalex": "business succession; SCOP; worker cooperatives; success factors; maturity framework"
+},
+{
+"i": 2674,
+"journal": "Entreprendre & Innover",
+"t": "Celebrating the Upside of Down Syndrome Entrepreneurs",
+"a": "Cette étude explore les trajectoires entrepreneuriales de personnes porteuses de trisomie. En utilisant une approche d’étude de cas basée sur les histoires de deux entrepreneurs ainsi que sur l’analyse de documents secondaires, nous examinons les difficultés qu’ils rencontrent et les façons dont ils les surmontent. Nos résultats montrent qu’en dépit des stigmates personnels et sociétaux auxquels ils sont confrontés, ils exploitent leurs motivations intrinsèques et leur passion pour réussir dans les affaires, avec l’aide d’un solide réseau de soutien familial et de proximité. Nous soutenons que cette configuration entrepreneuriale, qui nécessite 1) de dépasser l’état d’esprit d’exclusion qui continue à stigmatiser les personnes handicapées et 2) la mise en place d’une formation spécialement conçue, peut offrir des opportunités d’intégration professionnelle, d’épanouissement personnel et de bien-être aux personnes porteuses de trisomie.",
+"doi": "10.3917/e.entin.055.0019",
+"id": "W4386308922",
+"k": "",
+"k_openalex": "Down syndrome; entrepreneurship; trisomy; disability; stigma; social exclusion; family support networks; professional integration"
+},
+{
+"i": 2674,
+"journal": "Entreprendre & Innover",
+"t": "L’impact de l’IA générative sur les processus d’exploration des marchés en management de l’innovation",
+"a": "De la révolution des réseaux neuronaux, incarnée par des modèles tels que ChatGPT, semble émerger une démocratisation de la recherche, libérant les chefs d’entreprise des barrières techniques. Cet article propose une expérimentation visant à explorer l’impact de l’IA générative sur les processus d’analyse des marchés. Malgré l’accessibilité accrue offerte par cet outil innovant, la prudence est de mise en raison de la nature approximative des données générées. Ainsi, la réflexion humaine demeure au cœur du processus. Cette perspective innovante offre une réflexion approfondie sur la coévolution dynamique entre l’IA et la recherche quantitative, marquant une ère où l’humain est appelé à exploiter la puissance de l’IA pour repousser les frontières de la connaissance.",
+"doi": "10.3917/entin.065.0065",
+"id": "W4415804804",
+"k": "",
+"k_openalex": "generative AI; market exploration; innovation management; market analysis; ChatGPT; human-AI co-evolution; quantitative research"
+},
+{
+"i": 2676,
+"journal": "Entreprises et histoire",
+"t": "Le livre, un objet d’histoire totale",
+"a": "Cet article a pour but de montrer comment le livre est devenu peu à peu, entre 1950 et 2000, un objet d’histoire totale. Même si le « beau » livre a longtemps été au centre des préoccupations des bibliophiles et l’œuvre des écrivains au cœur des études littéraires, l’imprimé le plus ordinaire et le plus vulgaire a fini par rejoindre ses aînés pour aider à comprendre sa diffusion et sa consommation par de larges couches de la population. Ainsi le champ s’est-il continûment élargi et les historiens, les sociologues, les juristes se sont-ils ajoutés aux premiers observateurs du livre. Après 1950 pour les XVI e -XVIII e siècles, et après 1980 pour les XIX e et XX e siècles, c’est l’étude des entreprises d’édition, maisons familiales ou groupes ramifiés, qui s’est imposée. Depuis le début du XXI e siècle, les chercheurs privilégient l’étude d’une œuvre dans sa totalité, de l’encre et du papier jusqu’à sa diffusion sur une longue période, preuve d’un constant renouvellement de cette discipline qu’est l’histoire du livre, de l’édition et de la lecture.",
+"doi": "10.54695/eh.122.0090",
+"id": "W7165206370",
+"k": "",
+"k_openalex": "book history; publishing history; history of reading; publishers; book trade; book consumption"
+},
+{
+"i": 2676,
+"journal": "Entreprises et histoire",
+"t": "La loi Lang sur le prix unique du livre : un « lieu de mémoire » ?",
+"a": "L’article analyse la transformation de la loi du 10 août 1981 sur le prix unique du livre, dite « loi Lang », en « lieu de mémoire », au sens défini par l’historien Pierre Nora. Plus de quarante ans après son adoption, cette loi ne se limite plus à un dispositif de régulation économique : elle incarne désormais un symbole de l’exception culturelle française et de la protection du livre face aux logiques du marché. À l’origine, la loi naît dans un contexte de crise du secteur du livre dans les années 1970. L’essor du discount pratiqué par la Fnac fragilise les librairies indépendantes. L’éditeur Jérôme Lindon milite activement pour l’instauration d’un prix unique fixé par l’éditeur. Après l’élection de François Mitterrand en 1981, son ministre de la Culture, Jack Lang, fait adopter rapidement la loi. Son application suscite des résistances, notamment de la part de la grande distribution. Toutefois un consensus finit par s’installer. Au fil des décennies, la loi est renforcée et adaptée : extension au livre numérique en 2011 face à l’essor d’Amazon et du Kindle, encadrement des frais de port avec la loi de 2021, débats récents sur le marché du livre d’occasion, etc. Cette capacité d’adaptation contribue à faire de la loi une « matrice » structurante de l’écosystème du livre. Les auteurs montrent que la loi est devenue un « lieu de mémoire » par plusieurs mécanismes : la ritualisation des commémorations, la dramatisation rétrospective de son adoption, son usage récurrent comme référence face aux nouvelles menaces pesant sur le secteur. En tant que lieu de mémoire, la loi incarne le principe : « le livre n’est pas un produit comme les autres ». Elle symbolise la primauté de la culture sur le marché et le rôle protecteur de l’État. Ainsi, la loi Lang cristallise une identité collective, à la fois sectorielle et nationale. Enfin, l’article suggère que cette mémorialisation peut être liée aux inquiétudes contemporaines face aux mutations des pratiques de lecture. Comme souvent pour les lieux de mémoire, la célébration de la loi répondrait à une menace sur une identité collective, ou à une angoisse diffuse quant à l’avenir du livre et, plus largement, à celui d’une nation historiquement construite autour de l’écrit et du livre.",
+"doi": "10.54695/eh.122.0012",
+"id": "W7165202964",
+"k": "",
+"k_openalex": "places of memory; Pierre Nora; cultural exception; discount retail; independent bookstores; fine needle aspiration cytology; Amazon; e-books"
+},
+{
+"i": 2676,
+"journal": "Entreprises et histoire",
+"t": "L’indésirable norme comptable et extra-comptable propre aux activités extractives",
+"a": "Cet article retrace les difficultés rencontrées dans les pays d’économie de marché lors de différentes tentatives d’élaboration de normes comptables spécifiques au secteur extractif. Dans aucun cas le normalisateur n’a abouti au niveau de transparence et de comparabilité recherché. Ce travail retrace les conditions d’émergence des standards sud-africain, australien, canadien, américain et international, dans l’ordre chronologique. Depuis plus d’un siècle, les tentatives de produire une norme comptable spécifique aux activités extractives ont nourri un débat épineux. Née dans les pays producteurs de minerais comme moyen de résolution des problématiques d’agence et pour optimiser les flux de trésorerie en provenance des mines, la norme spécifique porte sur la comptabilisation des dépenses engagées en période de pré-exploitation et sur l’évaluation des réserves. Elle reste centrée sur les problématiques purement financières. La norme américaine est envisagée par le Congrès en réponse aux incertitudes produites par la crise pétrolière, alors que la norme australienne s’érige comme un rempart aux bulles spéculatives sur les marchés de commodités. La norme internationale, initialement convergente vers la norme américaine, subit des échecs répétés avant de se contenter de pérenniser un standard initialement conçu pour être temporaire, et centré sur l’amont de l’activité. Les premières normes spécifiques de durabilité sont envisagées en Europe, avec la Corporate Sustainability Reporting Directive et les European Sustainability Reporting Standards , dont une norme spécifique était en discussion au moment de la production de la directive Omnibus, faisant échouer le projet en février 2025. En un siècle, l’harmonisation recherchée n’est pas atteinte et l’extension des obligations de publication aux informations de durabilité destinées aux parties prenantes reste un vœu pieu compte tenu de la transformation du secteur et des forces en présence.",
+"doi": "10.54695/eh.120.0038",
+"id": "W7128472716",
+"k": "",
+"k_openalex": "accounting standards; mining accounting; reserve estimation; principal-agent problem; commodity markets; sustainability reporting; Corporate Sustainability Reporting Directive; European Sustainability Reporting Standards"
+},
+{
+"i": 2683,
+"journal": "Gérer et Comprendre",
+"t": "La chute de Kodak : une affaire classée ?",
+"a": "La faillite de Kodak est généralement considérée comme un cas exemplaire de disruption. Notre objectif est de revenir sur cette thèse, qui est aujourd’hui très largement partagée par les chercheurs et le grand public. L’analyse systématique des données publiées sur l’entreprise entre septembre 2003 et janvier 2008 révèle que la théorie de la disruption n’explique pas complètement le déclin de Kodak. Notre étude met notamment en évidence le rôle joué par les actionnaires dans le refus du plan initial de développement dans le numérique. Ces résultats montrent l’effet de l’activisme actionnarial sur les stratégies d’innovation de rupture. Ils permettent également de discuter des risques de biais de circularité dans l’utilisation de cas d’école pour illustrer des approches théoriques.",
+"doi": "10.3917/geco1.151.0042",
+"id": "W4323537692",
+"k": "",
+"k_openalex": "Kodak; corporate insolvency; shareholder activism; digital strategy; innovation strategy; organizational decline; case studies"
+},
+{
+"i": 2683,
+"journal": "Gérer et Comprendre",
+"t": "Retour vers le futur: La nostalgie comme moteur de la résurrection des marques",
+"a": "Fondé sur l’étude de cas exemplaire de la résurrection de la marque de chocolat Merveilles du Monde, notre article met en lumière les émotions, les attentes et les craintes générées par l’annonce du retour d’une marque dite « nostalgique ». Il s’agit d’apporter une réponse aux questions suivantes : Comment l’annonce du retour d’une marque peut-elle susciter l’effet « madeleine de Proust » ? Quelles sont les attentes des consommateurs vis-à-vis de la résurrection d’une marque « nostalgique » ? Quelles sont les craintes et les obstacles potentiels liés à l’achat de ce type de marque ?",
+"doi": "10.3917/geco1.156.0003",
+"id": "W4400200201",
+"k": "",
+"k_openalex": "nostalgia marketing; chocolate brands; consumer emotions; customer expectations; consumer fear; brand revitalization"
+},
+{
+"i": 2683,
+"journal": "Gérer et Comprendre",
+"t": "Modèle patrimonial et crime organisé : le cas de la Corse",
+"a": "Malgré son impact socio-économique, le crime organisé a encore peu intéressé la recherche en gestion. À partir de la critique des deux modèles dominants sur le crime organisé (bureaucratique et entrepreneurial) et de la sociologie wébérienne, nous proposons le modèle alternatif de l’organisation patrimoniale. Nous appuyant sur le cas corse, nous montrons comment ce modèle éclaire la façon dont les organisations criminelles résolvent les deux paradoxes organisationnels auxquels elles font face : l’apparente contradiction entre sécurité et flexibilité, et l’articulation entre temps court et temps long. Le modèle patrimonial repose sur la personnalisation du pouvoir, des contrats et des revenus, le statut des chefs (entendu comme leur capacité à faire peur), la légitimité (paradoxale) dont jouissent les organisations criminelles fortement ancrées dans un territoire qu’elles contrôlent. Nous concluons cet article en expliquant pourquoi le crime organisé corse, aussi puissant soit-il, n’est pas une mafia.",
+"doi": "10.3917/geco1.156.0031",
+"id": "W4400200255",
+"k": "",
+"k_openalex": "organized crime; criminal organizations; entrepreneurship model; Weberian sociology; legitimacy; territorial control; personalization of power; mafia"
+},
+{
+"i": 2684,
+"journal": "Gestion et management public",
+"t": "Les conflits de valeurs dans les organisations publiques : une lecture autour des valeurs individuelles des infirmiers et des cadres de santé hospitaliers",
+"a": "Ces dernières années, les hôpitaux, ont été soumis à une série de réformes issues de la nouvelle gestion publique (NGP) ayant généré des tensions en particulier autour des valeurs. Les difficultés liées à la rationalisation des ressources et la crise sanitaire ont particulièrement mis en lumière les tensions éthiques auxquelles sont confrontés les professionnels de santé. Afin d'explorer ces tensions nous mobilisons la théorie des valeurs individuelles de Schwartz (1996, 2006), la Motivation du Service Public (MSP) (Perry et Wise, 1990) et les valeurs de marché (Park et Joaquim, 2012) pour analyser les tensions de valeurs au sein des organisations publiques hospitalières. Nous postulons que les valeurs individuelles et de MSP contribuent à atténuer les tensions, tandis que les valeurs de marché les activent. Sur la base d'une série d'entretiens auprès de 22 professionnels de santé (11 cadres de santé et 11 infirmiers) travaillant dans 3 hôpitaux publics français nous mettons en évidence 3 valeurs individuelles qui guident l'action et permettent d'atténuer les tensions éthiques ressenties par les professionnels de la santé : la bienveillance, la conformité et l'universalisme. Ces dernières favorisent l'action lorsque la communication entre les différentes parties prenantes et la MSP sont exprimées. Nos recommandations soulignent la nécessité de penser un management par les valeurs en s'appuyant sur des espaces de discussion éthique. Mots-clés",
+"doi": "10.3917/e.gmp.124.0009",
+"id": "W4405750607",
+"k": "",
+"k_openalex": "value conflicts; public sector organizations; hospital nursing; Schwartz value theory; public service motivation; market value; ethical conflicts; New Public Management"
+},
+{
+"i": 2684,
+"journal": "Gestion et management public",
+"t": "Le rôle de l’organisation d’un méga-événement dans l’acceptabilité d’un projet de territoire durable. Le cas des championnats du monde de ski 2023",
+"a": "Cet article se concentre sur l’importance de l’acceptabilité sociale dans la conception et la mise en œuvre de projets durables. En particulier, il étudie le rôle que peut jouer l’organisation d’un méga-événement sportif dans le processus d’acceptabilité d’un projet de territoire durable. L’article identifie des outils de gestion pour mesurer et améliorer l’acceptabilité sociale d’un projet de territoire durable, ainsi qu’une grille d’analyse composée de dix éléments pour évaluer l’acceptabilité sociale. Les études de cas sur les projets de territoire durable de Méribel 2038 et de Courchevel 2046 ont permis d’analyser l’articulation entre un méga-événement sportif ponctuel (Championnats du Monde de ski 2023) et un projet de territoire durable, ainsi que les leviers dans le processus d’acceptabilité par les différents acteurs. Notre étude offre trois contributions : Tout d’abord, l’acceptabilité sociale d’un projet de territoire durable est un processus dynamique qui peut évoluer au fil du temps et des événements sur le territoire. Ensuite, les résultats montrent que la coopération des différents acteurs et la validation par les parties prenantes sont des éléments clés pour éviter les conflits et faciliter la mise en œuvre d’un projet de territoire durable. Enfin, l’utilisation stratégique de l’événement ainsi que l’activation du capital territorial, qui se manifeste par la création de partenariats locaux, jouent un rôle de facilitateur dans le développement de ces projets.",
+"doi": "10.3917/gmp.pr1.0043",
+"id": "W7202108966",
+"k": "",
+"k_openalex": "mega-events; social acceptance; stakeholder validation; actor collaboration; territorial capital; local partnerships; ski resort development"
+},
+{
+"i": 2684,
+"journal": "Gestion et management public",
+"t": "Digital transformation of territories: challenges, barriers and drivers",
+"a": "notamment par photocopie, n'est autorisée que dans les limites des conditions générales d'utilisation du site ou, le cas échéant, des conditions générales de la licence souscrite par votre établissement. Toute autre reproduction ou représentation, en tout ou partie, sous quelque forme et de quelque manière que ce soit, est interdite sauf accord préalable et écrit de l'éditeur, en dehors des cas prévus par la législation en vigueur en France. Il est précisé que son stockage dans une base de données est également interdit.",
+"doi": "10.3917/gmp.114.0006",
+"id": "W4390339764",
+"k": "",
+"k_openalex": "digital transformation; territorial development; local government; barriers to digitalization; drivers of digital transformation; e-government"
+},
+{
+"i": 2703,
+"journal": "Innovations, Revue d'Économie et de Management de l'Innovation",
+"t": "Les entrepreneurs du secteur informel et la protection de l’innovation au Burkina Faso : entre impératif de rentabilité et valeurs d’altruisme",
+"a": "Alors que la protection de la propriété intellectuelle est habituellement considérée comme un sujet clé pour l’entrepreneur innovateur, la recherche analyse le faible engouement des entrepreneurs du secteur informel pour la protection formelle de l’innovation. Les données ont été collectées par entretiens semi-directifs réalisés avec des entrepreneurs-innovateurs du secteur informel au Burkina Faso. Les résultats montrent que le scepticisme ambiant, en ce qui concerne la capacité des titres formels à éviter l’imitation, incite les entrepreneurs-innovateurs du secteur informel à préférer la protection informelle ou l’invention collective. Outre qu’elles permettent à l’entrepreneur-innovateur de tirer profit de son travail d’innovation, certaines approches informelles ne sont pas de nature à remettre en cause l’altruisme qui fonde la vie sociale dans le secteur informel. D’autres approches informelles assurent une meilleure protection de l’innovation contre l’imitation mais présentent l’inconvénient de compromettre la solidarité au sein de la communauté. L’invention collective s’avère compatible avec l’altruisme qui caractérise l’innovation frugale et les relations sociales dans le secteur informel. Codes JEL : L2, M1, O3",
+"doi": "10.3917/inno.075.0097",
+"id": "W4403393455",
+"k": "",
+"k_openalex": "innovation protection; intellectual property protection; collective invention; imitation; altruism; frugal innovation; community solidarity; profitability"
+},
+{
+"i": 2703,
+"journal": "Innovations, Revue d'Économie et de Management de l'Innovation",
+"t": "L’innovation à impact : symbole d’une nouvelle ère, mais pas celle que l’on pense",
+"a": "S’interrogeant sur l’émergence récente et tardive du concept « d’innovation à impact », potentiellement tautologique (qui dit innovation, dit adoption, dit impact), et en lien avec des problèmes environnementaux et sociaux avérés depuis des décennies, et remarquant, d’autre part, l’apparition de multiples formes d’innovation (ouverte, participative, d’utilisateur, etc.) semblant déroger au paradigme dominant d’une innovation essentiellement portée par les grandes entreprises, cet article postule l’innovation à impact comme étant signe d’une mutation profonde du paradigme d’innovation, mais également du régime économique dans lequel il s’inscrit. Nourris par la numérisation, deux phénomènes conjoints de prosumérisation et de plateformisation sont porteurs d’une nouvelle ère au sein de laquelle le capital social, plutôt que financier, est la ressource clé, et l’innovation, devenue collective et distribuée, est le fait de parties prenantes multiples, dont nombre ne sont pas motivées par des considérations financières, mais par l’impact, faisant de l’innovation à impacts une absolue nécessité. Codes JEL : O30, P00, B50",
+"doi": "10.3917/inno.075.0155",
+"id": "W4403393402",
+"k": "",
+"k_openalex": "prosumers; platformization; social capital; open innovation; participatory innovation; user innovation; distributed innovation; economic regime"
+},
+{
+"i": 2703,
+"journal": "Innovations, Revue d'Économie et de Management de l'Innovation",
+"t": "Les politiques publiques d’innovation à l’épreuve des plateformes digitales de transaction",
+"a": "Cet article souhaite enrichir les réflexions sur l’élaboration et la mise en œuvre des politiques publiques d’innovation (PPI) en les confrontant aux plateformes digitales de transaction (PDT). Les PDT, nouveaux intermédiaires de marché exercent une pression sur les politiques publiques. Elles obligent la sphère publique à repenser ses actions et s’adapter. Ainsi, nous nous interrogeons sur les transformations engendrées par les PDT sur les PPI en nous appuyant sur une méthodologie qualitative « à la Gioia ». L’étude permet d’opérationnaliser les PPI et met en évidence les mécanismes en jeu dans les réponses apportées par les PPI aux plateformes (mécanismes d’imitation, de défense et d’intégration). Les résultats démontrent que le développement des plateformes peut nuire à l’intérêt public, sans que les acteurs publics parviennent à trouver des solutions efficaces. Une approche mission-oriented et des interactions plus systématiques entre les plateformes et les acteurs publics sont recommandées. Codes JEL : O38, O33, R58",
+"doi": "10.3917/inno.pr2.0170",
+"id": "W4400184788",
+"k": "",
+"k_openalex": "innovation policy; digital platforms; transaction platforms; marketing intermediaries; defense mechanisms; integration mechanisms; public interest; digital economy"
+},
+{
+"i": 2755,
+"journal": "La Revue des Sciences de Gestion",
+"t": "La Gestion des Ressources Humaines confrontée à la transformation digitale : une analyse bibliométrique",
+"a": "Le paysage des organisations est traversé, depuis quelques années, par des défis liés aux données et aux technologies (IA. Big data, Internet des objets…), le domaine des ressources humaines n’est pas en reste. L’objectif de cet article est de réaliser une revue de la littérature traitant de la transformation digitale des ressources humaines. Notre article s’appuie sur une analyse bibliométrique de 495 articles publiés entre 2015 et 2022 dans des revues académiques généralistes, ainsi que des revues spécialisées en stratégie et en gestion des ressources humaines. Notre contribution repose sur une identification des thèmes les plus abordés dans la littérature, les auteurs contributifs, les zones géographiques d’influence en matière de recherche et les revues influentes portant sur notre sujet. Des perspectives de nouvelles investigations en matière de recherche sont offertes, notamment sur la transformation digitale des ressources humaines.",
+"doi": "10.3917/rsg.317.0072",
+"id": "W4403629313",
+"k": "",
+"k_openalex": "human resource management; digital transformation; digital transformation in HR; artificial intelligence in HR; big data; Internet of Things; research trends"
+},
+{
+"i": 2755,
+"journal": "La Revue des Sciences de Gestion",
+"t": "La reconnaissance au travail : enjeux et perspectives dans le contexte haïtien",
+"a": "Le présent article explore la notion de reconnaissance au sein des organisations haïtiennes en examinant l’impact des facteurs culturels, socio-économiques et politiques sur sa mise en pratique et sa valorisation. L’originalité de cette étude demeure dans le fait que la notion de reconnaissance au travail n’a encore été étudiée dans le cadre contextuel d’un pays comme Haïti, reliant ainsi des facteurs qui n’ont pas encore été traités ensemble. En utilisant une démarche autopraxéographique basée sur le témoignage de l’une des co-auteures, l’étude révèle les défis auxquels sont confrontés les travailleurs haïtiens, comme l’influence de croyances ou de mœurs culturelles sur la culture organisationnelle ou la difficulté à satisfaire leurs besoins fondamentaux, qui conséquemment relèguent la reconnaissance au second plan. Par ailleurs, en dépit des défis, au terme du travail, l’article propose des perspectives contextuelles novatrices, comme l’adoption d’un leadership de proximité ou la prise en compte des besoins psychologiques, pour bénéficier de la pleine efficacité du concept de reconnaissance dans la transformation du milieu organisationnel haïtien.",
+"doi": "10.3917/rsg.338.0047",
+"id": "W7170136018",
+"k": "",
+"k_openalex": "employee recognition; organizational recognition; basic needs satisfaction; psychological needs"
+},
+{
+"i": 2755,
+"journal": "La Revue des Sciences de Gestion",
+"t": "L’espace de coworking comme dispositif au service de l’entrepreneur : quels avantages par rapport à l’accompagnement traditionnel ?",
+"a": "Au cours de la dernière décennie, les espaces de coworking se sont répandus et multipliés dans le monde entier. Dans cet article, notre objectif est de mettre en évidence leur capacité d’accompagnement des projets entrepreneuriaux en complément des dispositifs d’accompagnement traditionnel. Nous avons développé une revue de la littérature pour cerner leur potentiel en termes d’accompagnement entrepreneurial et nous avons choisi deux espaces de coworking différents pour explorer empiriquement un tel potentiel. Cette analyse a corroboré l’idée selon laquelle les espaces de coworking peuvent être des facilitateurs et des contributeurs à la réussite des projets entrepreneuriaux. Cette recherche d’étape indique que l’accompagnement est complémentaire aux dispositifs traditionnels et que certains types d’espaces de coworking peuvent être plus efficace que d’autres pour accompagner les entrepreneurs.",
+"doi": "10.3917/rsg.325.0051",
+"id": "W4403630033",
+"k": "",
+"k_openalex": "coworking spaces; entrepreneurial support; entrepreneurial projects; project success"
+},
+{
+"i": 2757,
+"journal": "Management & Avenir",
+"t": "Être ici et ailleurs : quand les proximités contribuent, ou pas, aux capacités dynamiques des industries culturelles et créatives",
+"a": "Les industries culturelles et créatives font face à de nombreuses menaces (pandémie, transition numérique) et doivent donc s’adapter aux changements de l’environnement en développant des capacités dynamiques. Si les antécédents internes de telles capacités ont été étudiés, l’impact des relations inter-organisationnelles et des réseaux locaux n’a par contre que peu été exploré. Pour combler ce manque, nous étudions à partir des travaux de l’Ecole de la Proximité l’influence combinée des proximités géographique, organisationnelle et cognitive sur le développement de ces capacités. Nous montrons notamment l’importance d’être « ici et ailleurs » : renforcer la proximité géographique tout en développant des ponts avec des relations externes pour éviter l’enfermement dans un réseau unique.",
+"doi": "10.3917/mav.151.0044",
+"id": "W7140327377",
+"k": "",
+"k_openalex": "cultural and creative industries; dynamic capabilities; geographic proximity; organizational proximity; cognitive proximity; interorganizational relationships; local networks; network diversity"
+},
+{
+"i": 2757,
+"journal": "Management & Avenir",
+"t": "Les pratiques d’accompagnement des flexpatriés",
+"a": "Les organisations ont de plus en plus recours à la flexpatriation pour le développement de leurs activités dispersées géographiquement. La littérature s’est principalement penchée sur les gains et coûts de ces affectations pour les organisations mais très peu sur l’impact de celles-ci sur les employés. Dans cet article, nous étudions les enjeux d’accompagnement en mobilité des flexpatriés dans un contexte particulier de crise sanitaire. À partir d’une étude exploratoire de 17 entretiens semi-directifs, complétée par 7 retours post-Covid, nous illustrons les situations particulières de travail des flexpatriés, leurs pratiques d’accompagnement, nous questionnons aussi les évolutions de la flexpatriation et les impacts de la crise sur celle-ci.",
+"doi": "10.3917/mav.135.0061",
+"id": "W4380610589",
+"k": "",
+"k_openalex": "expatriate employees; international mobility; COVID-19 pandemic; health crisis; employee well-being"
+},
+{
+"i": 2757,
+"journal": "Management & Avenir",
+"t": "Contribution de la démarche inclusive au renouveau de la gestion de la diversité en entreprise : proposition d’un cadre théorique",
+"a": "Cet article propose, à partir d’une revue de littérature, d’interroger les limites de la gestion de la diversité traditionnellement rattachée à des politiques RH au sein des entreprises et de poser les jalons de son renouveau par une approche inclusive. Nous montrons que les résultats de ces politiques peuvent aller à l’encontre de leur impératif fondateur de justice sociale. Aussi, la démarche inclusive permet d’envisager de nouvelles pratiques RH et managériales par les processus transformationnels des comportements organisationnels et des groupes. Cette approche se veut humaniste et remet en perspective le concept de management de la diversité qui porte la diversité comme une ressource à la fois valorisable pour l’organisation et valorisante pour les individus. Dans cette démarche, nous proposons un cadre théorique pour renouveler la gestion de la diversité en entreprise à travers la mise en œuvre de postures d’acteurs propices à la création d’environnements de travail réellement inclusifs. Nous soulignons en particulier l’importance pour les acteurs d’adopter une posture « capacitante » qui consiste à développer le pouvoir de décider et d’agir des collaborateurs.",
+"doi": "10.3917/mav.140.0017",
+"id": "W4399124838",
+"k": "",
+"k_openalex": "inclusive management; diversity management; human resource management; social justice; workplace inclusion; organizational change; employee empowerment; humanistic management"
+},
+{
+"i": 2758,
+"journal": "Management & Prospective",
+"t": "Moteurs et obstacles à l’innovation des modèles d’affaires durables dans les startups numériques : un cadre intégrateur des capacités dynamiques et de la gestion des parties prenantes",
+"a": "Les capacités dynamiques (CD) se révèlent désormais insuffisantes pour appréhender la complexité des défis de la durabilité et pour concilier les attentes souvent divergentes des parties prenantes en matière d’innovation des modèles d’affaires durables (IMAD). Cette étude souligne la nécessité de compléter les CD par la gestion des parties prenantes (GPP) et propose un cadre conceptuel permettant d’identifier les moteurs et les obstacles associés à ces deux antécédents de l’IMAD. S’appuyant sur une analyse qualitative menée à partir de 18 entretiens avec des fondateurs de 12 startups numériques, cette étude porte sur des contextes caractérisés par des ressources limitées et une forte pression de croissance. Elle démontre que les CD et la GPP sont des antécédents interdépendants de l’IMAD, plutôt que comme des mécanismes parallèles ou additifs. Les CD fournissent aux organisations la capacité interne d’identifier et de saisir des opportunités de durabilité, tandis que la GPP leur apporte légitimité, ressources relationnelles et soutien institutionnel. Sur le plan conceptuel, l’étude enrichit le cadre des CD en proposant un processus en quatre étapes — vision entrepreneuriale orientée vers la durabilité, identification des opportunités, saisie de ces opportunités et transformation des ressources —, et positionne la GPP comme un antécédent complémentaire conditionnant l’efficacité des CD dans l’IMAD. Enfin, le contexte spécifique des startups numériques souligne la nécessité d’une approche intégrée pour concevoir et déployer l’IMAD.",
+"doi": "10.3917/g12000.426.0032",
+"id": "W7223709335",
+"k": "",
+"k_openalex": "dynamic capabilities; stakeholder management; sustainable business models; digital startups; entrepreneurial vision; opportunity recognition; opportunity capture; resource transformation"
+},
+{
+"i": 2758,
+"journal": "Management & Prospective",
+"t": "Coping with paradoxes in organizations: A review and research agenda on paradox theory",
+"a": "Cet article présente une revue de la littérature et une analyse bibliométrique des recherches académiques sur la théorie des paradoxes publiées dans des revues de sciences de gestion. Ce sujet de recherche est d’une grande pertinence compte tenu (1) du nombre important et croissant d’études académiques mobilisant la théorie des paradoxes et (2) de la présence et de l’influence des tensions aux niveaux sociétal, organisationnel et individuel. L’étude comprend une revue de littérature de 631 articles publiés dans des revues à comité de lecture entre 1997 et 2024. Des méthodes de cartographie bibliométrique et scientifique utilisent des indicateurs pour identifier les revues, auteurs, pays, institutions et sujets les plus importants. Cette approche permet de mettre en lumière l’importance de cinq thèmes en lien avec la théorie des paradoxes : la coopétition, l’ambidextrie, la durabilité, l’identité et les stratégies d’adaptation. Nos travaux suggèrent un agenda détaillant les futures pistes de recherche en lien avec ces thèmes. Ils soulignent comment l’approche basée sur les paradoxes pourrait continuer à se structurer pour aider à analyser les organisations dans un paradigme économique contraint par de nouveaux défis environnementaux, sociaux et géopolitiques.",
+"doi": "10.3917/g12000.421.0186",
+"id": "W7128991519",
+"k": "",
+"k_openalex": "paradox theory; organizational paradox; coopetition; ambidexterity; sustainability; organizational identity; adaptation strategies; research agenda"
+},
+{
+"i": 2758,
+"journal": "Management & Prospective",
+"t": "Adoption of telemedicine by French public health professionals during the covid-19 pandemic",
+"a": "La pratique de la télémédecine, bien que timidement utilisée en France depuis des années, elle se trouve en haut du podium pendant la crise pandémique, en particulier lors des différentes vagues de confinement. Malgré sa perception comme le seul moyen d’assurer la continuité des soins aux patients pendant la période de crise covid, son adoption et sa diffusion par les usagers français et les professionnels sont mitigés. En effet, malgré l’enthousiasme dont la pratique ait bénéficié pendant les confinements, elle continue de souffrir de multiples critiques quant à l’acceptation de sa diffusion même pendant la pandémie. Partant du postulat que la télémédecine est une alternative prometteuse pour accompagner les réformes organisationnelles (consultations de télémédecine inscrites en droit depuis 2019), cet article tente de comprendre les facteurs qui influencent l’intention des professionnels de santé de l’adopter. Pour ce faire, nous nous reposons sur le cadre Technologie-Organisation-Environnement (TOE) pour mettre en exergue les dimensions explicatives. Pour l’étude empirique, notre recherche s’appuie sur des méthodes mixtes. Elle consiste sur la mobilisation de données secondaires publiées par le cabinet Odoxa et complétées par des entretiens semi-directifs réalisés auprès de professionnels de santé (médecins et infirmiers). En nous concentrons plus particulièrement sur les professionnels de soins nous montrons que l’adoption de la télémédecine par les soignants est fortement corrélée à des facteurs technologiques, organisationnels et environnementaux, ainsi qu’à certains aspects liés au patient.",
+"doi": "10.3917/g2000.402.0013",
+"id": "W4392201872",
+"k": "",
+"k_openalex": "telehealth adoption; COVID-19 pandemic; public health workforce; physicians; nurses; technology-organization-environment framework; continuity of care; lockdown"
+},
+{
+"i": 2760,
+"journal": "Management & Sciences Sociales",
+"t": "Analyse des fondements de la RSE par la psychanalyse : cas d’un dirigeant caribéen francophone",
+"a": "Cet article présente les premiers résultats de nos travaux exploratoires. En effet, nous mettons en place une recherche s’appuyant sur la psychanalyse comme outil d’analyse des processus entrepreneuriaux. Dans le cadre de cet écrit, nous étudions la création de la responsabilité sociale nous basant principalement sur la théorie des parties prenantes. Pour y parvenir, nous posons le cadre théorique en reprenant principalement des travaux sur la micro-RSE et en l’articulant avec deux concepts psychanalytiques qui sont : la seconde topique freudienne et le transgénérationnel. Pour illustrer et étayer notre propos, nous présentons une étude de cas unique, avec un matériel qui nous semble aussi riche que pertinent pour nos recherches. Dans cette perspective, nous nous appuyons sur des travaux concernant la RSE dans la Caraïbe francophone. Puis, après avoir déterminé les éléments les plus importants de la RSE pour notre auto-entrepreneur, nous nous appuierons sur les éléments de la psychanalyse qui sont pertinents pour analyser la mise en place de ce processus au sein de la pensée du dirigeant étudié.",
+"doi": "10.3917/mss.043.0029",
+"id": "W7128736848",
+"k": "",
+"k_openalex": "corporate social responsibility; stakeholder theory; transgenerational effects; entrepreneurial process; self-entrepreneur; French West Indies"
+},
+{
+"i": 2760,
+"journal": "Management & Sciences Sociales",
+"t": "Limites et frontières de la responsabilité de l’entreprise : l’exemple du projet Pepenadores au Mexique",
+"a": "À partir d’une revue de la littérature sur la responsabilité politique des entreprises dans les économies émergentes et de la notion de frontières – au double sens d’un plancher social et d’un plafond environnemental, cet article analyse les enjeux et les tensions liés à la mise en œuvre de cette responsabilité en s’appuyant sur le terrain empirique d’un projet du fonds Danone Ecosystem auprès de chiffonniers ( pepenadores ) au Mexique. L'article analyse les conditions de mise en œuvre d’une responsabilité politique de l’entreprise qui favorise la justice entre les êtres humains et le respect des frontières planétaires. Ces résultats ont à la fois une portée conceptuelle - étayage composante de la responsabilité politique du projet Danone au Mexique – et managériale – mise en évidence des marges de manœuvres et des tensions auxquelles sont confrontées les parties prenantes responsables des projets ayant une contribution sociétale.",
+"doi": "10.3917/mss.039.0100",
+"id": "W4405923822",
+"k": "",
+"k_openalex": "corporate political responsibility; corporate social responsibility; planetary boundaries; emerging markets; waste pickers; corporate philanthropy; stakeholder conflict"
+},
+{
+"i": 2760,
+"journal": "Management & Sciences Sociales",
+"t": "La responsabilité sociétale des universités et des enseignants-chercheurs dans un contexte de déstructuration-restructuration",
+"a": "Les réformes universitaires menées en France depuis 30 ans ont abouti à une déstructuration des universités. Cette déstructuration interroge la responsabilité d’un acteur compétent, l’enseignant-chercheur, garant de la transmission d’un savoir durable auprès des jeunes générations dans le domaine des sciences de gestion. La remise en cause de la structure est analysée sous le prisme de la théorie de la structuration de Giddens et des routines institutionnelles de Nelson et Winter. L’article propose des solutions pour préserver les missions d’enseignement et de recherche au profit des jeunes générations dans un contexte où l’enseignant-chercheur se doit d’affirmer son capital spécifique. Ces solutions s’articulent impérativement autour de cet acteur légitime et compétent, gérant son parcours professionnel et ses temps nécessaires au ressourcement. Il préserve alors l’objectif d’ascenseur social par l’éducation et la recherche, conscient des enjeux de la pré distribution. Se recentrer pour se régénérer apparait comme une réponse responsable de l’enseignant-chercheur face à des réformes dont le dissentiment ne laisse que peu de place à des articulations pratiques. Ces propositions sont conditionnelles et centrées sur la prise de conscience d’une responsabilité sociétale à affirmer.",
+"doi": "10.3917/mss.037.0116",
+"id": "W4403941825",
+"k": "",
+"k_openalex": "university reform; university restructuring; university social responsibility; university faculty; Giddens structuration theory; institutional routines; Nelson and Winter; specific capital"
+},
+{
+"i": 2766,
+"journal": "Négociations",
+"t": "Les aires marines protégées de l’Autorité internationale des fonds marins : la négociation environnementale et l’extraction minière",
+"a": "L’Autorité Internationale des Fonds Marins (AIFM) est mandatée pour réguler le développement de l’industrie minière des grands fonds marins au-delà des juridictions nationales. Elle développe des politiques environnementales dès ses débuts en 1996. Mais celles-ci demeurent liées à son mandat minier. La négociation internationale environnementale qui se déroule de 2007 à 2012 avec des acteurs externes met en lumière des enjeux entre sciences/politiques, experts/décisionnaires ou développement industriel/environnement. Elle se développe autour d’« Aires Marines Protégées » (AMP), des instruments de conservations par zonage à la popularité croissante. Leur visée étant d’exclure les activités minières de vastes zones de haute mer, le projet semble aller à l’encontre du mandat extractif de l’organisation internationale. Mais le format de la négociation va les rendre compatible avec le projet de laisser ouvert un horizon « durable » pour les mines des grands fonds marins.",
+"doi": "10.3917/neg.037.0115",
+"id": "W4317436343",
+"k": "",
+"k_openalex": "International Seabed Authority; marine protected areas; environmental negotiation; deep-sea mining; environmental policy; high seas; seabed governance; sustainable development"
+},
+{
+"i": 2766,
+"journal": "Négociations",
+"t": "Recours au télétravail et transformation des attitudes des salariés à l’égard des syndicats en France",
+"a": "Les conséquences de la digitalisation du travail sur les relations entre les salariés et leurs représentants, dimension clé des relations professionnelles, ont été jusqu’ici peu étudiées en France. Nous proposons dans cet article une première analyse de l’impact éventuel du télétravail sur les attitudes des salariés à l’égard des syndicats, à partir de données issues d’une enquête quantitative réalisée pendant la crise sanitaire, l’enquête PaCS (Participation et citoyenneté sociale). Nous montrerons que, si le télétravail d’avant-crise, peu répandu et le plus souvent occasionnel, ne semble pas aller de pair avec des attitudes plus distantes à l’égard des organisations syndicales, les télétravailleurs du confinement, recourant à un télétravail quasi permanent et bien plus contraint, semblent, davantage que les autres salariés, développer des attitudes indifférentes ou défavorables à l’égard des syndicats. Si ces premiers résultats venaient à être confirmés à partir d’autres données, la digitalisation du travail pourrait bien constituer un nouveau défi pour les organisations syndicales tant elle risquerait d’accroître un processus, déjà en cours, de distanciation des salariés vis-à-vis des syndicats et de leurs actions, affaiblissant ainsi leur position dans les négociations collectives.",
+"doi": "10.3917/neg.038.0055",
+"id": "W4321614122",
+"k": "",
+"k_openalex": "remote work; digitalization of work; COVID-19 lockdown; collective bargaining"
+},
+{
+"i": 2766,
+"journal": "Négociations",
+"t": "Comment les organisations syndicales mobilisent-elles la cause environnementale pour sauver l’emploi ?",
+"a": "Alors que la « cause de l’emploi » est régulièrement opposée à la « défense de l’environnement », comment circulent concrètement les enjeux liés à la transition écologique au sein du maillage local syndical ? L’ambition de cet article est d’insister sur l’existence d’un travail de réappropriation de ce que recoupe la « cause environnementale » lors de moment de crises que constituent les restructurations, en identifiant plusieurs types de répertoires d’argumentation. Cependant, cette réappropriation ne saurait masquer les freins à l’émergence d’une réelle négociation collective pour accompagner la transformation du tissu productif. L’absence de représentativité du panel invite également à poursuivre cette recherche, à la fois pour observer une éventuelle diffusion de ces stratégies, mais également afin d’étudier plus finement les mécanismes de construction de ces nouvelles logiques de justification et l’apparition de nouveaux acteurs.",
+"doi": "10.3917/neg.040.0043",
+"id": "W4399454243",
+"k": "",
+"k_openalex": "trade unions; environmental causes; employment protection; green transition; collective bargaining; industrial restructuring; crisis"
+},
+{
+"i": 2775,
+"journal": "Question(s) de management",
+"t": "Pour une alternative des relations interpersonnelles au travail, développer des Techniques Relationnelles",
+"a": "Cet article aborde la façon dont sont envisagées les relations interpersonnelles au travail dans le cadre d’un changement de paradigme qui remet en question les valeurs et principes de la modernité. La notion de déliance est ainsi mobilisée pour traduire le délitement relationnel induit par l’exacerbation d’un individualisme. A contrario , le projet postmoderne représente une conception alternative de coopération dans les relations avec Autrui en correspondance à un projet de reliance. Pour concrétiser ce projet, il s’agit d’identifier les démarches qui permettent d’expérimenter et d’apprendre des manières de tisser des relations interpersonnelles alternatives par rapport à la vision verticale et réifiante induite par la modernité. Cet article suggère la possibilité de regrouper ces démarches autour de l’expression « techniques relationnelles » en revisitant des travaux sociologiques autour des notions de techniques du corps et de techniques sociales. Une de ces techniques est ainsi mise en lumière : le codéveloppement professionnel. À cet effet, nous nous appuyons sur une recherche effectuée dans une mutuelle qui a mis en place une démarche de codéveloppement. Ainsi, ces techniques relationnelles permettent de faire évoluer les relations interpersonnelles vers un cadre de confiance.",
+"doi": "10.3917/qdm.222.0113",
+"id": "W4367681556",
+"k": "",
+"k_openalex": "workplace relationships; reliance; individualism; postmodernity; modernity; cooperation; body techniques; social techniques"
+},
+{
+"i": 2775,
+"journal": "Question(s) de management",
+"t": "L’impact de la digitalisation sur le business model et la relation client des commerces de proximité en France",
+"a": "À la suite de la pandémie de la Covid-19 et dans le contexte d’une digitalisation accélérée, les commerçants de proximité se sont questionnés sur la meilleure manière de faire perdurer leur activité. Cette étude exploratoire s’intéresse à l’impact de cette digitalisation sur leur business model (BM) et la relation avec leurs clients. Basés sur la réalisation d’entretiens semi-directifs, nos résultats offrent aux dirigeants des entreprises concernés, ainsi qu’aux chercheurs, des pistes de compréhension, de développement et d’accompagnement de la digitalisation dans le cadre très particulier des commerces de proximité.",
+"doi": "10.3917/qdm.224.0139",
+"id": "W4386886905",
+"k": "",
+"k_openalex": "digitalization; business models; customer relationships; local commerce; small business; COVID-19 pandemic; digital transformation; business survival"
+},
+{
+"i": 2775,
+"journal": "Question(s) de management",
+"t": "L’inclusion des femmes dans les métiers du numérique à travers les formations pour reconversion professionnelle",
+"a": "Secteur d’activité florissant en termes d’offres d’emploi, le numérique est marqué aujourd’hui par une pénurie de la main-d’œuvre et une sous-représentation des femmes. Impliquant nécessairement des besoins en compétences numériques notoires chez des femmes, ces insuffisances ouvrent la voie à la création et au développement d’espaces de formation aux métiers du numérique. Le présent article s’intéresse aux effets et conséquences de ces formations, à travers l’étude de trois cas d’espaces de formation aux métiers du numérique et trois cas de femmes en situation de reconversion professionnelle. Elle s’appuie sur une analyse constructiviste de récits de pratiques et de récits de parcours. Elle relève finalement le contraste et les écarts entre les discours d’une formation inclusive développée par les formateurs, et les objectifs et attentes d’insertion des actrices et des organisations, relativement à l’inclusion des femmes dans la société numérique via la formation aux métiers du numérique.",
+"doi": "10.3917/qdm.239.0163",
+"id": "W7166877480",
+"k": "",
+"k_openalex": "professional retraining; digital skills training; women's inclusion; digital economy; labor shortage; training spaces; career paths; inclusive training"
+},
+{
+"i": 2776,
+"journal": "Recherche et Applications en Marketing (French Edition)",
+"t": "Une question de perspective : les managers et les consommateurs évaluent différemment les contributions des technologies",
+"a": "Même si la valeur de la technologie (par rapport à l’homme) pour développer des produits et offrir des services a été largement explorée du point de vue du consommateur, les managers comprennent-ils vraiment à quel point la technologie présente une valeur ajoutée pour les consommateurs ? Cette recherche met en évidence des disparités entre les perceptions des managers et celles des consommateurs concernant la valeur de la technologie en tant que ressource pour les services et produits. Sept études (N = 1320) réalisées dans différents contextes montrent que la technologie est perçue comme une ressource plus précieuse du point de vue des managers que du point de vue des consommateurs (études 1A–D). Ces différences sont liées au fait que les managers accordent une plus grande importance aux avantages liés à l’efficience de la technologie, contrairement aux consommateurs (étude 2). Pour réduire l’écart entre managers et consommateurs, mettre en avant les avantages technologiques pour les consommateurs peut accroître leur évaluation de la technologie au niveau de celle des managers (étude 3). Cependant, informer les managers des objections des consommateurs à l’égard de la technologie n’a pas permis de corriger leurs évaluations excessivement optimistes de la technologie (étude 4). Nos résultats soulignent l’importance de reconnaître l’écart entre les managers et les consommateurs concernant l’utilisation de la technologie dans les entreprises.",
+"doi": "10.1177/07673701241285335",
+"id": "W4403775385",
+"k": "",
+"k_openalex": "managers' perceptions; consumer perception; value of technology; technology efficiency; technology adoption in firms; product and service development"
+},
+{
+"i": 2776,
+"journal": "Recherche et Applications en Marketing (French Edition)",
+"t": "Les marques devraient-elles cultiver le FoMO de leurs followers sur Instagram en publiant du contenu éphémère ?",
+"a": "Plusieurs blogs et sites Web axés sur le marketing des réseaux sociaux suggèrent que, pour les marques possédant un compte Instagram, il peut s’avérer profitable de cultiver l’anxiété de ratage, c’est-à-dire la peur de rater quelque chose (« fear of missing out », « FoMO » en anglais), de leurs followers en publiant du contenu éphémère. En s’appuyant sur une enquête en ligne réalisée auprès de 550 followers de comptes Instagram de différentes marques et sur une expérience basée sur des scénarios impliquant 535 participants, le présent article montre que le caractère éphémère du contenu déclenche le FoMO chez les followers, ce qui influe positivement sur l’engagement et la fatigue envers le compte de la marque. L’engagement (resp. la fatigue) envers le compte de la marque, à son tour, est lié(e) positivement (resp. négativement) à l’attitude envers la marque et à l’attachement à celle-ci. Des analyses plus approfondies révèlent que l’effet total du FoMO chez les followers sur l’attachement à la marque est positif et significatif, tandis que l’effet total du FoMO sur l’attitude envers la marque n’est pas significatif. De plus, le caractère éphémère du contenu a un effet total négatif et significatif sur l’attitude envers la marque. Ces résultats indiquent donc notamment qu’il n’est pas avantageux pour les marques de favoriser le FoMO chez leurs followers Instagram en publiant du contenu éphémère.",
+"doi": "10.1177/07673701231196660",
+"id": "W4387186239",
+"k": "",
+"k_openalex": "fear of missing out; ephemeral content; Instagram; social media marketing; brand engagement; brand attitude; brand attachment; followers"
+},
+{
+"i": 2776,
+"journal": "Recherche et Applications en Marketing (French Edition)",
+"t": "Hybridations des relations homme-nature et changements de pratiques de consommation : une analyse au prisme des ontologies de Descola",
+"a": "Résumé Cette recherche examine comment les individus se connectent à la nature et comment différentes perceptions de continuité ou de discontinuité avec des non-humains influencent leurs habitudes de consommation. En s’appuyant sur la remise en question de la distinction traditionnelle entre nature et culture proposée par Descola en 2005, cette étude met à l’épreuve empiriquement le concept d’« hybridité ontologique » introduit par les auteurs. A l’aide de données qualitatives recueillies auprès de 25 consommateurs, l’analyse révèle le processus par lequel des ontologies non-naturalistes pénètrent l’ontologie dominante, qui sert d’arrière-plan critique à ces infiltrations. Sous l’impulsion d’événements déclencheurs, ces infiltrations produisent des ontologies hybrides à l’origine de changements dans les pratiques de consommation. Nous discutons les perspectives offertes par ces infiltrations ontologiques pour le marketing et la société dans son ensemble.",
+"doi": "10.1177/07673701241231218",
+"id": "W4393311008",
+"k": "",
+"k_openalex": "human-nature relationship; Descola; nature-culture distinction; consumer behavior; consumption patterns; marketing implications"
+},
+{
+"i": 2778,
+"journal": "Recherches en Sciences de Gestion - Management Sciences - Ciencias de Gestion",
+"t": "Système de gouvernance interne et performance des banques de l’Union Économique et Monétaire Ouest-Africaine",
+"a": "Cette recherche vise à analyser l’impact des mécanismes internes de gouvernance sur la performance des banques de l’Union Économique et Monétaire Ouest-Africaine (UEMOA). L’approche méthodologique porte sur un panel dynamique en système (GMM) et une régression quantile. L’échantillon est composé de quatre-vingt-trois banques des huit pays de l’UEMOA sur les périodes de 2012 à 2019. Nos résultats sur la base d’une analyse affinée des banques par pays, montrent une volatilité et une dichotomie de l’influence de certaines variables des mécanismes internes de gouvernance sur la performance de ces banques. D’où l’importance des tests de robustesse afin d’éviter des biais d’analyse.",
+"doi": "10.3917/resg.157.0095",
+"id": "W4387407832",
+"k": "",
+"k_openalex": "internal governance; bank performance; West African Economic and Monetary Union; banking sector; governance mechanisms; cross-national comparison"
+},
+{
+"i": 2778,
+"journal": "Recherches en Sciences de Gestion - Management Sciences - Ciencias de Gestion",
+"t": "Les déterminants de l’internationalisation des PME tunisiennes du secteur des TIC",
+"a": "Dans cet article, nous cherchons à analyser les déterminants de l’internationalisation des entreprises tunisiennes en Afrique. Grâce à une étude quantitative menée auprès de 46 entreprises analysée sous SPSS et Smart PLS, les résultats démontrent l’importance du rôle de la compétitivité des entreprises tunisiennes dans la garantie de leur survie sur le marché africain. Les résultats ont permis également de confirmer le rôle médiateur de l’Orientation Entrepreneuriale Internationale (OEI) dans la relation entre les déterminants de l’internationalisation et la performance internationale.",
+"doi": "10.3917/resg.160.0041",
+"id": "W4401360273",
+"k": "",
+"k_openalex": "internationalization; small and medium-sized enterprises; Tunisian SMEs; ICT sector; enterprise competitiveness; international entrepreneurial orientation; international performance; mediating role"
+},
+{
+"i": 2778,
+"journal": "Recherches en Sciences de Gestion - Management Sciences - Ciencias de Gestion",
+"t": "Rémunération des dirigeants, structure de l’actionnariat et performance sociétale des entreprises",
+"a": "En mobilisant les théories néo-institutionnelles et de l’agence, notre article étudie la relation entre la rémunération incitative des dirigeants exécutifs (RI) et la performance sociétale des entreprises (PSE) cotées, ainsi que l’impact exercé par la structure de l’actionnariat sur cette relation. En s’inspirant de la structure d’ensemble du modèle de Wood (1991), la PSE a été abordée sous l’angle des processus qui la gouvernent à savoir, le portage politique de la responsabilité sociétale des entreprises, son implémentation et les résultats qui en découlent. Grâce à une méthodologie adaptée à la nature longitudinale des données sociétales de la base Vigeo–Eiris (2004-2017), notre article montre que la RI exerce une influence positive sur la PSE et que la structure de l’actionnariat n’altère pas cette relation.",
+"doi": "10.3917/resg.157.0277",
+"id": "W4387408384",
+"k": "",
+"k_openalex": "executive compensation; performance-based pay; corporate social performance; ownership structure; corporate governance; agency theory; new institutionalism; corporate social responsibility"
+},
+{
+"i": 2781,
+"journal": "Revue de gestion des ressources humaines",
+"t": "Let it go, let it go? Implementing shared leadership in an F-form company",
+"a": "Cet article se penche sur le leadership dans un contexte organisationnel libéré, en se concentrant sur un type de leadership qui n’a pas encore été largement exploré dans la recherche, à savoir le leadership partagé. Basée sur une étude de cas d’un modèle de leadership d’équipe, notre recherche examine l’interaction entre la gouvernance et la culture organisationnelle en termes de leadership partagé. Elle identifie les tensions qui existent autour du leadership dans les organisations de forme libre (F) et propose des pistes de réflexion sur la manière dont le leadership partagé peut être mis en place dans de telles organisations. Notre étude apporte des contributions à la fois théoriques et managériales : d’un point de vue théorique, elle aborde un aspect impensé des organisations de forme F, à savoir le leadership d’équipe. Elle apporte une réponse aux critiques sur la centralisation du pouvoir observée dans ces organisations et identifie les conditions du partage du leadership. D’un point de vue managérial, notre étude fournit des pistes aux acteurs impliqués dans la mise en œuvre d’un type de leadership en phase avec la culture organisationnelle libérée.",
+"doi": "10.3917/grhu.130.0003",
+"id": "W4393038170",
+"k": "",
+"k_openalex": "shared leadership; team leadership; organizational culture; governance; centralization of power; leadership implementation"
+},
+{
+"i": 2781,
+"journal": "Revue de gestion des ressources humaines",
+"t": "Qu’est-ce qu’être employeur pour un dirigeant ou une dirigeante de TPE ? Une approche par l’identité d’employeur",
+"a": "Cette recherche a pour objectif de montrer comment les dirigeants de TPE transforment leur identité entrepreneuriale dès lors qu’ils deviennent employeurs. Basée sur une méthodologie qualitative, cette recherche montre que quatre configurations sont possibles entre identité d’entrepreneur et identité d’employeur (adaptation identitaire, compromis identitaire, confit identitaire, refus identitaire), et qu’elles dépendent de deux conditions, que sont la continuité dans la posture d’employeur et la reconnaissance des salariés. Elle formule enfin des recommandations pour éviter aux entrepreneurs-employeurs de tomber dans le refus identitaire, et de renforcer leur employeurabilité.",
+"doi": "10.54695/grhu.140.0040",
+"id": "W7167096682",
+"k": "",
+"k_openalex": "small and medium-sized enterprises; entrepreneurial identity; identity transformation; employer attractiveness; employee recognition; identity adaptation"
+},
+{
+"i": 2781,
+"journal": "Revue de gestion des ressources humaines",
+"t": "La qualité de société à mission : une raison d’être attractif(ve) ?",
+"a": "La loi PACTE de 2019 a permis aux entreprises d’inscrire dans leur statut une mission. Au niveau de la gestion des ressources humaines, être société à mission (SAM) est présenté comme une qualité au service de la marque employeur (ME) de nature à favoriser l’attraction, l’engagement et la rétention des salariés. Pourtant, la littérature académique n’a, à ce stade, pas démontré si la qualité de mission était effectivement un atout en termes d’image de ME. Notre recherche prend la forme d’une étude qualitative de nature exploratoire. Au total, des entretiens ont été menés avec 52 répondants au sein de 27 entreprises à mission en trois temps temps : une étude exploratoire avec 24 managers de mission, une étude inter cas (5 cas) et l’approfondissement de deux cas contrastés. Les entretiens menés auprès des représentants de l’entreprise (managers de mission, ambassadeurs, responsables RH) confirment que ces acteurs considèrent que la qualité de SAM est un élément central de l’identité de ME au service des enjeux RH. Les entretiens menés auprès de salariés (alternants n’ayant pas nécessairement vocation à rester dans l’entreprise) permettent de montrer la place du statut de SAM dans l’image de ME en analysant la situation avant, pendant et après l’embauche. Nos résultats soulignent que l’expérience vécue après l’embauche est déterminante pour comprendre le statut et identifier des bénéfices spécifiques associés au fait de travailler pour une SAM. Si certains répondants s’avèrent convaincus par le modèle, d’autres se montrent plus sceptiques ce qui influence le fait de faire de la qualité de SAM un critère de choix lors de la recherche d’un futur employeur. Ces résultats contribuent à mieux comprendre l’influence du statut sur l’image de ME et de formuler des recommandations à destination des SAM pour le management de leur ME.",
+"doi": "10.54695/grhu.139.0027",
+"id": "W7135240409",
+"k": "",
+"k_openalex": "employer branding; employer image; personnel selection; employee retention; employee engagement; employee experience; job seekers; human resource management"
+},
+{
+"i": 2782,
+"journal": "Revue de l’Entrepreneuriat",
+"t": "Formalising Informal Enterprises: An Empirical Study in West Africa",
+"a": "L’économie informelle constitue une préoccupation majeure, en particulier dans les pays en développement. Sa formalisation constitue l’une des conditions pour que les pays les moins avancés trouvent la voie du développement. Des recherches antérieures ont tenté de définir ce concept d’informalité, de trouver des méthodes pour l’évaluer, de montrer sa contribution sociale ou d’élaborer des stratégies à proposer aux États et aux parties prenantes. Nous proposons ici une approche multidimensionnelle pour analyser le processus de formalisation des entreprises informelles. Ancrés dans la réalité de vie de vingt entrepreneurs informels, des entretiens en face-à-face font émerger trois grandes stratégies de formalisation. Après la formalisation administrative généralement recommandée par la littérature, la formalisation managériale puis opérationnelle constituent deux autres stratégies de formalisation. À l’issue de ce travail, un modèle conceptuel reliant types de formalisation et motivations de l’entrepreneur est proposé.",
+"doi": "10.3917/e.entre.pa.0003",
+"id": "W4411612189",
+"k": "",
+"k_openalex": "informal economy; informal entrepreneurs; entrepreneurial motivation; conceptual model; West Africa"
+},
+{
+"i": 2782,
+"journal": "Revue de l’Entrepreneuriat",
+"t": "Entrepreneurship as the realization of the imagination: the example of institutional science fiction",
+"a": "Les entrepreneurs disposent de nouvelles techniques de créativité pour mener à bien leur activité. La science-fiction institutionnelle (SFI) propose d’utiliser la science-fiction pour prototyper et créer des discours stratégiques performatifs. Ainsi, cet article réfléchit à la dimension imaginaire du management et de l’entrepreneuriat. Pour introduire cette approche, une analyse d’une anthologie de SFI produite par Microsoft en 2015 est proposée, ainsi qu’une réflexion sur la notion d’entrepreneur hyperréel, qui à l’instar d’Elon Musk et de Mark Zuckerberg, réalise la science-fiction. La SFI produit une forme d’utopisme conservateur, oxymore désignant des fictions optimistes justifiant l’existence des entreprises qui les créent et financent. Si l’utopie est généralement subversive, opposée au pouvoir dominant, elle peut dans les cas étudiés se mettre au service d’un techno-optimisme source d’innovation. De même, les entrepreneurs hyperréels pourraient se trouver à l’avenir dans d’autres secteurs en décidant de réaliser les nombreuses utopies sociales et écologiques de la science-fiction.",
+"doi": "10.3917/entre.pa.0002",
+"id": "W4408993018",
+"k": "",
+"k_openalex": "entrepreneurship; imagination; creativity; strategic discourse; prototype development; Microsoft; Elon Musk; Mark Zuckerberg"
+},
+{
+"i": 2782,
+"journal": "Revue de l’Entrepreneuriat",
+"t": "Theoretical and methodological diversity in international entrepreneurship research: Literature review and research agenda",
+"a": "En 2021, Coviello confiait qu’elle aimerait « beaucoup que la recherche sur l’Entrepreneuriat International (EI) continue à monter en puissance en termes de qualité technique et de sophistication » (Smith, 2022 p. 108). C’est pourquoi, sur la base d’une revue de littérature d’articles empiriques, nous avons choisi de proposer un aperçu du positionnement de la littérature récente sur l’entrepreneuriat international (EI) en termes de diversité méthodologique et théorique afin de proposer des voies de progression. Ainsi, pour répondre à la question comment étudier l’EI à l’avenir, notre revue de littérature analyse les approches théoriques, les objets de recherche, les méthodologies, les designs et les niveaux d’analyse de la littérature. Les résultats ont des implications importantes pour améliorer la rigueur méthodologique et proposer de futures pistes recherches en EI.",
+"doi": "10.3917/e.entre.231.0067",
+"id": "W4410989485",
+"k": "",
+"k_openalex": "international entrepreneurship; theoretical approaches; methodological pluralism; research agenda; research design; levels of analysis; research rigor"
+},
+{
+"i": 2783,
+"journal": "Revue de l’organisation responsable",
+"t": "RSE explicite dans les PME : vers un engagement global envers les parties prenantes ?",
+"a": "Cette recherche interroge le lien entre un engagement explicite des PME dans la RSE d’une part, et un engagement global envers ses parties prenantes de l’autre. Une enquête par questionnaire auprès de 106 PME tunisiennes a été menée pour analyser les pratiques sociétales mises en œuvre. Se basant sur les méthodes de classification, quatre groupes d’engagement RSE homogènes ont été identifiés. Les résultats de cette recherche permettent de confirmer que les PME ayant adopté une certification en lien avec la RSE ont tendance à intégrer des démarches globales multi-parties prenantes. Toutefois, les conclusions concernant les PME qui opèrent dans une activité à caractère sociétal, comme les éco-entreprises et les entreprises sociales, ne permettent pas de démontrer que celles-ci s’engagent dans une démarche responsable globale.",
+"doi": "10.3917/ror.193.0021",
+"id": "W4403273502",
+"k": "",
+"k_openalex": "corporate social responsibility; small and medium-sized enterprises; stakeholder engagement; CSR certification; social enterprises; Tunisian SMEs"
+},
+{
+"i": 2783,
+"journal": "Revue de l’organisation responsable",
+"t": "L’organisation alternative à l’épreuve de l’inclusion : Le cas de la création d’une Société Coopérative d’Intérêt Collectif (SCIC) d’accompagnement de porteurs de projets à impact sociétal",
+"a": "Ce papier étudie les enjeux d’inclusion/exclusion de parties prenantes diverses au sein d’une organisation alternative – une Société Coopérative d’Intérêt Collectif (SCIC). Nos résultats témoignent de pratiques renouvelées d’inclusion en contexte de SCIC au service de leur mission. Ils soulignent toutefois le fait que l’adoption d’une forme de gouvernance basée sur le multi-sociétariat ne garantit pas automatiquement le processus d’inclusion de l’ensemble des parties prenantes au sein d’une organisation alternative et que des mécanismes spécifiques de gouvernance et de management sont encore à inventer dans cet objectif. Enfin, ils témoignent de l’intérêt de trouver un équilibre au sein des organisations alternatives entre inclusion et exclusion pour construire les frontières de leur altérité.",
+"doi": "10.3917/ror.201.0077",
+"id": "W4409118544",
+"k": "",
+"k_openalex": "SCIC; alternative organizations; inclusion and exclusion; stakeholder inclusion; cooperative governance; social impact projects"
+},
+{
+"i": 2783,
+"journal": "Revue de l’organisation responsable",
+"t": "Les comportements responsables et les positions éthiques dans la gestion des entreprises de la grande distribution en Côte d’Ivoire",
+"a": "Le présent article a pour objectif de mettre en lumière le management éthique des enseignes de distribution à Abidjan en Côte d’Ivoire. Des entretiens semi-directifs sont réalisés auprès de 35 managers d’enseignes pour analyser les pratiques responsables et éthiques. Les résultats révèlent que les comportements éthiques sont perçus comme des compétences stratégiques qui contribuent à la compétitivité des enseignes et à la valorisation du consommateur. Ce papier contribue à enrichir la compréhension du management responsable et éthique dans un contexte africain, en soulignant l’importance de contextualiser les pratiques éthiques. Il propose des pistes pour un management plus conscient qui intègre les enjeux sociaux et environnementaux locaux.",
+"doi": "10.54695/ror.211.0147",
+"id": "W7152405170",
+"k": "",
+"k_openalex": "responsible management; ethical management; responsible business conduct; large-scale retail; retail chains; strategic competence; competitiveness; consumer values"
+},
+{
+"i": 2784,
+"journal": "Revue d'économie financière",
+"t": "L’équité de l’assurance : débats épistémologiques et enjeux sociaux",
+"a": "Cet article analyse les fondements historiques et épistémologiques de l’équité assurantielle, à partir du débat qui opposa Jacob Bernoulli et Jean Le Rond d’Alembert au xviii e siècle à propos de la variolisation. Bernoulli défend une approche agrégée, annonçant une rationalité gouvernementale appuyée sur les régularités statistiques. D’Alembert critique, au contraire, l’application du calcul des probabilités à la décision individuelle, en soulignant l’irréductibilité de l’expérience subjective du risque. L’article montre comment cette opposition structure l’histoire de l’assurance, depuis les régimes solidaristes fondés sur la moyenne jusqu’à l’émergence d’une notion d’équité actuarielle qui vise asymptotiquement une « individualisation du risque ». En l’appliquant aux catastrophes climatiques contemporaines, il met en évidence un paradoxe : l’affinement croissant du calcul peut fragiliser la solidarité et conduire à l’inassurabilité, redonnant une actualité à la fois aux critiques de d’Alembert contre l’usage excessif des probabilités et aux injonctions de Bernoulli d’adopter le point de vue de l’intérêt général. Classification JEL : B12, B31, D63, G22, Z19.",
+"doi": "10.3917/ecofi.162.0105",
+"id": "W7172283114",
+"k": "",
+"k_openalex": "history of insurance; Jacob Bernoulli; Jean Le Rond d'Alembert; variolation; individual risk; actuarial fairness; solidarity; individualization of risk"
+},
+{
+"i": 2784,
+"journal": "Revue d'économie financière",
+"t": "Responsabilité pénale et crise des subprimes : retour sur un évitement",
+"a": "La crise américaine des subprimes de 2007 a, en quelques mois, déstabilisé le système économique et financier mondial. L’ampleur de la crise va conduire les États à intervenir dans l’urgence, afin d’éviter l’effondrement du système bancaire, puis, s’inscrivant dans le temps de la réflexion, à repenser durablement les modalités de régulation et de supervision des acteurs financiers. Étonnamment, la dimension criminelle des dérives pourtant constatées, tant sur le plan individuel que systémique, est demeurée marginale. Cette étude vise à comprendre l’évitement du droit pénal dans le traitement de la crise pour identifier, en conclusion, la conformité/ compliance comme un mode alternatif de régulation. Classification JEL : G01, K42.",
+"doi": "10.3917/ecofi.162.0069",
+"id": "W7172262195",
+"k": "",
+"k_openalex": "2007 subprime crisis; criminal liability; financial regulation; financial supervision; compliance; alternative regulation; financial crime"
+},
+{
+"i": 2784,
+"journal": "Revue d'économie financière",
+"t": "L’importance des banques coopératives en Allemagne pour l’accès régional aux services bancaires",
+"a": "Les banques coopératives allemandes représentent une composante essentielle du secteur bancaire et occupent une place importante dans l’intermédiation financière au niveau régional. Elles fournissent des services financiers à une large clientèle, notamment aux petites et moyennes entreprises et aux ménages. Leur modèle d’affaires, fondé sur des relations durables avec la clientèle, favorise la continuité de l’offre de crédit et contribue au financement de l’économie réelle. En dépit de l’évolution du cadre réglementaire et prudentiel, le secteur coopératif demeure globalement bien capitalisé, ce qui renforce sa résilience à moyen et long terme, et soutient le développement économique des territoires. Classification JEL : G21, G28, P13, R11.",
+"doi": "10.3917/ecofi.163.0137",
+"id": "W7225335251",
+"k": "",
+"k_openalex": "cooperative banks; financial intermediation; small and medium-sized enterprises; household banking; credit supply; real economy financing; banking regulation; prudential regulation"
+},
+{
+"i": 2787,
+"journal": "Revue française de gestion",
+"t": "Préparer l’enseignement supérieur de gestion aux défis énergétiques et écologiques de l’Anthropocène",
+"a": "Le Shift Project a récemment interpellé les différentes structures de l’enseignement supérieur de gestion afin qu’elles accroissent leur engagement en matière de transition écologique et énergétique. Afin de déterminer si cet appel à la réforme peut aboutir, nous évaluons les propositions du Shift Project à l’aune de celles mises en œuvre par la fondation Ford aux États-Unis dans les années 1950/1960. Ce détour historique et analytique permet de dégager trois principes d’action susceptibles de conduire à une meilleure intégration des enjeux écologiques et énergétiques. Elle permet également de comprendre que la Fnege est susceptible de jouer un rôle pivot dans cette dynamique de transition.",
+"doi": "10.3166/rfg.313.101-126",
+"id": "W4390592942",
+"k": "",
+"k_openalex": "SHIFT project; management education; higher education reform; green transition; energy transition; Anthropocene; Ford Foundation; history of management education"
+},
+{
+"i": 2787,
+"journal": "Revue française de gestion",
+"t": "Résister face à la commoditisation dans les industries culturelles - Le renforcement et l’enracinement des librairies",
+"a": "La numérisation et la plateformisation ont modifié en profondeur le contexte d’action des acteurs des industries créatives et culturelles (ICC). Ces transformations ont particulièrement fragilisé le rôle des intermédiaires et leur capacité de prescription. Ces derniers ont cherché à réagir face à ces ruptures à partir d’une nouvelle perspective, la commoditisation. Quelles sont les stratégies de résistance des acteurs des ICC face au risque de commoditisation ? Les auteurs répondent à cette question à partir du cas des librairies indépendantes qui, face aux transformations de leur environnement, développent une stratégie d’enracinement pour préserver leur capacité de prescription. Cette étude de cas repose sur une ethnographie organisationnelle mise en perspective par un matériau complémentaire.",
+"doi": "10.1684/rfg.2024.34",
+"id": "W4407193801",
+"k": "",
+"k_openalex": "commodification; creative industries; cultural industries; independent bookstores; resistance strategies; intermediaries; digitalization; platformization"
+},
+{
+"i": 2787,
+"journal": "Revue française de gestion",
+"t": "Organisations en transition et nouvelles relations de service",
+"a": "Les relations de service connaissent actuellement une transformation majeure, impulsée par une triple transition technologique, écologique et sociétale. Pour de nombreuses organisations, ces évolutions remettent en cause la façon dont les relations de service sont gérées. L’émergence de nouvelles relations de service n’est pas sans générer des tensions. Les auteurs proposent, dans une perspective pragmatique, d’interroger ces recompositions au prisme 1) de la fabrique de la stratégie en contexte de transition numérique et écologique ; 2) de l’évolution de l’écosystème relationnel des services et 3) du travail réel des agents en tension face à la dématérialisation de la relation de service. Ces trois axes de questionnement se complètent et brossent un portrait en demi-teinte de la transformation en cours mettant en évidence trois enjeux : la reconfiguration de l’écosystème relationnel des services, la vulnérabilisation des prestataires et des bénéficiaires du service, et la mise en visibilité de leur travail.",
+"doi": "10.1684/rfg.2026.136",
+"id": "W7154567535",
+"k": "",
+"k_openalex": "service relationships; organizational change; digital transition; green transition; strategy making; service ecosystems; service employees; pragmatic approach"
+},
+{
+"i": 2788,
+"journal": "Revue Française de Gestion Industrielle",
+"t": "Vers une gestion collaborative et sécurisée des chaînes d’approvisionnement : intégration d’une blockchain permissionnée et de l’apprentissage fédéré",
+"a": "La transformation numérique des chaînes d’approvisionnement nécessite des mécanismes permettant de concilier collaboration inter-organisationnelle et protection des données sensibles. Cependant, le partage d’informations entre partenaires reste limité en raison de contraintes liées à la confidentialité, à la sécurité et à la confiance. Cet article propose une architecture conceptuelle intégrée combinant une blockchain permissionnée et l’apprentissage fédéré afin de répondre à ces enjeux. La blockchain assure la traçabilité, la gouvernance et l’intégrité des interactions, tandis que l’apprentissage fédéré permet de construire des modèles collaboratifs sans partage des données brutes. L’approche repose sur un mécanisme de sélection commun des nœuds et une organisation hiérarchique de l’apprentissage, adaptée aux spécificités des chaînes d’approvisionnement distribuées. Les résultats attendus mettent en évidence le potentiel de cette intégration pour améliorer la transparence, la confiance et la performance décisionnelle dans les réseaux logistiques.",
+"doi": "10.53102/2026.40.01.1283",
+"id": "W7155044423",
+"k": "",
+"k_openalex": "supply chain management; permissioned blockchain; federated learning; inter-organizational collaboration; data privacy; supply chain traceability; secure data sharing; decentralized supply chain"
+},
+{
+"i": 2788,
+"journal": "Revue Française de Gestion Industrielle",
+"t": "Proposition d’une approche de co-création adaptée au développement des startups",
+"a": "La littérature aborde les modèles de co-création dans le cadre des grandes entreprises et n’aborde pas assez les modèles de co-création au sein des startups. Il est ainsi nécessaire d’ajuster les composantes des modèles de co-création proposés dans la littérature afin de proposer une approche de co-création adaptée à l’environnement des startups. Etudier l’approche de co-création est d’autant plus important à aborder dans un contexte comme l’Algérie où les caractéristiques des startups ne sont pas clairement identifiées et où les contraintes rencontrées par les startups en Algérie sont le principal frein à leur développement. Les résultats de la recherche ont permis d’identifier les opportunités et les contraintes rencontrées par les startups et d’être en mesure de proposer une nouvelle configuration des composantes de co-création susceptible de compléter le gap théorique rencontré dans la littérature sur les modèles de co-création. Les composantes suggérées ont pour but de faire face aux contraintes rencontrées par les startups dans le contexte algérien.",
+"doi": "10.53102/2026.40.01.1288",
+"id": "W7155076498",
+"k": "",
+"k_openalex": "co-creation; startups; startup development; Algeria"
+},
+{
+"i": 2788,
+"journal": "Revue Française de Gestion Industrielle",
+"t": "Et s’il fallait améliorer le On Time Delivery (OTD) en réduisant la non-qualité ? L'analyse d'une grappe industrielle de la supply chain aéronautique française sous le prisme des proximités",
+"a": "Atteindre un niveau de performance supply chain passe nécessairement par l'amélioration des taux de livraison. Le projet performances industrielles propose la constitution de grappes industrielles alors proches physiquement et librement organisées autour de la firme-pivot. Nous observons alors la mise en place des proximités (géographique et non géographiques) et l’évolution des indicateurs de performances industrielles que sont la qualité et les délais. A partir de l’observation de 420 données relevées auprès une grappe industrielle de 7 sous-traitants sur une période de 20 mois entre 2014 et 2019. Deux résultats majeurs seront discutés : le premier est relatif à l’effet positif de l’activation des proximités sur les critères de performance à savoir la qualité et les délais de livraison ; le second résultat montrera une relation significativement négative entre la qualité et les délais de livraison. Nos résultats nous permettront de communiquer à tous les acteurs de la supply chain aéronautique qu’une orientation des stratégies de proximités des sous-traitants sur cette variable est primordial.",
+"doi": "10.53102/2023.37.02.950",
+"id": "W4388050881",
+"k": "",
+"k_openalex": "on-time delivery; supply chain performance; industrial clusters; aerospace supply chain; supplier proximity; geographic proximity; subcontractors; French aerospace industry"
+},
+{
+"i": 2789,
+"journal": "RIMHE Revue Interdisciplinaire Management Homme(s) & Entreprise",
+"t": "La gouvernance collaborative : enjeux, impacts et limites",
+"a": "Ce double numéro thématique est consacré à la valorisation du colloque annuel 2023 del’association pour la recherche interdisciplinaire sur le management des entreprises(ARIMHE) qui s’est tenu le 24 novembre 2023 à l’Université polytechnique Hauts-de-France, avec le soutien du Laboratoire de recherche Sociétés & Humanités et de l’IAEValenciennes. Il porte sur la gouvernance collaborative qui est devenue un enjeu essentiel de nos sociétéscomplexes. La multiplication des interactions public-privé, l’apparition de formesd’expertises toujours plus variées, le développement des compétences et des capacités descitoyens, des usagers, des consommateurs, ainsi que l’expression d’une diversité d’intérêts,de préférences et de valeurs, constituent désormais l’environnement quotidien dans lequeltoute organisation s’oriente et se développe. Les défis face auxquels se trouvent cesorganisations sont eux-aussi toujours plus complexes. A la fois techniques et sociétaux,contraints par des problématiques de gestion du temps, de ressources et de connaissances,ils ne peuvent la plupart du temps être relevés par une seule organisation. Cet intérêt pourla gouvernance collaborative traduit le fait que les acteurs publics et privés (dont la sociétécivile) engagés dans des actions conjointes et conscients de leur interdépendance, saventqu’il leur est nécessaire de collaborer (Emerson et al., 2012). Dès lors, la gouvernancecollaborative est porteuse de nombreuses opportunités : traitement plus intégré et plustransversal de problématiques émergentes, renouvellement des formes de participation dela société civile et de la sphère entrepreneuriale, transformation des rapports de prescriptionentre acteurs locaux et acteurs publics, engagement sur les responsabilités socialespartagées, adoption de nouveaux modèles de gouvernance adaptés à des secteursspécifiques, pratiques partenariales plus ouvertes et plus créatives, valorisation descompétences et des savoirs locaux, etc.",
+"doi": "10.3917/rimhe.052.0003",
+"id": "W4392284975",
+"k": "",
+"k_openalex": "collaborative governance; public-private collaboration; civil society participation; local actors; civic competence; local knowledge; complex societal challenges; organizational governance"
+},
+{
+"i": 2789,
+"journal": "RIMHE Revue Interdisciplinaire Management Homme(s) & Entreprise",
+"t": "Qualité de vie et des conditions de travail et qualité des soins en contexte de pandémie. Une étude auprès de personnels soignants sénégalais",
+"a": "Les établissements publics de santé (EPS) sénégalais font aujourd’hui face à des défis importants dans la gestion de leurs ressources humaines. Une véritable dégradation de la qualité de vie et des conditions de travail (QVCT) y est constatée. La pandémie de Covid-19 et ses conséquences organisationnelles ont accentué auprès des structures hospitalières les problèmes liés à l’absence de bien-être des professionnels de santé à travers la recrudescence de la fatigue due aux longues heures de travail et à la pression au quotidien. Tout ceci peut avoir des effets sur la qualité du travail des soignants. L’objectif de cet article est d’étudier le lien entre la QVCT et la « perception » de la qualité des soins par les soignants dans les établissements publics sénégalais en contexte de pandémie. La problématique soulevée porte précisément sur l’influence des indicateurs de QVCT des soignants sur la qualité des soins prodigués. Cette recherche par questionnaire menée auprès de 140 soignants des centres de traitement épidémiologique (CTE) sénégalais met en évidence d’abord l’influence positive du bien-être provenant de la relation développée avec les collègues sur la qualité des soins. Ensuite, elle montre que la satisfaction au travail est positivement liée à la qualité des soins. Enfin, il apparait un lien négatif entre le bien-être lié au cadre de travail et la qualité des soins. Cette recherche met une lumière sur la place et le rôle des relations au travail pour assurer des soins de qualité dans un environnement de travail difficile.",
+"doi": "10.3917/rimhe.054.0079",
+"id": "W4399101947",
+"k": "",
+"k_openalex": "quality of work life; working conditions; quality of care; healthcare workers; COVID-19 pandemic; job satisfaction; coworker relationships; work environment"
+},
+{
+"i": 2789,
+"journal": "RIMHE Revue Interdisciplinaire Management Homme(s) & Entreprise",
+"t": "Soutenir le pouvoir d’agir en faveur de la santé et de la qualité de vie au travail en EHPAD : étude de deux communautés de pratiques",
+"a": "La question de la santé et de la qualité de vie au travail est un enjeu majeur pour les établissements d’hébergement pour personnes âgées dépendantes (EHPAD). Cet article présente les résultats d’une étude exploratoire menée auprès de deux EHPAD. D’abord, nous décrivons un engagement mutuel en faveur d’une stratégie de prévention des risques qui repose à la fois sur l’engagement des directions en faveur d’une stratégie globale de la prévention des risques au travail et sur une ingénierie des espaces de participation qui permet à la fois la discussion sur le travail et la concertation sur la stratégie à mener dans la résolution des difficultés. Ensuite, nous présentons les répertoires d’actions partagées sur la prévention permettant de nouvelles marges de manœuvre sur le terrain qui comprennent, d’une part, la mobilisation de bonnes pratiques et, d’autre part, la résolution agile des problèmes. Les enjeux de l’entreprise commune comme support du pouvoir d’agir sont la nécessité de garder une animation interne aux communautés afin de conserver l’élan participatif dans un contexte de travail dégradé et le besoin de repositionnement de l’encadrement de proximité pour protéger durablement la capacité d’agir des collaborateurs. Les dispositifs dépassent les entraves du dialogue social par la construction d’un espace de concertation et par la production de nouvelles marges de manœuvre multi-niveaux.",
+"doi": "10.3917/rimhe.049.0003",
+"id": "W4317486746",
+"k": "",
+"k_openalex": "communities of practice; nursing homes; EHPAD; occupational health; quality of work life; risk prevention; participatory work"
+},
+{
+"i": 2790,
+"journal": "Revue Internationale de Psychosociologie et de Gestion des Comportements Organisationnels (RIPCO)",
+"t": "Les déterminants du bien-être au travail dans les très petites entreprises béninoises",
+"a": "Le bien-être au travail (BET) a fait l’objet d’importants travaux de recherche dans les grandes entreprises occidentales. Cependant, les connaissances sur le sujet méritent d’être approfondies en explorant d’autres contextes d’étude. Notre ambition est d’identifier les déterminants du BET dans les très petites entreprises béninoises (TPE), un contexte encore peu étudié dans la littérature. Pour atteindre cet objectif, une démarche qualitative inductive, inscrite dans une posture interprétativiste, a été mobilisée. Les données ont été collectées auprès de 41 salariés issus de divers secteurs d’activité, au moyen d’entretiens semi-directifs approfondis. Le corpus obtenu a été traité à l’aide du logiciel NVivo 12 Pro, permettant de réaliser une analyse thématique de contenu afin de comprendre et d’expliquer les perceptions des interviewés. Les résultats mettent en évidence des déterminants professionnels et relationnels. Les déterminants professionnels regroupent l’environnement de travail, la satisfaction professionnelle, l’épanouissement personnel, la santé physique, mentale et émotionnelle, ainsi que la rémunération. Les déterminants relationnels concernent l’harmonie avec les collègues et la hiérarchie, le respect mutuel, la qualité des interactions sociales, l’esprit d’équipe, l’entraide et la collaboration. Enfin, les résultats valident l’existence d’une contingence culturelle et organisationnelle dans la structuration du BET, suggérant que son appréhension dépend étroitement des contextes locaux et des spécificités socio-économiques propres aux TPE béninoises.",
+"doi": "10.54695/rips1.088.0009",
+"id": "W7140955085",
+"k": "",
+"k_openalex": "employee well-being; very small enterprises; work environment; job satisfaction; human development; employee health; remuneration; coworker relations"
+},
+{
+"i": 2790,
+"journal": "Revue Internationale de Psychosociologie et de Gestion des Comportements Organisationnels (RIPCO)",
+"t": "Le stéréotype de genre en informatique : une menace pour les étudiantes… et les étudiants de cette filière ? Une étude exploratoire",
+"a": "Un stéréotype de genre répandu dans nos sociétés occidentales concerne la croyance d’une compétence moindre des femmes en informatique comparativement aux hommes. S’il a déjà été montré qu’avoir conscience de l’existence de ce stéréotype exerce une influence préjudiciable sur les filles du primaire et du secondaire, les recherches sur les étudiantes choisissant cette filière à l’université sont rares. Ce stéréotype constitue-t-il encore une menace pour elles, à ce stade de leur parcours, en amont de leur insertion professionnelle ? Par ailleurs, son impact sur leurs homologues masculins en informatique reste insuffisamment exploré. Alors qu’il leur est a priori favorable, il convient de déterminer s’il leur confère des bénéfices réels. Afin d’approfondir ces questions, une étude exploratoire quantitative a été menée auprès de 584 étudiant(e)s en informatique inscrit(e)s dans des Instituts Universitaires de Technologie en France. Cette recherche visait à analyser la relation entre la conscience de l’existence de ce stéréotype et plusieurs variables clés en contexte académique. Les résultats indiquent qu’être conscient de ce stéréotype de genre n’est pas lié à l’intérêt des étudiant(e)s pour l’informatique, à leur motivation à envisager une carrière dans ce secteur, à leurs performances ou à leur propension au désengagement psychologique. Toutefois, avoir conscience d’un tel stéréotype est associé négativement au sentiment d’auto-efficacité en informatique et positivement à l’anxiété lors des évaluations, tant chez les hommes que chez les femmes. La discussion propose des pistes de réflexion susceptibles d’orienter de futures recherches afin de mieux comprendre et atténuer les effets de ce stéréotype en milieu universitaire.",
+"doi": "10.54695/rips1.085.0005",
+"id": "W7160064282",
+"k": "",
+"k_openalex": "gender stereotypes; computer science students; women in computing; stereotype awareness; computer self-efficacy; test anxiety; career interest; motivation"
+},
+{
+"i": 2790,
+"journal": "Revue Internationale de Psychosociologie et de Gestion des Comportements Organisationnels (RIPCO)",
+"t": "Bien-être en télétravail : a-t-on encore besoin d’un manager ?",
+"a": "En réponse aux risques sanitaires liés à l’épidémie de Covid-19, des milliers d’organisations ont mis en place la pratique du télétravail à domicile de manière massive pour leurs salariés. Certains se sont retrouvés en télétravail permanent, d’autres ont alterné avec une ou deux journées sur site, pendant qu’une moindre proportion est restée entièrement en présentiel. Dans ce contexte, la question du maintien du bien-être au travail s’est avérée un enjeu central pour les directions et leurs lignes managériales. Elles ont dû faire face aux risques d’isolement, de pression accrue, de charge mentale, d’épuisement ou encore de brouillage des frontières entre la vie professionnelle et la vie privée de leurs collaborateurs. Cette situation nous amène à nous demander si les travailleurs ont des besoins différents en termes de styles de leadership pour favoriser leur bien-être, en fonction de leur situation de travail. Pour répondre à cette question, nous avons mené une enquête par questionnaire auprès de 2968 salariés d’une grande organisation de la Sécurité Sociale aux mois de novembre et décembre 2020. Nos résultats montrent que, si toutes les formes d’organisation du travail ont un besoin de soutien managérial, la situation de télétravail requiert plus d’exigences envers le supérieur hiérarchique. Le télétravail alterné avec le travail sur site nécessite une prise de décision plus participative, à laquelle s’ajoute un besoin d’exemplarité du manager en situation de télétravail permanent. À la lumière de ces résultats, le manager à distance apparaît comme un manager augmenté.",
+"doi": "10.54695/rips2.077.0121",
+"id": "W4390772125",
+"k": "",
+"k_openalex": "remote work; employee well-being; leadership styles; management support; COVID-19 pandemic; work-life boundaries; burnout; social isolation"
+},
+{
+"i": 2791,
+"journal": "Revue internationale des sciences de l'organisation",
+"t": "La décision de changement global en contexte de dissension sur les problèmes fondamentaux. Le cas des établissements bancaires",
+"a": "L’implémentation d’une stratégie suppose la connaissance du problème qu’elle est censée résoudre. Nombre de publications sur le changement dans les entreprises, en s’intéressant directement à sa phase d’exécution, font généralement fie de ce principe cher aux stratégistes. Le présent article s’en écarte en se positionnant dans la phase précédente où se décide le déclenchement de la réforme. L’objectif de l’article est à la fois d’identifier les problèmes de gestion de l’entreprise et d’analyser leur pertinence. Le matériau empirique utilisé à cet effet procède des entretiens semi-directifs réalisés entre 2022 et 2023 avec différentes parties prenantes des banques au Cameroun. L’analyse de contenu thématique suggère globalement que la pertinence des problèmes managériaux trouvés, est déconstruite par les managers intermédiaires. L’étude suppose que cette déconstruction, envisagée sous le prisme idéologique de la résistance, contribue à complexifier la décision d’engagement du processus de changement. Nous y questionnons la posture adoptable par les dirigeants, face à la dissension observée, et esquissons quelques propositions de recherche pour l’explorer.",
+"doi": "10.3917/riso.016.0011",
+"id": "W4391616241",
+"k": "",
+"k_openalex": "organizational change; banking sector; resistance to change; ideological resistance; middle managers; strategy implementation"
+},
+{
+"i": 2791,
+"journal": "Revue internationale des sciences de l'organisation",
+"t": "Coaching professionnel et facteurs contextuels : une analyse de la perception des commanditaires",
+"a": "Cette recherche vise à identifier les facteurs contextuels entourant l’adoption du coaching professionnel en Tunisie, contexte marqué par l’instabilité économique, sociale et politique ainsi que par la fuite des talents. Initialement développé dans les pays industrialisés, le coaching professionnel s’est imposé comme une pratique innovante de gestion des ressources humaines, centrée sur l’accompagnement individualisé, la confiance et l’apprentissage expérientiel. L’étude analyse sa contribution à l’engagement organisationnel, en tenant compte des spécificités culturelles et contextuelles locales. À partir de douze entretiens semi-directifs et d’une observation non participante auprès de commanditaires, les résultats montrent qu’il répond à des enjeux internes et externes. Son efficacité repose sur son adaptation aux dynamiques locales et organisationnelles, constituant un levier stratégique d’engagement et de rétention.",
+"doi": "10.3917/riso.021.0049",
+"id": "W7155055485",
+"k": "",
+"k_openalex": "professional coaching; contextual factors; organizational commitment; talent retention; human resource management; experiential learning; political and economic instability"
+},
+{
+"i": 2791,
+"journal": "Revue internationale des sciences de l'organisation",
+"t": "Vérification empirique de l’efficience informationnelle sur les marchés financiers de la Bourse Régionale des Valeurs Mobilières (BRVM), du Ghana Stock Exchange (GSE) et du Nigeria Stock Exchange (NSE)",
+"a": "L’objectif de cet article est de vérifier empiriquement la théorie de l’efficience informationnelle sur les marchés boursiers de la bourse régionale des valeurs mobilières (BRVM), du Ghana Stock Exchange et du Nigeria Stock Exchange. Nous avons utilisé divers tests paramétriques et non paramétriques pour tester empiriquement l’efficience informationnelle sur les marchés boursiers de la Communauté Economique des Etats de l’Afrique de l’Ouest (CEDEAO). L’approche de Lo et MacKinlay (1988) qui consiste à tester la forme faible de l’efficience informationnelle par le ratio de variance a été utilisé en plus de l’analyse graphique par les hypothèses d’homoscedasticité et d’heteroscedasticité. Les tests de stationnarité de Dickey Fuller augmenté et de Phillips Perron appliqués aux rendements des indices de référence ont aussi servi pour la vérification de l’hypothèse de la marche aléatoire. En outre, nous avons appliqué les tests de Ljung Box, de Box Pierce et de Runs pour mieux affiner nos résultats de recherche. Les résultats de tous les tests paramétriques et non paramétriques convergent et indiquent une inefficience au sens faible des marchés de la BRVM, du Ghana et du Nigéria.",
+"doi": "10.3917/riso.015.0039",
+"id": "W4386900431",
+"k": "",
+"k_openalex": "information efficiency; weak-form market efficiency; stock market efficiency; Ghana Stock Exchange; Nigerian Stock Exchange; CEDAW; variance ratio test; random walk hypothesis"
+},
+{
+"i": 2792,
+"journal": "Revue Internationale PME (RIPME)",
+"t": "Émancipation, participation et contre-participation entrepreneuriales, le cas de la population homosexuelle1",
+"a": "Cet essai modélise les jeux de pouvoir et de contre-pouvoir visant le contrôle des identités sexuelles en entrepreneuriat. À ce jour, la discipline évite de traiter de modèles économiques inspirés par la libération homosexuelle. Pour en restreindre l’intérêt dans le champ de la création de la valeur, elle présente l’entrepreneuriat comme un refuge pour les salariés homosexuels discriminés. Toutefois, les études en histoire et sciences politiques montrent que, par leur militantisme, ces entrepreneurs ont ouvert un marché alternatif viable et participé à l’élaboration de l’agenda inclusif. Outre les deux imaginaires entrepreneuriaux homosexuels du refuge et du militantisme, cet essai met en évidence l’existence d’une dynamique de contre-participation, celle du queering 2 entrepreneurial qui remet en cause les acquis des politiques identitaires et de l’agenda inclusif. Afin de garantir un renouvellement de l’esprit entrepreneurial, le queering défensif cherche à préserver l’expérience (unique) de production de soi comme entrepreneur homosexuel. Le queering offensif propose des modèles économiques dont le ressort central est, non de proposer une alternative comme les fondateurs du marché homosexuel, mais de remettre en cause le régime hétéronormatif.",
+"doi": "10.7202/1098940ar",
+"id": "W4375932187",
+"k": "",
+"k_openalex": "queering; sexual identity; heteronormativity; power and counter-power; emancipation"
+},
+{
+"i": 2792,
+"journal": "Revue Internationale PME (RIPME)",
+"t": "Écosystèmes, transformation numérique, entrepreneuriat et PME : une exploration bibliométrique1",
+"a": "Cet article propose une analyse de la littérature académique à l’intersection des recherches sur les écosystèmes, la transformation numérique des PME et l’entrepreneuriat. Cette littérature semble marquée par une hétérogénéité terminologique et une instabilité conceptuelle. L’objectif est de comprendre la construction progressive de ces travaux, de cartographier les contributions existantes et d’orienter les recherches futures. Une approche bibliométrique combinant l’analyse de cocitations des références (ACCR) et l’analyse de couplage bibliographique des documents (ACBD) a été mise en oeuvre. Les résultats montrent que les travaux sont largement concentrés sur l’influence du numérique dans la structuration des écosystèmes liés à l’entrepreneuriat, avec une focalisation dominante sur les start-up, tandis que la manière dont ces écosystèmes façonnent, en retour, la transformation numérique des PME établies reste peu explorée. Par ailleurs, plusieurs défis persistent : absence d’un vocabulaire unifié, manque de structuration des rôles et nécessité d’appréhender la coordination des écosystèmes entre eux. En réponse, une définition de l’écosystème support à la transformation numérique des PME est proposée. Ce travail appelle à un programme de recherche structuré sur ce concept, son rôle dans les trajectoires numériques des PME et la conception de dispositifs adaptés à leurs contraintes.",
+"doi": "10.7202/1130123ar",
+"id": "W7131334274",
+"k": "",
+"k_openalex": "business ecosystems; digital transformation; small and medium-sized enterprises; entrepreneurship; startups; ecosystem coordination"
+},
+{
+"i": 2792,
+"journal": "Revue Internationale PME (RIPME)",
+"t": "Le rôle du statut d’étudiant-entrepreneur dans le développement de l’intention entrepreneuriale chez les jeunes en Tunisie",
+"a": "La création du statut national de l’étudiant-entrepreneur (SNEE) vient consolider le rôle que joue de plus en plus l’écosystème éducatif dans la promotion de la culture entrepreneuriale chez les jeunes en Tunisie. En se basant sur la perception des étudiants qui en sont bénéficiaires, cette étude explore le rôle de ce statut dans le développement de l’intention entrepreneuriale des jeunes. Elle identifie également les difficultés associées aux trois phases du parcours de l’étudiant-entrepreneur, allant du premier niveau « initiateur », évoluant ensuite vers le deuxième niveau « innovateur », pour atteindre le niveau final d’étudiant-entrepreneur « promoteur ». Les résultats d’une étude qualitative exploratoire menée auprès de 24 étudiants tunisiens poursuivant le SNEE révèlent une perception positive du statut et soulignent des défis tels qu’un manque de visibilité des perspectives au niveau d’initiateur, un déficit d’accompagnement personnalisé au niveau d’innovateur et l’absence de financement pour concrétiser les projets en phase finale de l’étudiant promoteur. Les résultats mettent aussi en exergue l’insuffisance du statut dans le développement de l’entrepreneuriat parmi les jeunes étudiants tunisiens.",
+"doi": "10.7202/1122000ar",
+"id": "W4417275779",
+"k": "",
+"k_openalex": "student entrepreneurs; entrepreneurial intention; entrepreneurship education; entrepreneurial culture; individualized support; project financing; Tunisian youth"
+},
+{
+"i": 2800,
+"journal": "Systèmes d'information & management",
+"t": "Analyse des systèmes d'interactions à l'œuvre au sein d'un projet TI : mise en évidence d'une perspective dynamique et relationnelle",
+"a": "Notre recherche vise à approfondir la compréhension de l'issue des projets TI (échec ou réussite) par une prise en compte du rôle actif des objets (la technologie, notamment) et de leurs interactions avec les humains formant le projet. Face à cet enjeu, cet article souhaite poser une première pierre en répondant aux deux questions suivantes : Comment observer les interactions entre acteurs et technologie dans une perspective ontologique relationnelle au sein d'un projet TI donné, en accord avec les principes de l'ANT ? Dans quelle mesure cette nouvelle grille de lecture permet d'expliquer les résultats obtenus ? Le projet donné est un projet TI d'industrialisation d'une technologie (le Pupitre Virtuel) qui s'est soldé par un échec (l'abandon du projet). Ainsi, pour répondre à ces questions, nous proposons une méthode de visualisation du projet à partir d'une analyse réticulaire fondée sur la théorie de l'acteur-réseau (ANT). Cette méthode d'observation des projets TI est appliquée à l'étude longitudinale et en temps réel du projet Pupitre Virtuel. Cette recherche présente deux contributions. La première, d'ordre théorique, dévoile un mode d'opérationnalisation de l'ANT visant à améliorer la lecture et la compréhension de l'issue des projets TI, et permet en partie, de répondre aux limites de son opérationnalisation dans sa dimension ontologique. Le modèle développé rend compte des interactions dynamiques entre les entités du projet et permet ainsi de comprendre l'évolution du réseau selon un continuum convergent/divergent. Il montre alors la nécessité de renoncer aux chaînes linéaires de relation cause-effet et l'importance de créer et de maintenir une \" symbiose technologique \" entre humains et non-humains pour favoriser la réussite du projet TI. La seconde contribution, d'ordre méthodologique, s'inscrit dans des travaux récents visant à améliorer la cartographie des controverses, et propose une première méthode de visualisation (graphiques) des réseaux socio-techniques et de leur évolution.",
+"doi": "10.3917/sim.121.0007",
+"id": "W4235613318",
+"k": "",
+"k_openalex": "IT project success; actor-network theory; human-technology interaction; relational ontology; network analysis; sociotechnical networks; network visualization; project failure"
+},
+{
+"i": 2800,
+"journal": "Systèmes d'information & management",
+"t": "Vers un modèle de codification des connaissances : nature et perspectives",
+"a": "Si la codification des connaissances permet un échange et une dissémination des savoirs dans toute l'organisation, ainsi qu'une réduction des temps d'accès, l'amélioration de la qualité des missions et des relations avec les clients demeure problématique. Nous proposons un modèle pour la codification des connaissances composé des concepts de valeur liée au temps et de valeur cognitive du service, appréhendés à l'aide des technologies de l'information intégratives (réseau de bases de connaissances) et interactives (espaces de travail partagés). Le modèle, appliqué à une étude de cas d'une entreprise de conseil et d'audit engagée dans une stratégie de codification des connaissances, a permis de mettre en évidence une amélioration significative de la valeur liée au temps et partiellement significative de la valeur cognitive du service.",
+"doi": "10.3917/sim.084.0095",
+"id": "W4237773583",
+"k": "",
+"k_openalex": "knowledge codification; knowledge management; knowledge sharing; value of time; knowledge base; coworking spaces; knowledge dissemination"
+},
+{
+"i": 2800,
+"journal": "Systèmes d'information & management",
+"t": "Les stratégies open-sources selon le paradigme des modèles économiques",
+"a": "De nombreuses entreprises utilisent des logiciels libres dans leurs propositions commerciales. Il existe de nombreuses études de cas sur leur modèle d’affaires. Cependant, il manque une analyse globale synthétisant et structurant les différents modèles open-sources. En nous appuyant sur le cadre des modèles économiques et la littérature en systèmes d’information, nous partons des besoins en offres libres pour caractériser et comparer des modèles économiques open-sources. Cela nous permet de discuter le lien entre captation de valeur et ressources clefs. Le modèle de l’open-source apparaît basé sur la gestion et le contrôle de la dynamique d’évolution des logiciels (« logiciel flux »), dans une industrie qui s’était habituée à vendre des produits (« logiciel stock »).",
+"doi": "10.3917/sim.213.0067",
+"id": "W3216219337",
+"k": "",
+"k_openalex": "open source software; business models; economic models; free software; value capture; key resources; software products; business strategy"
+}
+]

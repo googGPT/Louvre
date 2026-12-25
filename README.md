@@ -5,15 +5,15 @@ Site publié : https://claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE (artefact `d082
 
 
 > **IMPORTANT pour la publication (depuis le 25 novembre 2026)** : la recherche par résumé utilise aussi `site/data/corpus-index.txt`.
-> À chaque publication, envoyer **index.html, i18n.js, data/journaux.json, data/corpus.json ET data/corpus-index.txt**
+> À chaque publication, envoyer **index.html, i18n.js, data/journaux.json, data/corpus.json, data/corpus-index.txt ET data/corpus-emb.txt** (les trois ensemble, depuis le 25 déc. 2026)
 > (artefact Claude et dépôt googGPT/atlas-journaux). Un corpus-index.txt d'une autre date que corpus.json fausse les résultats.
 > Contrôle de qualité après mise à jour : `node validation/rang_vraie_revue.js site/index.html site/data validation/test_100_articles_2026.json`
-> doit donner top10 ≥ 55 (67 le 25 nov. 2026 ; score optimiste car certains articles tests sont dans les données : simple contrôle anti-régression).
+> doit donner top10 ≥ 85 (91 le 25 déc. 2026 avec le corpus élargi et le modèle appris ; référence honnête, articles tests retirés : 65/100 ; score optimiste car certains articles tests sont dans les données : simple contrôle anti-régression).
 
 ## Publication (depuis le 25 décembre 2026)
-Fichiers à publier : `index.html`, `outils.js`, `i18n.js`, `data/journaux.json`, `data/guides.json`, `data/appels.json`, `data/corpus.json`, `data/corpus-index.txt`.
+Fichiers à publier : `index.html`, `outils.js`, `i18n.js`, `data/journaux.json`, `data/guides.json`, `data/appels.json`, `data/corpus.json`, `data/corpus-index.txt`, `data/corpus-emb.txt`.
 0. Si un script de `index.html` a changé : `python3 validation/csp.py` (met à jour les empreintes de la CSP).
-1. Contrôle de la recherche par résumé : la commande ci-dessus doit donner top10 = 67 (jamais moins).
+1. Contrôle de la recherche par résumé : la commande ci-dessus doit donner top10 ≥ 85 (91 le 25 déc. 2026).
 2. Contrôle dans un navigateur sans tête : `cd site && python3 -m http.server 8765`, puis `python3 validation/controle_navigateur.py` → « ERRORS: 0 » et aucune phrase française non traduite en anglais ou en espagnol.
 3. Dépôt googGPT/atlas-journaux (GitHub Pages) : copier les fichiers, puis `python3 guides/pages_revues.py <clone>` (pages par revue et sitemap), commit, push.
 4. Artefact Claude : publier les fichiers modifiés (capacités déclarées : `sample`, `downloads`).
