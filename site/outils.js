@@ -25,7 +25,7 @@ function outilsShell(){
     <p>Ces outils exploitent les consignes aux auteurs de chaque revue : filtrer selon vos contraintes, voir où votre manuscrit passe tel quel, préparer la liste des pièces, estimer le temps d'une suite de soumissions et comparer des revues.</p>
     <div class="quick" id="otabs">
       <button data-ot="filtres">Filtrer par consignes</button><button data-ot="manuscrit">Mon manuscrit passe-t-il ?</button>
-      <button data-ot="checklist">Liste de contrôle</button><button data-ot="cascade">Cascade de soumissions</button><button data-ot="comparer">Comparer des revues</button><button data-ot="refus">Après un refus</button><button data-ot="souscote">Revues sous-cotées</button></div></div>
+      <button data-ot="checklist">Liste de contrôle</button><button data-ot="cascade">Cascade de soumissions</button><button data-ot="comparer">Comparer des revues</button><button data-ot="refus">Après un refus</button><button data-ot="souscote">Revues sous-cotées</button><button data-ot="appels">Appels à contributions</button></div></div>
   <datalist id="otitles">${J.map(j => `<option value="${esc(j.t)}">`).join("")}</datalist>
   <div id="obody"></div>`;
   sec.addEventListener("click", e => { const b = e.target.closest("[data-ot]"); if (b) { OT.tab = b.dataset.ot; renderOutils(); } });
@@ -39,9 +39,11 @@ const rankPass = (j, p) => rankOK(j.fn, FN_ORD, $("#"+p+"fn").value) && rankOK(j
 
 function renderOutils(){
   outilsShell();
+  const m = /#outils\/comparer=([\d,]+)/.exec(location.hash);
+  if (m && !OT._shared) { OT._shared = 1; OT.tab = "comparer"; OT.cmp.splice(0, 9, ...m[1].split(",").map(Number).filter(i => J[i]).slice(0, 5)); }
   document.querySelectorAll("#otabs button").forEach(b => b.classList.toggle("on", b.dataset.ot === OT.tab));
   const ob = $("#obody"); ob.replaceWith(ob.cloneNode(false));  /* repart d'un conteneur neuf : supprime les anciens écouteurs */
-  ({ filtres: oFiltres, manuscrit: oManuscrit, checklist: oChecklist, cascade: oCascade, comparer: oComparer, refus: oRefus, souscote: oSousCote })[OT.tab]();
+  ({ filtres: oFiltres, manuscrit: oManuscrit, checklist: oChecklist, cascade: oCascade, comparer: oComparer, refus: oRefus, souscote: oSousCote, appels: oAppels })[OT.tab]();
 }
 
 /* ---------- 1. Filtres par consignes ---------- */
@@ -59,7 +61,8 @@ function oFiltres(){
     <div class="fgroup"><label><input type="checkbox" id="of_known" checked> Seulement les revues avec consignes propres</label></div>
     ${rankSelects("of_")}
     <p class="note">Une case absente sur une fiche veut dire « non trouvé ». Un filtre sur un champ (délai, taux, mots) écarte les revues où ce champ est inconnu.</p>
-  </aside><div><div class="bar"><span id="of_count"></span></div><div class="list" id="of_list"></div></div></div>`;
+  </aside><div><div class="bar"><span id="of_count"></span> <button class="btn ghost" id="of_csv">Exporter la liste (CSV)</button></div><div class="list" id="of_list"></div></div></div>`;
+  if (window.myCrit && myCrit()) fillCrit("of_", myCrit());
   const go = () => {
     const free = $("#of_free").checked, apc = +$("#of_apc").value || null, oa = $("#of_oa").checked, ev = $("#of_eval").value,
       w = +$("#of_words").value || null, dmax = +$("#of_d1").value || null, ar = +$("#of_ar").value || null,
@@ -77,10 +80,18 @@ function oFiltres(){
       if (hl && g.highlights === "obligatoire") return false;
       if (ga && g.resume_graphique === "obligatoire") return false;
       return rankPass(j, "of_"); }).sort((a, b) => b._p - a._p);
-    $("#of_count").textContent = `${res.length} revue(s)`;
+    $("#of_count").textContent = `${res.length} revue(s)`; OT.lastList = res;
     $("#of_list").innerHTML = res.slice(0, 200).map(j => rowHTML(j, miniFacts(j.i))).join("") || `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`;
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
+  $("#of_csv").onclick = () => exportCSV(OT.lastList || [], "atlas_revues.csv");
+}
+function exportCSV(list, name){
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const head = ["Revue","ISSN","Éditeur","FNEGE","AJG","ABDC","Scopus","Mots max","Évaluation","Frais de soumission","APC","1re décision (j)","Taux d'acceptation","Guide officiel"];
+  const rows = list.map(j => { const g = gOf(j.i); return [j.t, (j.is||[]).join(" / "), j.pub, j.fn, j.ajg, j.abdc, j.q, g.mots_max, g.evaluation, g.frais_soumission, g.apc || (j.apc ? j.apc + " USD" : ""), d1(g), g.taux_acceptation, g.page].map(q).join(";"); });
+  const blob = new Blob(["\ufeff" + [head.map(q).join(";"), ...rows].join("\n")], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
 }
 function miniFacts(i){ const g = gOf(i), out = [];
   if (num(g.mots_max)) out.push(`${g.mots_max} mots max.`); if (g.evaluation) out.push(g.evaluation);
@@ -111,6 +122,7 @@ function oManuscrit(){
     ${rankSelects("om_")}
     <div class="fgroup"><label><input type="checkbox" id="om_free"> Soumission gratuite seulement</label></div>
   </aside><div><div class="summary" id="om_tiles"></div><div id="om_out"></div></div></div>`;
+  { const c = window.myCrit && myCrit(); if (c) { $("#om_free").checked = !!c.free; $("#om_fn").value = c.fn || ""; if (c.words) $("#om_w").value = c.words; } }
   const go = () => {
     const m = { w: +$("#om_w").value||0, ab: +$("#om_ab").value||0, kw: +$("#om_kw").value||0, ref: $("#om_ref").value,
       hl: $("#om_hl").checked, ga: $("#om_ga").checked, st: $("#om_st").checked, jel: $("#om_jel").checked };
@@ -209,7 +221,10 @@ function oComparer(){
       const same = v.every(x => String(x) === String(v[0]));
       return `<tr><th>${esc(l)}</th>${v.map(x => `<td${same?"":" style=\"background:var(--paper)\""}>${x == null || x === "" ? `<span class="note">—</span>` : esc(String(x))}</td>`).join("")}</tr>`; }).join("");
     $("#ocm_out").innerHTML = `<div class="tablewrap"><table><thead><tr><th></th>${L.map((i, k) => `<th>${esc(J[i].t)} <button class="btn ghost" data-crm="${k}">✕</button></th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>
-      <p class="note">Les lignes surlignées diffèrent entre les revues. « — » : information non trouvée.</p>`;
+      <p class="note">Les lignes surlignées diffèrent entre les revues. « — » : information non trouvée.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" id="ocm_link">Copier le lien de cette comparaison</button><button class="btn ghost" id="ocm_csv">Exporter (CSV)</button></div>`;
+    $("#ocm_link").onclick = () => { const u = location.href.split("#")[0] + "#outils/comparer=" + L.join(","); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast("Lien copié."), () => prompt("Lien à copier :", u)); };
+    $("#ocm_csv").onclick = () => exportCSV(L.map(i => J[i]), "atlas_comparaison.csv");
     $("#ocm_out").querySelectorAll("[data-crm]").forEach(b => b.onclick = () => { L.splice(+b.dataset.crm, 1); go(); });
   };
   bindPicker("cmp", 5, go); go();
@@ -255,6 +270,29 @@ function oSousCote(){
       .map(j => { const g = gOf(j.i); return { j, s: j._p * taux(g) / Math.max(7, d1(g)) }; }).sort((a, b) => b.s - a.s).slice(0, 60);
     $("#os_out").innerHTML = `<table><thead><tr><th>Revue</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Acceptés</th><th>1re décision</th><th>Frais</th></tr></thead><tbody>${res.map(({ j }) => { const g = gOf(j.i);
       return `<tr class="row" data-i="${j.i}" style="cursor:pointer"><td>${esc(j.t)}</td><td>${esc(j.fn||"")}</td><td>${esc(j.ajg||"")}</td><td>${esc(j.abdc||"")}</td><td>${taux(g)} %</td><td>${d1(g)} j</td><td>${feeFree(j, g) ? "aucun" : esc(g.frais_soumission||"?")}</td></tr>`; }).join("")}</tbody></table>`;
+  };
+  $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
+}
+
+/* ---------- 8. Appels à contributions ouverts (numéros spéciaux) ---------- */
+let APPELS = null;
+async function loadAppels(){ if (APPELS) return APPELS; try { APPELS = await (await fetch("data/appels.json")).json(); } catch(e){ APPELS = { appels: {} }; } return APPELS; }
+async function oAppels(){
+  $("#obody").innerHTML = `<div class="layout"><aside class="filters">${rankSelects("oa_")}
+    <div class="fgroup"><label for="oa_dom">Domaine AJG</label><select id="oa_dom"><option value="">Tous</option>${[...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort().map(x=>`<option>${esc(x)}</option>`).join("")}</select></div>
+    <div class="fgroup"><label for="oa_q">Mot du titre de l'appel</label><input type="search" id="oa_q" placeholder="ex. climate, AI"></div>
+    <p class="note">Appels relevés sur les pages officielles des éditeurs, des revues ou des sociétés savantes, pour les revues FNEGE 1*, 1, 2 et AJG 4*, 4. Liste partielle : certaines pages d'éditeurs (Elsevier, Wiley) n'ont pas pu être lues. Vérifiez toujours la date sur la page de l'appel.</p></aside>
+    <div><div class="bar"><span id="oa_count"></span></div><div class="tablewrap" id="oa_out"></div></div></div>`;
+  const A = (await loadAppels()).appels || {}, today = new Date("2026-12-25");
+  const go = () => { const dom = $("#oa_dom").value, q = $("#oa_q").value.toLowerCase();
+    const rows = []; for (const [k, L] of Object.entries(A)) { const j = J[+k]; if (!j || !rankPass(j, "oa_") || (dom && j.ajgf !== dom)) continue;
+      for (const c of L) if (!q || c.titre.toLowerCase().includes(q)) rows.push({ j, c }); }
+    rows.sort((a, b) => a.c.date_limite.localeCompare(b.c.date_limite));
+    $("#oa_count").textContent = `${rows.length} appel(s)`;
+    $("#oa_out").innerHTML = `<table><thead><tr><th>Date limite</th><th>Revue</th><th>Classements</th><th>Numéro spécial</th></tr></thead><tbody>${rows.map(({ j, c }) => {
+      const d = Math.round((new Date(c.date_limite) - Date.now()) / 864e5);
+      return `<tr><td><b>${esc(c.date_limite)}</b>${d >= 0 && d <= 45 ? ` <span class="b warn">${d} j</span>` : ""}</td><td><a href="#" data-card="${j.i}">${esc(j.t)}</a></td><td>${[j.fn&&"FNEGE "+j.fn, j.ajg&&"AJG "+j.ajg, j.abdc&&"ABDC "+j.abdc].filter(Boolean).map(esc).join(" · ")}</td><td><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.titre)}</a></td></tr>`; }).join("")}</tbody></table>`;
+    $("#oa_out").querySelectorAll("[data-card]").forEach(a => a.onclick = e => { e.preventDefault(); openCard(+a.dataset.card); });
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
 }

@@ -239,6 +239,14 @@ footer a{color:var(--muted)}
       <div class="fgroup"><span>Disciplines</span><div class="chips" data-c="disc"></div><p class="note">Aucune sélection : toutes les disciplines.</p></div>
       <div class="fgroup"><span>Garder seulement</span><div class="chips" data-c="keep"></div></div>
       <div class="fgroup"><label for="capc">APC maximum (USD)</label><input type="number" id="capc" min="0" step="500" placeholder="sans limite"></div>
+      <div class="fgroup"><span>Contraintes de soumission (consignes des revues)</span>
+        <label><input type="checkbox" id="cs_free"> Soumission gratuite</label>
+        <label for="cs_fn">FNEGE au moins</label><select id="cs_fn"><option value="">—</option><option>1*</option><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        <label for="cs_words">Mon article fait (mots)</label><input type="number" id="cs_words" min="0" step="500" placeholder="ex. 9000">
+        <label for="cs_eval">Évaluation</label><select id="cs_eval"><option value="">Peu importe</option><option>double anonyme</option><option>simple anonyme</option></select>
+        <label><input type="checkbox" id="cs_hl"> Pas de highlights obligatoires</label>
+        <button class="btn ghost" id="cs_save" type="button">Enregistrer comme mes critères</button>
+        <p class="note">Une revue dont la consigne est inconnue n'est pas écartée.</p></div>
       <div class="fgroup"><label for="cw">Pertinence ← → prestige : <b id="cwv">30 %</b> prestige</label><input type="range" id="cw" min="0" max="80" value="30"></div>
       <button class="btn" id="go">Trouver les journaux</button>
       <button class="btn ghost" id="demo" type="button">Essayer avec un exemple</button>
@@ -686,7 +694,7 @@ function guideHTML(i){
     <p class="note" style="margin:4px 0 8px">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
     ${warn.length?`<div class="warn-box">À vérifier : ${esc(warn.join(" ; "))}.</div>`:""}
     <div class="grid2">${rows}</div>
-    ${g.page?`<p class="note" style="margin:8px 0 0"><a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a></p>`:""}</div>`;
+    <p class="note" style="margin:8px 0 0">${g.page?`<a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a> · `:""}<a href="https://github.com/googGPT/atlas-journaux/issues/new?title=${encodeURIComponent("Correction : " + ((J[i]||{}).t||""))}&body=${encodeURIComponent("Revue : " + ((J[i]||{}).t||"") + " (id " + i + ")\nChamp à corriger :\nValeur exacte :\nSource (lien officiel) :")}" target="_blank" rel="noopener">Signaler une erreur</a></p></div>`;
 }
 function openCard(i){
   const j = J[i]; if (!j) return;
@@ -957,9 +965,24 @@ function keepOk(j){
   }
   if (CD.size && ![...discOf(j)].some(d=>CD.has(d))) return false;
   const apc = parseFloat($("#capc").value); if (!isNaN(apc) && (j.apc||0) > apc && j.oa==="Accès ouvert (APC)") return false;
+  if (!critOk(j, readCrit("cs_"))) return false;
   return true;
 }
 let LAST = null;
+/* « Mes critères » : contraintes de soumission enregistrées une fois, appliquées dans « Trouver mon journal » et les outils */
+const FNO = ["1*","1","2","3","4"];
+function readCrit(p){ if (typeof document === "undefined" || !document.getElementById) return {}; const el = id => document.getElementById(p+id); if (!el("free")) return {};
+  return { free: el("free").checked, fn: el("fn").value, words: +el("words").value || 0, ev: el("eval").value, hl: el("hl").checked }; }
+function fillCrit(p, c){ const el = id => document.getElementById(p+id); if (!el("free") || !c) return;
+  el("free").checked = !!c.free; el("fn").value = c.fn||""; el("words").value = c.words||""; el("eval").value = c.ev||""; el("hl").checked = !!c.hl; }
+function myCrit(){ try { return JSON.parse(localStorage.getItem("aj-crit")||"null"); } catch(e){ return null; } }
+function critOk(j, c){ if (!c || !Object.keys(c).length) return true; const g = (typeof GUIDES !== "undefined" && GUIDES[j.i]) || {};
+  if (c.free && !(j.fee === 0 || /^aucun/.test(g.frais_soumission||"")) && (j.fee > 0 || /^\d+ USD|^oui/.test(g.frais_soumission||""))) return false;
+  if (c.fn && !(j.fn && FNO.indexOf(j.fn) > -1 && FNO.indexOf(j.fn) <= FNO.indexOf(c.fn))) return false;
+  if (c.words && typeof g.mots_max === "number" && g.mots_max < c.words) return false;
+  if (c.ev && g.evaluation && !g.evaluation.startsWith(c.ev)) return false;
+  if (c.hl && g.highlights === "obligatoire") return false;
+  return true; }
 async function runMatch(){
   const text = [$("#ct").value, $("#ct").value, $("#ca").value, $("#ck").value, $("#ck").value].join(" ");
   const mtext = $("#cm").value;
@@ -993,9 +1016,9 @@ async function runMatch(){
     if (byIdea.size < MIN_IDEAS) continue;
     const fragile = Math.max(...hits.map(h=>h[1])) > FRAG_SHARE*r.rel;   /* un seul terme fait l'essentiel du score */
     const as = (CORPUS.art[r.i]||[]).map(a => ({ s: artSim(q, a[4]), a, i: r.i })).filter(x=>x.s>0).sort((x,y)=>y.s-x.s);
-    for (const x of as.slice(0,2)) arts.push(x);
+    for (const x of as.slice(0,3)) arts.push(x);
     const shared = hits.sort((a,b)=>b[1]-a[1]).slice(0,6).map(([t])=>CORPUS.vocab[t].split("_").map(x=>SURF.get(x)||x).join(" ") + (q.M.has(t) ? " (méthode)" : ""));
-    res.push({ i: r.i, rel: r.rel, best: as.slice(0,2), shared, fragile });
+    res.push({ i: r.i, rel: r.rel, best: as.slice(0,3), shared, fragile });
   }
   if (!res.length) { $("#cstatus").innerHTML = `<p class="note">Aucune revue ne correspond à ces filtres : retirez une discipline ou un filtre.</p>`; $("#cout").innerHTML = ""; return; }
   const maxRel = Math.max(...res.map(r=>r.rel), 1e-9), maxP = Math.max(...J.map(j=>j._p), 1);
@@ -1016,7 +1039,8 @@ function renderMatch(){
     const j = J[r.i];
     const extra = `<div style="display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap"><b>#${k+1}</b><span class="meter" title="Pertinence"><i style="width:${Math.round(r.relN*100)}%"></i></span><span class="note">pertinence ${Math.round(r.relN*100)} %</span>${r.shared.length?`<span class="note">· termes communs : ${esc(r.shared.join(", "))}</span>`:""}</div>
       ${r.fragile?`<p class="note" style="margin:6px 0 0"><span class="b warn">fragile</span> <span>Classement fragile : cette revue doit surtout son rang à un seul article proche du vôtre.</span></p>`:""}
-      ${r.best.length?`<ul class="note" style="margin:6px 0 0;padding-left:18px">${r.best.map(x=>`<li>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener">${esc(x.a[0])}</a>`:esc(x.a[0])} (${x.a[2]})</li>`).join("")}</ul>`:""}`;
+      ${typeof miniFacts === "function" ? miniFacts(r.i) : ""}
+      ${r.best.length?`<p class="note" style="margin:6px 0 0"><b>Articles voisins à prendre comme modèle :</b></p><ul class="note" style="margin:2px 0 0;padding-left:18px">${r.best.map(x=>`<li>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener">${esc(x.a[0])}</a>`:esc(x.a[0])} (${x.a[2]})</li>`).join("")}</ul>`:""}`;
     return rowHTML(j, extra);
   }).join("");
   const ar = arts.map(x => `<tr><td>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener">${esc(x.a[0])}</a>`:esc(x.a[0])}</td><td>${esc(J[x.i].t)}</td><td>${x.a[2]}</td><td>${Math.round(Math.min(1,x.s)*100)}</td></tr>`).join("");
@@ -1061,6 +1085,8 @@ function buildCiblage(){
   $(`[data-c="disc"]`).addEventListener("click", e => { const c = e.target.closest(".chip"); if (!c) return; CD.has(c.dataset.v)?CD.delete(c.dataset.v):CD.add(c.dataset.v); c.classList.toggle("on"); });
   $("#cw").oninput = e => $("#cwv").textContent = e.target.value + " %";
   $("#go").onclick = runMatch;
+  fillCrit("cs_", myCrit());
+  $("#cs_save").onclick = () => { try { localStorage.setItem("aj-crit", JSON.stringify(readCrit("cs_"))); toast("Critères enregistrés : ils s'appliqueront aussi dans les outils."); } catch(e){} };
 }
 
 /* ---------------- import de nouveaux classements ---------------- */
@@ -1168,7 +1194,7 @@ function stamp(){
 
 /* ---------------- routage ---------------- */
 function route(){
-  const v = (location.hash||"#journaux").slice(1);
+  const v = (location.hash||"#journaux").slice(1).split("/")[0];
   const ok = ["journaux","ciblage","outils","favoris","actualiser","guide","sources"].includes(v) ? v : "journaux";
   document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-"+ok));
   document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.dataset.v === ok));
@@ -1223,7 +1249,8 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   window.addEventListener("langchange", stamp);
   $("#srcs").innerHTML = `<table><tbody>${Object.entries(META.sources).map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>`;
   buildFilters(); buildCiblage(); tiles(); render();
-  if ((location.hash||"") === "#outils") renderOutils();
+  if ((location.hash||"").startsWith("#outils")) renderOutils();
+  { const m = /^#revue=(\d+)/.exec(location.hash||""); if (m && J[+m[1]]) openCard(+m[1]); }
   $("#ufile").addEventListener("change", onFile);
   try { const s = JSON.parse(localStorage.getItem("aj-imported")||"[]"); if (s.length) { imported = s; applyImported(); render(); } } catch(e){}
   IDX = new Map(J.map((j, i) => [KEY(i), i]));
