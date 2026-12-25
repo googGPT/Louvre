@@ -43,18 +43,26 @@ const rankPass = (j, p) => rankOK(j.fn, FN_ORD, $("#"+p+"fn").value) && rankOK(j
 
 function renderOutils(){
   outilsShell();
-  const m = /#outils\/comparer=([\d,]+)/.exec(location.hash);
-  if (m && !OT._shared) { OT._shared = 1; OT.tab = "comparer"; OT.cmp.splice(0, 9, ...m[1].split(",").map(Number).filter(i => J[i]).slice(0, 5)); }
+  /* Lien de partage du comparateur : morceaux vides ou invalides ignorés, doublons retirés, 5 revues au plus (comme le sélecteur).
+     Un nouveau lien (adresse différente) est appliqué à chaque changement d'adresse. */
+  const m = /^#outils\/comparer=([^\/#?&]*)$/.exec(location.hash);
+  if (m && m[1] !== OT._shared) { OT._shared = m[1]; OT.tab = "comparer";
+    const ids = [...new Set(m[1].split(",").map(x => x.trim()).filter(x => /^\d+$/.test(x)).map(Number).filter(i => J[i]))].slice(0, 5);
+    OT.cmp.splice(0, OT.cmp.length, ...ids); }
+  else if (!m) OT._shared = null;
   document.querySelectorAll("#otabs button").forEach(b => { const on = b.dataset.ot === OT.tab; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
   const ob = $("#obody"); ob.replaceWith(ob.cloneNode(false));  /* repart d'un conteneur neuf : supprime les anciens écouteurs */
   ({ filtres: oFiltres, manuscrit: oManuscrit, checklist: oChecklist, cascade: oCascade, comparer: oComparer, refus: oRefus, souscote: oSousCote, appels: oAppels })[OT.tab]();
 }
 
+/* Signature des champs d'un outil : la liste n'est recalculée que si une saisie a changé.
+   (Quitter un champ déclenche « change » ; reconstruire la liste à ce moment ferait perdre le clic sur une revue ou un bouton.) */
+const formSig = () => [...$("#obody").querySelectorAll("aside input, aside select, #or_q")].map(e => e.type === "checkbox" ? e.checked : e.value).join("|");
 /* ---------- 1. Filtres par consignes ---------- */
 function oFiltres(){
   $("#obody").innerHTML = `<div class="layout"><aside class="filters">
     <div class="fgroup"><label class="ck"><input type="checkbox" id="of_free"> Écarter les revues à frais de soumission</label></div>
-    <div class="fgroup"><label for="of_apc">APC maximum (USD)</label><input type="number" id="of_apc" min="0" step="500" placeholder="sans limite"></div>
+    <div class="fgroup"><label for="of_apc">APC maximum (USD)</label><input type="number" id="of_apc" min="0" step="500" placeholder="sans limite"><small class="note">Les revues en accès ouvert dont l'APC est inconnu sont écartées.</small></div>
     <div class="fgroup"><label class="ck"><input type="checkbox" id="of_oa"> Libre accès complet seulement</label></div>
     <div class="fgroup"><label for="of_eval">Évaluation</label><select id="of_eval"><option value="">Peu importe</option><option>double anonyme</option><option>simple anonyme</option><option>triple anonyme</option><option>ouverte</option></select></div>
     <div class="fgroup"><label for="of_words">Mon article fait (mots)</label><input type="number" id="of_words" min="0" step="500" placeholder="ex. 9000"></div>
@@ -67,15 +75,21 @@ function oFiltres(){
     <p class="note">Une case absente sur une fiche veut dire « non trouvé ». Un filtre sur un champ (délai, taux, mots) écarte les revues où ce champ est inconnu.</p>
   </aside><div><div class="bar"><span id="of_count" aria-live="polite" style="font-weight:600;color:var(--ink);margin-right:auto"></span> <button type="button" class="btn ghost" id="of_csv">Exporter la liste (CSV)</button></div><div class="list" id="of_list"></div></div></div>`;
   if (window.myCrit && myCrit()) fillCrit("of_", myCrit());
-  const go = () => {
-    const free = $("#of_free").checked, apc = +$("#of_apc").value || null, oa = $("#of_oa").checked, ev = $("#of_eval").value,
+  let nShow = 50;   /* affichage par pages de 50, comme le catalogue */
+  const paint = () => { const res = OT.lastList || [];
+    $("#of_list").innerHTML = (res.slice(0, nShow).map(j => rowHTML(j, miniFacts(j.i))).join("") || `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`)
+      + (res.length > nShow ? `<div class="more"><button type="button" class="btn ghost" id="of_more">Afficher 50 de plus</button></div>` : "");
+    if ($("#of_more")) $("#of_more").onclick = () => { nShow += 50; paint(); }; };
+  let sig;
+  const go = () => { const s0 = formSig(); if (s0 === sig) return; sig = s0; nShow = 50;
+    const free = $("#of_free").checked, apc = $("#of_apc").value === "" ? null : Math.max(0, +$("#of_apc").value || 0), oa = $("#of_oa").checked, ev = $("#of_eval").value,
       w = +$("#of_words").value || null, dmax = +$("#of_d1").value || null, ar = +$("#of_ar").value || null,
       hl = $("#of_hl").checked, ga = $("#of_ga").checked, known = $("#of_known").checked;
     const res = J.filter(j => { const g = gOf(j.i);
       if (g.statut_revue) return false;
       if (known && !isReal(g)) return false;
       if (free && !feeFree(j, g)) return false;
-      if (apc != null) { const a = j.apc ?? (/^(\d+) USD/.exec(g.apc||"")||[])[1]; if (a != null && +a > apc) return false; }
+      if (apc != null) { const a = j.apc ?? (/^(\d+) USD/.exec(g.apc||"")||[])[1]; if (a != null ? +a > apc : apcUnknown(j)) return false; }
       if (oa && g.modele_acces !== "libre accès complet" && !(j.oa||"").startsWith("Accès ouvert") && !(j.oa||"").startsWith("Diamant")) return false;
       if (ev && !(g.evaluation||"").startsWith(ev)) return false;
       if (w && !(wmax(g) >= w)) return false;
@@ -84,9 +98,7 @@ function oFiltres(){
       if (hl && g.highlights === "obligatoire") return false;
       if (ga && g.resume_graphique === "obligatoire") return false;
       return rankPass(j, "of_"); }).sort((a, b) => b._p - a._p);
-    $("#of_count").textContent = plur(res.length, "revue", "revues"); OT.lastList = res;
-    $("#of_list").innerHTML = (res.slice(0, 200).map(j => rowHTML(j, miniFacts(j.i))).join("") || `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`)
-      + (res.length > 200 ? `<p class="note">Les 200 premières revues sont affichées. L'export CSV contient toute la liste.</p>` : "");
+    $("#of_count").textContent = plur(res.length, "revue", "revues"); OT.lastList = res; paint();
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
   $("#of_csv").onclick = () => exportCSV(OT.lastList || [], "atlas_revues.csv");
@@ -119,16 +131,26 @@ function gaps(g, m){
 }
 function oManuscrit(){
   $("#obody").innerHTML = `<div class="layout"><aside class="filters">
-    <div class="fgroup"><label for="om_w">Nombre de mots (texte complet)</label><input type="number" id="om_w" value="9000" step="250"></div>
-    <div class="fgroup"><label for="om_ab">Mots du résumé</label><input type="number" id="om_ab" value="200" step="10"></div>
-    <div class="fgroup"><label for="om_kw">Nombre de mots-clés</label><input type="number" id="om_kw" value="5"></div>
+    <div class="fgroup"><label for="om_w">Nombre de mots (texte complet)</label><input type="number" id="om_w" value="9000" step="250" min="0"></div>
+    <div class="fgroup"><label for="om_ab">Mots du résumé</label><input type="number" id="om_ab" value="200" step="10" min="0"></div>
+    <div class="fgroup"><label for="om_kw">Nombre de mots-clés</label><input type="number" id="om_kw" value="5" min="0"></div>
     <div class="fgroup"><label for="om_ref">Style de références actuel</label><select id="om_ref"><option value="">—</option>${REFS.map(r=>`<option>${r}</option>`).join("")}</select></div>
     <div class="fgroup"><label class="ck"><input type="checkbox" id="om_hl"> J'ai des highlights</label><label class="ck"><input type="checkbox" id="om_ga"> J'ai un résumé graphique</label><label class="ck"><input type="checkbox" id="om_st"> Mon résumé est structuré</label><label class="ck"><input type="checkbox" id="om_jel"> J'ai des codes JEL</label></div>
     ${rankSelects("om_")}
     <div class="fgroup"><label class="ck"><input type="checkbox" id="om_free"> Écarter les revues à frais de soumission</label></div>
   </aside><div><div class="summary" id="om_tiles"></div><div id="om_out"></div></div></div>`;
   { const c = window.myCrit && myCrit(); if (c) { $("#om_free").checked = !!c.free; $("#om_fn").value = c.fn || ""; if (c.words) $("#om_w").value = c.words; } }
-  const go = () => {
+  let nShow = 50, groups = [];   /* affichage par pages de 50, comme le catalogue */
+  const paint = () => { let left = nShow;
+    const blk = (t, arr) => { const part = arr.slice(0, Math.max(0, left)); left -= part.length; return part.length ? `<h3 style="margin:14px 0 6px">${t}</h3><div class="list">${part.map(r => rowHTML(r.j,
+      r.gp.length ? `<div class="note" style="margin-top:4px">À faire : ${esc(r.gp.join(" ; "))}</div>` : `<div class="note" style="margin-top:4px">Aucune modification repérée dans les consignes connues.</div>`)).join("")}</div>` : ""; };
+    const total = groups.reduce((a, g) => a + g[1].length, 0);
+    $("#om_out").innerHTML = groups.map(([t, arr]) => blk(t, arr)).join("")
+      + (total > nShow ? `<div class="more"><button type="button" class="btn ghost" id="om_more">Afficher 50 de plus</button></div>` : "")
+      + `<p class="note">Comparaison avec les consignes trouvées sur les pages officielles. Une consigne absente de la fiche n'est pas vérifiée.</p>`;
+    if ($("#om_more")) $("#om_more").onclick = () => { nShow += 50; paint(); }; };
+  let sig;
+  const go = () => { const s0 = formSig(); if (s0 === sig) return; sig = s0; nShow = 50;
     const m = { w: +$("#om_w").value||0, ab: +$("#om_ab").value||0, kw: +$("#om_kw").value||0, ref: $("#om_ref").value,
       hl: $("#om_hl").checked, ga: $("#om_ga").checked, st: $("#om_st").checked, jel: $("#om_jel").checked };
     const free = $("#om_free").checked;
@@ -137,10 +159,7 @@ function oManuscrit(){
     const b0 = rows.filter(r => !r.gp.length), b1 = rows.filter(r => r.gp.length === 1), b2 = rows.filter(r => r.gp.length >= 2);
     $("#om_tiles").innerHTML = [["Prêt tel quel", b0.length], ["Un seul changement", b1.length], ["Deux changements ou plus", b2.length]]
       .map(([l, n]) => `<div class="tile"><b>${n}</b><span>${l}</span></div>`).join("");
-    const blk = (t, arr) => arr.length ? `<h3 style="margin:14px 0 6px">${t}</h3><div class="list">${arr.slice(0, 60).map(r => rowHTML(r.j,
-      r.gp.length ? `<div class="note" style="margin-top:4px">À faire : ${esc(r.gp.join(" ; "))}</div>` : `<div class="note" style="margin-top:4px">Aucune modification repérée dans les consignes connues.</div>`)).join("")}</div>` : "";
-    $("#om_out").innerHTML = blk("Prêt tel quel", b0) + blk("Un seul changement", b1) + blk("Deux changements ou plus (les plus proches)", b2.slice(0, 30))
-      + `<p class="note">Comparaison avec les consignes trouvées sur les pages officielles. Une consigne absente de la fiche n'est pas vérifiée.</p>`;
+    groups = [["Prêt tel quel", b0], ["Un seul changement", b1], ["Deux changements ou plus (les plus proches)", b2]]; paint();
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
 }
@@ -150,7 +169,9 @@ function oChecklist(){
   $("#obody").innerHTML = `<div class="panel"><label for="oc_q"><b>Revue</b></label>
     <input type="text" list="otitles" id="oc_q" placeholder="Tapez le titre de la revue…" value="${OT.chk!=null?esc(J[OT.chk].t):""}">
     <div id="oc_out"></div></div>`;
-  const go = () => { const i = pickIdx($("#oc_q").value); if (i == null) { $("#oc_out").innerHTML = `<p class="note">Choisissez une revue dans la liste.</p>`; return; }
+  let shownI;   /* revue affichée : on ne reconstruit la liste que si la revue change (sinon le 1er clic sur « Copier » serait perdu) */
+  const go = () => { const i = pickIdx($("#oc_q").value); if (i === shownI) return; shownI = i;
+    if (i == null) { $("#oc_out").innerHTML = `<p class="note">Choisissez une revue dans la liste.</p>`; return; }
     OT.chk = i; const j = J[i], g = gOf(i), it = [];
     const add = (cond, txt) => { if (cond) it.push(txt); };
     add(wmax(g), `Longueur : ${g.mots_max} mots au maximum`); add(num(g.pages_max), `Longueur : ${g.pages_max} pages au maximum`);
@@ -161,7 +182,7 @@ function oChecklist(){
     add(g.page_titre_separee, "Page de titre séparée (manuscrit anonymisé)"); add(/anonyme/.test(g.evaluation||""), `Anonymiser le manuscrit (évaluation ${g.evaluation})`);
     add(g.lettre_accompagnement, `Lettre d'accompagnement (${g.lettre_accompagnement})`); add(g.suggestion_evaluateurs, `Suggestion d'évaluateurs (${g.suggestion_evaluateurs})`);
     add(g.orcid, `ORCID (${g.orcid})`); add(g.credit, "Déclaration CRediT des contributions"); add(g.donnees, `Données : ${g.donnees}`);
-    add(g.ia, "Déclaration d'usage de l'IA générative"); add(g.latex, "Modèle LaTeX disponible"); add(g.frais_soumission && !/^aucun/.test(g.frais_soumission), `Frais de soumission : ${g.frais_soumission}`);
+    add(g.ia, "Déclaration d'usage de l'IA générative"); add(g.latex, "Modèle LaTeX disponible"); if (j.fee > 0 && !j.feeg && /^(aucun mentionné|oui)/.test(g.frais_soumission || "")) it.push(`Frais de soumission : ${j.fee} $`); else add(g.frais_soumission && !/^aucun/.test(g.frais_soumission), `Frais de soumission : ${g.frais_soumission}`);
     add(g.systeme_soumission, `Dépôt : ${g.systeme_soumission}`);
     it.push("Déclaration de conflits d'intérêts et financements"); it.push("Vérifier sur la page officielle que rien n'a changé");
     /* Lettre en anglais (langue de la plupart des revues), en français pour les revues francophones de la FNEGE. */
@@ -265,7 +286,8 @@ function oRefus(){
   $("#obody").innerHTML = `<div class="panel"><p>Votre article vient d'être refusé (ou est prêt) pour une revue. Voici les revues où il peut repartir avec le moins de remise en forme, à classement voisin ou meilleur.</p>
     <input type="text" list="otitles" id="or_q" placeholder="Revue qui a refusé l'article…" aria-label="Revue qui a refusé l'article…">
     <div class="layout" style="margin-top:8px"><aside class="filters">${rankSelects("or_")}<div class="fgroup"><label class="ck"><input type="checkbox" id="or_free"> Écarter les revues à frais de soumission</label><label class="ck"><input type="checkbox" id="or_same" checked> Même domaine (FNEGE ou AJG)</label></div></aside><div id="or_out"></div></div></div>`;
-  const go = () => { const i = pickIdx($("#or_q").value); if (i == null) { $("#or_out").innerHTML = `<p class="note">Choisissez une revue dans la liste.</p>`; return; }
+  let sig;
+  const go = () => { const s0 = formSig(); if (s0 === sig) return; sig = s0; const i = pickIdx($("#or_q").value); if (i == null) { $("#or_out").innerHTML = `<p class="note">Choisissez une revue dans la liste.</p>`; return; }
     const a = gOf(i), ja = J[i], same = $("#or_same").checked, free = $("#or_free").checked;
     if (!isReal(a)) { $("#or_out").innerHTML = `<p class="note">Pas de consignes propres connues pour cette revue : comparaison impossible.</p>`; return; }
     const res = J.filter(j => j.i !== i && isReal(gOf(j.i)) && !gOf(j.i).statut_revue && rankPass(j, "or_") && (!free || feeFree(j, gOf(j.i)))

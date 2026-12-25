@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zEzp0xsdQnbbO1EEFavB3nn//gAupANPC79iB7UMroI=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-/Uc4wwp1wn4cqeVgcdp2Og49OLLzlyu+sm0e33jdiDc=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -456,6 +456,22 @@ footer{justify-content:center;text-align:center;padding:26px 24px 40px;margin-to
 }
 @media (max-width:359px){.grid2,.sec .grid2{grid-template-columns:1fr}}
 @media print{.hero-cta{display:none !important}}
+/* ---- focus visible des champs (contraste ≥ 3:1, comme les boutons) ---- */
+input:focus,select:focus,textarea:focus,.searchbig input[type=search]:focus{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+header select:focus{outline-color:var(--gold-fill)}
+/* ---- lien d'évitement vers les résultats (visible au clavier seulement) ---- */
+.skipr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.skipr:focus{position:static;width:auto;height:auto;display:inline-block;margin-top:12px;padding:6px 12px;border-radius:8px;background:var(--card);border:1px solid var(--accent)}
+#count:focus{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+/* ---- fiche : favoris et fermeture en haut ---- */
+.dlgacts{display:flex;gap:8px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+/* ---- pied de page : séparateurs masqués quand les liens passent à la ligne ---- */
+@media (max-width:600px){footer{flex-direction:column;align-items:center;gap:6px} footer .sep{display:none}}
+/* ---- cibles tactiles d'au moins 40 px sur mobile ---- */
+@media (max-width:600px){
+  .chip,.quick button,.langbox select,#lang,.dlgtop .btn,.dlg .btn,.dlg>.badges:last-child .btn,.dlg summary{min-height:40px}
+  .dlgtop{flex-wrap:wrap}
+}
 </style>
 </head>
 <body>
@@ -485,6 +501,7 @@ footer{justify-content:center;text-align:center;padding:26px 24px 40px;margin-to
     <p>Classements FNEGE, AJG/ABS, ABDC et FT50, indicateurs Scopus et OpenAlex, consignes aux auteurs, frais de soumission et accès ouvert, réunis sur une seule fiche par revue.</p>
     <div class="searchbig"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input type="search" id="q" placeholder="Titre, ISSN, éditeur, thème…" aria-label="Recherche"></div>
+    <a class="skipr" href="#list" id="skipres">Aller aux résultats</a>
     <div class="quick"><button type="button" data-quick="ft">FT50</button><button type="button" data-quick="fn1">FNEGE 1* et 1</button><button type="button" data-quick="ajg4">AJG 4* et 4</button><button type="button" data-quick="diam">Accès ouvert sans frais</button><button type="button" data-quick="fr">Revues francophones</button></div>
     <div class="hero-cta"><a class="btn" href="#ciblage">Trouver mon journal à partir de mon résumé →</a><a class="btn ghost" href="#outils">Outils de soumission →</a></div>
     <div class="summary" id="tiles"></div>
@@ -499,13 +516,13 @@ footer{justify-content:center;text-align:center;padding:26px 24px 40px;margin-to
       <div class="fgroup"><span>Listes</span><div class="chips" data-f="lists"></div></div>
       <div class="fgroup"><span>Modèle économique</span><div class="chips" data-f="oa"></div></div>
       <div class="fgroup"><span>Frais de soumission</span><div class="chips" data-f="fee"></div></div>
-      <div class="fgroup"><label for="apcmax">APC maximum (USD)</label><input type="number" id="apcmax" min="0" step="500" placeholder="sans limite"></div>
+      <div class="fgroup"><label for="apcmax">APC maximum (USD)</label><input type="number" id="apcmax" min="0" step="500" placeholder="sans limite" aria-describedby="apcnote"><small class="note" id="apcnote">Les revues en accès ouvert dont l'APC est inconnu sont écartées.</small></div>
       <div class="fgroup"><label for="fnd">Domaine FNEGE</label><select id="fnd"><option value="">Tous</option></select></div>
       <div class="fgroup"><label for="ajgf">Champ AJG</label><select id="ajgf"><option value="">Tous</option></select></div>
       <button type="button" class="btn ghost" id="reset">Effacer les filtres</button>
     </aside>
     <div>
-      <div class="bar"><span id="count"></span>
+      <div class="bar"><span id="count" tabindex="-1"></span>
         <label for="sort">Trier par</label>
         <select id="sort">
           <option value="prest">Prestige (classements)</option>
@@ -895,7 +912,7 @@ footer{justify-content:center;text-align:center;padding:26px 24px 40px;margin-to
   </div>
 </section>
 </main>
-<footer><span>Atlas Journaux</span><span>·</span><a href="#sources">Sources et mentions</a><span>·</span><a href="#guide">Mode d'emploi</a><span>·</span><span>Données indicatives : vérifiez toujours sur le site officiel de la revue.</span></footer>
+<footer><span>Atlas Journaux</span><span class="sep" aria-hidden="true">·</span><a href="#sources">Sources et mentions</a><span class="sep" aria-hidden="true">·</span><a href="#guide">Mode d'emploi</a><span class="sep" aria-hidden="true">·</span><span>Données indicatives : vérifiez toujours sur le site officiel de la revue.</span></footer>
 
 <dialog id="dlg" aria-labelledby="dlgt"><div class="dlg" id="dlgc"></div></dialog>
 <dialog id="cpd" aria-labelledby="cpdt"><div class="dlg"><div style="display:flex;justify-content:space-between;gap:10px;align-items:start"><h2 id="cpdt" style="font-size:20px"></h2><button class="btn ghost" id="cpdx" type="button">Fermer</button></div><p class="note" id="cpdn" style="margin:0"></p><textarea id="cpdta" class="copybox" readonly aria-labelledby="cpdt"></textarea><div><button class="btn" id="cpdc" type="button">Copier</button></div></div></dialog>
@@ -920,6 +937,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
    (jamais javascript:, data:, ni adresse relative). Sinon le lien n'est pas affiché. */
 const safeUrl = u => { u = String(u ?? "").trim(); return /^https?:\/\/[^\s"'<>`\\]+$/i.test(u) ? u : ""; };
 const toast = m => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 2600); };
+toast.hide = () => { clearTimeout(toast.h); $("#toast").style.display = "none"; };
 /* Dans la page Claude (artefact), les téléchargements directs, prompt() et print() sont refusés :
    on passe par la capacité « downloads » si elle existe, sinon par une fenêtre « Copier ». Hors Claude, téléchargement classique. */
 const IN_CLAUDE = () => !!(window.claude && window.claude.use);
@@ -1002,15 +1020,43 @@ function buildFilters(){
     const s = F[c.dataset.k]; s.has(c.dataset.v) ? s.delete(c.dataset.v) : s.add(c.dataset.v);
     c.setAttribute("aria-pressed", String(c.classList.toggle("on"))); shown = 50; render();
   });
-  for (const id of ["q","apcmax","fnd","ajgf","sort"]) $("#"+id).addEventListener("input", () => { shown = 50; render(); });
+  for (const id of ["q","apcmax","fnd","ajgf","sort"]) $("#"+id).addEventListener("input", () => { if (id === "sort") SORT_SET = true; shown = 50; render(); });
   $("#reset").onclick = () => { for (const s of Object.values(F)) s.clear(); document.querySelectorAll("#filters .chip.on").forEach(c=>{ c.classList.remove("on"); c.setAttribute("aria-pressed","false"); }); for (const id of ["q","apcmax","fnd","ajgf"]) $("#"+id).value=""; render(); };
   $("#more").onclick = () => { shown += 50; render(); };
   $("#ftoggle").onclick = () => { const f = $("#filters"); const open = f.classList.toggle("closed") === false; $("#ftoggle").setAttribute("aria-expanded", String(open)); };
 }
 /* recherche insensible aux accents, à la ponctuation et aux espaces insécables */
 function fold(x){ return String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9@*]+/g," ").trim(); }
+/* Sigles courants : le sigle tapé seul fait remonter la revue (correspondances vérifiées dans journaux.json). */
+const ACRO = {jf:"The Journal of Finance",jof:"The Journal of Finance",jfe:"Journal of Financial Economics",rfs:"The Review of Financial Studies",jfqa:"Journal of Financial and Quantitative Analysis",
+  jcf:"Journal of Corporate Finance",jbf:"Journal of Banking & Finance",jibs:"Journal of International Business Studies",amj:"Academy of Management Journal",amr:"Academy of Management Review",
+  smj:"Strategic Management Journal",asq:"Administrative Science Quarterly",jae:"Journal of Accounting and Economics",jar:"Journal of Accounting Research",tar:"The Accounting Review",
+  ms:"Management Science",os:"Organization Science",jm:"Journal of Marketing",jmr:"Journal of Marketing Research",jcr:"Journal of Consumer Research",rp:"Research Policy",
+  jbv:"Journal of Business Venturing",etp:"Entrepreneurship Theory and Practice",jom:"Journal of Operations Management",misq:"MIS Quarterly",isr:"Information Systems Research",
+  res:"The Review of Economic Studies",restud:"The Review of Economic Studies",aer:"The American Economic Review",qje:"The Quarterly Journal of Economics",jpe:"Journal of Political Economy",ecma:"Econometrica"};
+let ACRO_I = null;
+function acroIdx(q){
+  if (!ACRO_I) { const byT = new Map(J.map(j => [j.t, j.i])); ACRO_I = new Map(Object.entries(ACRO).filter(([,t]) => byT.has(t)).map(([k,t]) => [k, byT.get(t)])); }
+  return ACRO_I.get(q);
+}
+/* APC inconnu : seules les revues sur abonnement et les revues « Diamant » n'imposent pas d'APC ; pour les autres, un APC absent est inconnu, pas nul. */
+const apcUnknown = j => j.apc == null && !/^(Abonnement|Diamant)/.test(j.oa || "");
+/* Proximité au titre : 0 titre exact (ou sigle), 1 titre qui commence par la recherche, 2 titre qui contient la phrase, 3 tous les mots dans le titre, 4 le reste. */
+const noThe = x => x.replace(/^the /, "");
+function titleRank(j, q, qt, ai){
+  if (ai === j.i) return 0;
+  const t = j._ft || (j._ft = noThe(fold(j.t))), qq = noThe(q);
+  if (t === qq) return 0;
+  if (t.startsWith(qq + " ")) return 1;
+  if ((" " + t + " ").includes(" " + qq + " ")) return 2;
+  const tw = " " + t; if (qt.every(w => tw.includes(" " + w))) return 3;
+  return 4;
+}
 function filtered(){
-  const q = fold($("#q").value), qt = q.split(" ").filter(Boolean), apc = parseFloat($("#apcmax").value), fnd = $("#fnd").value, ajgf = $("#ajgf").value;
+  const raw = $("#q").value.trim(), q = fold(raw), qt = q.split(" ").filter(Boolean), fnd = $("#fnd").value, ajgf = $("#ajgf").value;
+  if (raw && !q) return [];   /* recherche sans lettre latine ni chiffre (arabe, emoji…) : aucun résultat plutôt que toutes les revues */
+  const ai = q ? acroIdx(q) : undefined;
+  let apc = parseFloat($("#apcmax").value); if (apc < 0) apc = 0;
   return J.filter(j => {
     if (F.fn.size && !F.fn.has(j.fn)) return false;
     if (F.ajg.size && !F.ajg.has(j.ajg)) return false;
@@ -1021,10 +1067,10 @@ function filtered(){
     if (F.fee.has("free") && feeState(j) !== "free") return false;
     if (F.fee.has("paid") && feeState(j) !== "paid") return false;
     if (F.fee.has("known") && j.fee == null) return false;
-    if (!isNaN(apc) && (j.apc||0) > apc) return false;
+    if (!isNaN(apc) && (apcUnknown(j) || (j.apc||0) > apc)) return false;
     if (fnd && j.fnd !== fnd) return false;
     if (ajgf && j.ajgf !== ajgf) return false;
-    if (q) { const hay = j._hay || (j._hay = fold([j.t, j.fo||"", j.pub, (j.is||[]).join(" "), (j.top||[]).map(t=>t[0]+" "+t[1]).join(" "), (j.kw||[]).join(" ")].join(" "))); if (!qt.every(t => hay.includes(t))) return false; }
+    if (q) { const hay = j._hay || (j._hay = fold([j.t, j.fo||"", j.pub, (j.is||[]).join(" "), (j.top||[]).map(t=>t[0]+" "+t[1]).join(" "), (j.kw||[]).join(" ")].join(" "))); if (j.i !== ai && !qt.every(t => hay.includes(t))) return false; }
     return true;
   });
 }
@@ -1033,12 +1079,20 @@ function sorter(k){
   return { prest:(a,b)=>b._p-a._p||((b.sjr||0)-(a.sjr||0)), sjr:num("sjr"), cit2:num("cit2"), h:num("h"), apc:num("apc",true), fee:num("fee",true), frp:num("frp"), gr:num("gr"), oap:num("oap"),
     t1:(a,b)=>{ const x=d1Of(a), y=d1Of(b); if(x==null&&y==null) return b._p-a._p; if(x==null) return 1; if(y==null) return -1; return x-y; }, t:(a,b)=>a.t.localeCompare(b.t) }[k];
 }
+let SORT_SET = false;   /* vrai dès que l'utilisateur choisit lui-même un tri */
 function render(){
-  const r = filtered().sort(sorter($("#sort").value));
+  const raw = $("#q").value.trim(), q = fold(raw);
+  let r = filtered();
+  if (q && !SORT_SET) {   /* recherche tapée, tri non choisi : proximité au titre d'abord, prestige ensuite */
+    const qt = q.split(" ").filter(Boolean), ai = acroIdx(q), pr = sorter("prest");
+    for (const j of r) j._tr = titleRank(j, q, qt, ai);
+    r.sort((a,b) => a._tr - b._tr || pr(a,b));
+  } else r.sort(sorter($("#sort").value));
+  syncQuick();
   $("#count").textContent = plur(r.length, "journal", "journaux");
   const nf = Object.values(F).reduce((a,s)=>a+s.size,0) + ["q","apcmax","fnd","ajgf"].filter(id=>$("#"+id).value).length;
   $("#ftoggle").textContent = nf ? `Filtres (${nf})` : "Filtres";
-  $("#list").innerHTML = r.slice(0, shown).map(j=>rowHTML(j)).join("") || `<p class="note">Aucun journal ne correspond à ces filtres.</p>`;
+  $("#list").innerHTML = r.slice(0, shown).map(j=>rowHTML(j)).join("") || (raw && !q ? `<p class="note">Aucun résultat : la recherche porte sur les titres en caractères latins, les ISSN et les éditeurs.</p>` : `<p class="note">Aucun journal ne correspond à ces filtres.</p>`);
   $("#morewrap").style.display = r.length > shown ? "" : "none";
 }
 function tiles(){
@@ -1112,13 +1166,16 @@ function guideWarn(i){
 function guideHTML(i){
   const g = GUIDES[i]; if (!g) return "";
   const jj = J[i] || {}, dj = g.delais_jours || {}, DK = {d1:"premiere_decision_j", d2:"decision_apres_revue_j", d3:"acceptation_j", d4:"publication_en_ligne_j"};
-  const val = k => DK[k] ? dj[DK[k]] : Array.isArray(g[k]) ? g[k].join(" ; ") : g[k];
+  /* Frais de soumission : si la page des consignes n'en donne pas le montant (« aucun mentionné », « oui (montant à vérifier) »)
+     alors qu'un montant sourcé est connu (champ du haut), on affiche ce montant au lieu de contredire le haut de la fiche. */
+  const feeTop = jj.fee > 0 && !jj.feeg && /^(aucun mentionné|oui)/.test(g.frais_soumission || "");
+  const val = k => k === "frais_soumission" && feeTop ? `${jj.fee} $` : DK[k] ? dj[DK[k]] : Array.isArray(g[k]) ? g[k].join(" ; ") : g[k];
   let anyTpl = false, hasSel = false;
   const groups = GGROUPS.map(([title, keys]) => {
     const rows = keys.map(k => { const v = val(k); if (v == null || v === "") return "";
       const tpl = isTpl(jj, g, k); if (tpl) anyTpl = true;
       if (title === "Délais et sélectivité") hasSel = true;
-      const more = tpl ? `<small>Règle commune à l'éditeur</small>` : (k === "frais_soumission" && v === "aucun mentionné" ? `<small>La page n'en parle pas : à confirmer</small>`
+      const more = tpl ? `<small>Règle commune à l'éditeur</small>` : (k === "frais_soumission" && feeTop ? `<small>Montant repris de « Frais de soumission » plus haut (source citée sous la fiche) : la page des consignes ne le précise pas</small>` : k === "frais_soumission" && v === "aucun mentionné" ? `<small>La page n'en parle pas : à confirmer</small>`
         : (k === "mots_max" && typeof v === "number" && v < 2000 ? `<small>Limite basse : elle concerne peut-être un autre format que l'article</small>` : ""));
       return `<div class="kv${tpl ? " tpl" : ""}"><span>${GLABEL[k]}</span><b>${esc(String(v))}</b>${more}</div>`; }).join("");
     return rows ? `<div class="sec"><h3>${title}</h3><div class="grid2">${rows}</div></div>` : ""; }).join("");
@@ -1141,7 +1198,7 @@ function openCard(i){
   const fs = feeState(j, g), fx0 = FACTS[i] || {}, sb0 = SUBS[i] || {};
   $("#dlgc").innerHTML = `
     <div class="dlgtop">
-      <h2 id="dlgt">${esc(j.t)}</h2><button class="btn ghost" id="dlgx" type="button">Fermer</button></div>
+      <h2 id="dlgt">${esc(j.t)}</h2><div class="dlgacts"><button class="btn" type="button" data-fav="${i}">${favs.has(i)?"Retirer des favoris":"Ajouter aux favoris"}</button><button class="btn ghost" id="dlgx" type="button">Fermer</button></div></div>
     <div class="badges">${badges(j)}</div>
     ${g.statut_revue?`<div class="warn-box"><span>Statut de la revue :</span> <span>${esc(g.statut_revue)}</span></div>`:""}
     ${j.nt?`<div class="warn-box">Correction : ${esc(j.nt)}</div>`:""}
@@ -1214,11 +1271,10 @@ function openCard(i){
       ${j.is&&j.is[0]?`<a class="btn ghost" href="https://mjl.clarivate.com/search-results?issn=${encodeURIComponent(j.is[0])}" target="_blank" rel="noopener noreferrer">Web of Science (Clarivate)</a>`:""}
       ${finderFor(j)?`<a class="btn ghost" href="${finderFor(j)}" target="_blank" rel="noopener noreferrer">Outil de l'éditeur pour cibler une revue</a>`:""}
       ${typeof OT !== "undefined"?`<button class="btn ghost" type="button" id="dlgchk">Préparer ma soumission (liste de contrôle)</button><button class="btn ghost" type="button" id="dlgcmp">Ajouter au comparateur</button>`:""}
-      <button class="btn" type="button" data-fav="${i}">${favs.has(i)?"Retirer des favoris":"Ajouter aux favoris"}</button>
     </div>`;
   if (CORPUS && CORPUS.art[i]) $("#dlgart").innerHTML = `<b>Articles récents les plus cités</b><ul>${CORPUS.art[i].slice(0,5).map(a=>`<li>${a[1]?`<a href="https://doi.org/${esc(a[1])}" target="_blank" rel="noopener noreferrer">${esc(a[0])}</a>`:esc(a[0])} <span class="note">(${esc(a[2])}, ${esc(a[3])} cit.)</span></li>`).join("")}</ul>`;
   $("#dlgx").onclick = () => $("#dlg").close();
-  if ($("#dlgchk")) $("#dlgchk").onclick = () => { OT.chk = i; OT.tab = "checklist"; $("#dlg").close(); if (location.hash === "#outils") renderOutils(); else location.hash = "#outils"; };
+  if ($("#dlgchk")) $("#dlgchk").onclick = () => { OT.chk = i; OT.tab = "checklist"; closeCardTo("#outils"); };
   if ($("#dlgcmp")) $("#dlgcmp").onclick = () => { if (!OT.cmp.includes(i) && OT.cmp.length < 5) { OT.cmp.push(i); toast("Ajoutée au comparateur (Outils de soumission)."); } else toast(OT.cmp.includes(i) ? "Déjà dans le comparateur." : "Le comparateur est plein (5 revues)."); };
   const fx = FACTS[i] || {};
   for (const k of ["t1","tr","ta","tp","acc","desk","if","src"]) $("#f_"+k).value = fx[k] ?? "";
@@ -1227,9 +1283,32 @@ function openCard(i){
   for (const k of ["sub","dec","res","rev","acc","pub"]) { $("#s_"+k).value = sb[k] || ""; $("#s_"+k).onchange = () => { SUBS[i] = Object.fromEntries(["sub","dec","res","rev","acc","pub"].map(x=>[x,$("#s_"+x).value])); subOut(i); saveMine(); }; }
   subOut(i);
   $("#dlgnote").onchange = e => { notes[i] = e.target.value; saveMine(); };
+  CARD = i; cardHash(i);
   if (!$("#dlg").open) $("#dlg").showModal();
   $("#dlgc").scrollTop = 0;
 }
+/* Adresse de la fiche : #revue=N est ajouté à l'historique à l'ouverture et retiré à la fermeture.
+   Le bouton Retour du navigateur ferme donc la fiche, et l'adresse se partage. */
+let CARD = null, CARD_BACK = false, CARD_SKIP = false, NAV_LAST = null;
+const RE_CARD = /^#revue=(\d+)$/;
+function setHash(push, state, h){ history[push ? "pushState" : "replaceState"](state, "", h); NAV_LAST = location.hash; }
+function cardHash(i){
+  const h = "#revue=" + i;
+  if (location.hash === h || CARD_BACK) return;   /* déjà à cette adresse, ou retour en cours (l'adresse sera remise ensuite) */
+  if (RE_CARD.test(location.hash)) setHash(false, history.state && history.state.card != null ? { card:i } : null, h);
+  else setHash(true, { card:i }, h);
+}
+/* Ferme la fiche et va à une autre adresse sans revenir en arrière (l'entrée de la fiche est remplacée). */
+function closeCardTo(h){
+  CARD_SKIP = true; if ($("#dlg").open) $("#dlg").close(); CARD_SKIP = false; CARD = null;
+  if (RE_CARD.test(location.hash) || location.hash === h) { setHash(false, null, h); VIEW = null; route(); } else location.hash = h;
+}
+$("#dlg").addEventListener("close", () => {
+  const i = CARD; CARD = null; if (CARD_SKIP || i == null) return;
+  if (location.hash !== "#revue=" + i) return;
+  if (history.state && history.state.card === i) { CARD_BACK = true; history.back(); }   /* l'entrée vient de l'ouverture : on la retire */
+  else setHash(false, null, location.pathname + location.search);                       /* lien direct vers la fiche : on retire l'adresse */
+});
 
 /* ---------------- délais publiés (partagés) et suivi personnel ---------------- */
 const days = (a,b) => (a && b) ? Math.round((new Date(b) - new Date(a)) / 864e5) : null;
@@ -1276,7 +1355,7 @@ async function saveMine(){
 }
 function toggleFav(i){
   i = +i; favs.has(i) ? favs.delete(i) : favs.add(i); saveMine();
-  document.querySelectorAll(`[data-fav="${i}"]`).forEach(b => { const on = favs.has(i); if (b.classList.contains("star")) { b.classList.toggle("on", on); b.textContent = on?"★":"☆"; b.setAttribute("aria-pressed", String(on)); for (const a of ["aria-label","title"]) b.setAttribute(a, on?"Retirer des favoris":"Ajouter aux favoris"); } else b.textContent = on?"Retirer des favoris":"Ajouter aux favoris"; });
+  document.querySelectorAll(`[data-fav="${i}"]`).forEach(b => { const on = favs.has(i); if (b.classList.contains("star")) { b.classList.toggle("on", on); b.textContent = on?"★":"☆"; b.setAttribute("aria-pressed", String(on)); for (const a of ["aria-label","title"]) b.setAttribute(a, on?"Retirer des favoris":"Ajouter aux favoris"); if (typeof trNode === "function") trNode(b); } else b.textContent = on?"Retirer des favoris":"Ajouter aux favoris"; });
   if (location.hash === "#favoris") renderFavs();
 }
 function renderFavs(){
@@ -1433,7 +1512,8 @@ function critOk(j, c){ if (!c || !Object.keys(c).length) return true; const g = 
 async function runMatch(){
   const text = [$("#ct").value, $("#ct").value, $("#ca").value, $("#ck").value, $("#ck").value].join(" ");
   const mtext = $("#cm").value;
-  if (text.trim().length < 20) { toast("Écrivez au moins un titre et un résumé."); return; }
+  if (text.trim().length < 20) { const m = "Collez le résumé de votre article : il suffit, le titre et les mots-clés sont facultatifs."; $("#cstatus").innerHTML = `<p class="note" role="status">${m}</p>`; toast(m); $("#ca").focus(); return; }
+  if (toast.hide) toast.hide();   /* le message d'erreur précédent ne doit pas masquer les résultats */
   try { await loadCorpus(); } catch(e){ $("#cstatus").innerHTML = `<p class="note">Le corpus n'a pas pu être chargé : rechargez la page puis réessayez.</p>`; return; }
   const FRW = new Set(["les","des","une","dans","pour","sur","avec","entre","nous","leur","leurs","est","sont","cette","qui","que","par","aux","du","entreprises","effet","résultats"]);
   const ENW = new Set(["the","of","and","in","we","our","this","with","for","on","firms","that","are","is","results","effect"]);
@@ -1478,13 +1558,16 @@ async function runMatch(){
   renderMatch();
 }
 const cell = v => v ? esc(v) : "–";
+/* Affichage des scores (sur 100). L'ordre suit le score global ; la pertinence affichée est le score lexical brut
+   (mélange Rocchio + BM25, chacun rapporté au meilleur journal du corpus), pas un pourcentage du 1er. */
+const pc = x => String(Math.round(Math.max(0, x) * 100));
 function renderMatch(){
-  const { res, arts } = LAST;
+  const { res, arts } = LAST, maxP = Math.max(...J.map(j=>j._p), 1);
   const top5 = res.slice(0,5).map(r => { const j = J[r.i];
-    return `<tr><td>${esc(j.t)}</td><td>${Math.round(r.relN*100)} %</td><td>${cell(j.fn)}</td><td>${cell(j.ajg)}</td><td>${cell(j.abdc)}</td><td>${cell(j.q)}</td><td>${j.oa==="Accès ouvert (APC)" && j.apc ? `APC ${Number(j.apc).toLocaleString("fr-FR")} $` : cell(j.oa)}</td><td>${r.fragile ? `<span class="b warn">fragile</span>` : `<span class="b good">solide</span>`}</td></tr>`; }).join("");
+    return `<tr><td>${esc(j.t)}${r.fragile ? ` <span class="b warn">fragile</span>` : ""}</td><td><b>${pc(r.score)}</b></td><td>${pc(r.rel)}</td><td>${pc(J[r.i]._p/maxP)}</td><td>${cell(j.fn)}</td><td>${cell(j.ajg)}</td><td>${cell(j.abdc)}</td><td>${cell(j.q)}</td><td>${j.oa==="Accès ouvert (APC)" && j.apc ? `APC ${Number(j.apc).toLocaleString("fr-FR")} $` : cell(j.oa)}</td></tr>`; }).join("");
   const jr = res.slice(0,25).map((r,k) => {
     const j = J[r.i];
-    const extra = `<div style="display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap"><b>#${k+1}</b><span class="meter" title="Pertinence"><i style="width:${Math.round(r.relN*100)}%"></i></span><span class="note">pertinence ${Math.round(r.relN*100)} %</span>${r.shared.length?`<span class="note">· termes communs : ${esc(r.shared.join(", "))}</span>`:""}</div>
+    const extra = `<div style="display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap"><b>#${k+1}</b><span class="meter" title="Score global"><i style="width:${pc(r.score)}%"></i></span><span class="note">score global ${pc(r.score)}/100</span><span class="note">· pertinence ${pc(r.rel)}/100</span>${r.shared.length?`<span class="note">· termes communs : ${esc(r.shared.join(", "))}</span>`:""}</div>
       ${r.fragile?`<p class="note" style="margin:6px 0 0"><span class="b warn">fragile</span> <span>Classement fragile : cette revue doit surtout son rang à un seul article proche du vôtre.</span></p>`:""}
       ${typeof miniFacts === "function" ? miniFacts(r.i) : ""}
       ${r.best.length?`<p class="note" style="margin:6px 0 0"><b>Articles voisins à prendre comme modèle :</b></p><ul class="note" style="margin:2px 0 0;padding-left:18px">${r.best.map(x=>`<li>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener noreferrer">${esc(x.a[0])}</a>`:esc(x.a[0])} (${esc(x.a[2])})</li>`).join("")}</ul>`:""}`;
@@ -1492,17 +1575,18 @@ function renderMatch(){
   }).join("");
   const ar = arts.map(x => `<tr><td>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener noreferrer">${esc(x.a[0])}</a>`:esc(x.a[0])}</td><td>${esc(J[x.i].t)}</td><td>${esc(x.a[2])}</td><td>${Math.round(Math.min(1,x.s)*100)}</td></tr>`).join("");
   $("#cout").innerHTML = `<h2 style="margin:6px 0 10px">Comparer les 5 premières revues</h2>
-    <div class="tablewrap panel"><table><thead><tr><th>Revue</th><th>Pertinence</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Scopus</th><th>Accès</th><th>Solidité</th></tr></thead><tbody>${top5}</tbody></table>
+    <div class="tablewrap panel"><table><thead><tr><th>Revue</th><th>Score global</th><th>Pertinence</th><th>Prestige</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Scopus</th><th>Accès</th></tr></thead><tbody>${top5}</tbody></table>
     <p class="note">« Fragile » : la revue doit surtout son rang à un seul article proche du vôtre ; vérifiez ses aims & scope.</p>
-    <p class="note" style="margin:0">L'ordre suit le score global, qui mêle la pertinence et le prestige selon le curseur : une revue mieux classée peut passer devant une revue plus pertinente.</p></div>
+    <p class="note" style="margin:0">Le tableau est trié par score global (sur 100), qui mêle la pertinence et le prestige selon le curseur : une revue mieux classée peut passer devant une revue plus pertinente. La pertinence (sur 100) mesure la proximité lexicale avec votre texte ; elle n'est pas rapportée à la 1re revue.</p></div>
     <h2 style="margin:20px 0 10px">Journaux cibles</h2><div class="list">${jr}</div>
     <h2 style="margin:20px 0 10px">Articles les plus proches du vôtre</h2>
     <div class="tablewrap panel"><table><thead><tr><th>Article</th><th>Journal</th><th>Année</th><th>Proximité</th></tr></thead><tbody>${ar}</tbody></table></div>`;
 }
-/* Accès à Claude : attend que la page Claude soit prête (jusqu'à 10 s), puis demande la capacité « sample ». */
+/* Accès à Claude : attend que la page Claude soit prête (jusqu'à 10 s après le chargement de la page), puis demande la capacité « sample ». */
+const T_LOAD = Date.now();
 async function getSample(){
   if (sampleFn) return sampleFn;
-  for (let k=0; k<20 && !(window.claude && window.claude.use); k++) await new Promise(r => setTimeout(r, 500));
+  while (!(window.claude && window.claude.use) && Date.now() - T_LOAD < 10000) await new Promise(r => setTimeout(r, 300));
   if (!(window.claude && window.claude.use)) return null;
   try { sampleFn = await window.claude.use("sample"); } catch(e){ sampleFn = null; }
   return sampleFn;
@@ -1510,11 +1594,12 @@ async function getSample(){
 async function refine(){
   if (!LAST) return;
   const btn = $("#refine"); btn.disabled = true; btn.textContent = "Connexion à Claude…";
+  $("#refineout").innerHTML = `<p class="note" role="status">Recherche de Claude en cours…</p>`;
   if (!(await getSample())) {
     $("#refineout").innerHTML = `<p class="note">« Affiner avec Claude » fonctionne seulement dans la version Claude du site (<a href="https://claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE" target="_blank" rel="noopener noreferrer">claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE</a>), avec un compte Claude connecté.</p>`;
     btn.disabled = false; btn.textContent = "Affiner avec Claude"; return;
   }
-  btn.textContent = "Claude réfléchit…";
+  btn.textContent = "Claude réfléchit…"; $("#refineout").innerHTML = `<p class="note" role="status">Claude compare les revues…</p>`;
   const cand = LAST.res.slice(0,15).map(r => { const j = J[r.i]; return { id:r.i, journal:j.t, rankings:[j.fn&&"FNEGE "+j.fn, j.ajg&&"AJG "+j.ajg, j.abdc&&"ABDC "+j.abdc, j.ft&&"FT50", j.q&&"Scopus "+j.q].filter(Boolean).join(", "), themes:(j.top||[]).map(t=>t[0]).join("; "), keywords:(j.kw||[]).slice(0,10).join(", "), closest_articles:r.best.map(x=>x.a[0]) }; });
   const prompt = `You help a management/finance researcher choose a journal. Here is the manuscript.\nTITLE: ${$("#ct").value}\nABSTRACT: ${$("#ca").value}\nKEYWORDS: ${$("#ck").value}\nMETHOD (how the study is done, not its topic): ${$("#cm").value||"not given"}\n\nCandidate journals (pre-selected by lexical similarity) as JSON:\n${JSON.stringify(cand)}\n\nRe-rank the candidates by genuine fit of the manuscript's topic and contribution (the method matters only secondarily: a journal that publishes the same method on unrelated topics is a poor fit) with each journal's scope as shown by its themes, keywords and closest articles. Answer ONLY with JSON: {"ranking":[{"id":number,"fit":"high"|"medium"|"low","why":"one sentence in ${["French","English","Spanish"][LANG]}"}]} covering all candidates, best first.`;
   try {
@@ -1667,9 +1752,29 @@ function stamp(){
 }
 
 /* ---------------- routage ---------------- */
+let VIEW = null;
 function route(){
+  NAV_LAST = location.hash;
+  const rm = RE_CARD.exec(location.hash || "");
+  const wasCard = CARD_BACK || ($("#dlg").open && CARD != null);
+  if (CARD_BACK) {   /* fin du retour qui a retiré l'adresse d'une fiche */
+    CARD_BACK = false;
+    if (!rm && $("#dlg").open && CARD != null) { setHash(true, { card:CARD }, "#revue=" + CARD); return; }   /* une autre fiche s'est ouverte entre-temps */
+  }
+  if (rm) {   /* fiche : la vue en cours ne change pas */
+    if (!VIEW) showView("journaux");
+    const n = +rm[1];
+    if (J[n] && !($("#dlg").open && CARD === n)) openCard(n);
+    return;
+  }
+  if ($("#dlg").open && CARD != null) { CARD_SKIP = true; $("#dlg").close(); CARD_SKIP = false; CARD = null; }   /* Retour du navigateur : ferme la fiche */
   const v = (location.hash||"#journaux").slice(1).split("/")[0];
   const ok = ["journaux","ciblage","outils","favoris","actualiser","guide","sources"].includes(v) ? v : "journaux";
+  if (wasCard && ok === VIEW) return;   /* retour d'une fiche vers la même vue : rien à redessiner (les saisies des outils restent) */
+  showView(ok);
+}
+function showView(ok){
+  VIEW = ok;
   document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-"+ok));
   document.querySelectorAll("#nav a").forEach(a => { const on = a.dataset.v === ok; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   if (ok === "favoris") renderFavs();
@@ -1680,7 +1785,11 @@ document.addEventListener("click", e => {
   if (e.target.closest("a")) return;
   const r = e.target.closest(".row"); if (r) openCard(+r.dataset.i);
 });
-window.addEventListener("hashchange", route);
+/* Champs numériques (mots, APC, délais…) : une valeur négative est ramenée à 0 avant que les filtres la lisent. */
+for (const ev of ["input","change"]) document.addEventListener(ev, e => { const t = e.target; if (t && t.type === "number" && t.value !== "" && +t.value < 0) t.value = "0"; }, true);
+/* hashchange et popstate : un seul passage par adresse */
+const onNav = () => { if (location.hash !== NAV_LAST) route(); };
+window.addEventListener("hashchange", onNav); window.addEventListener("popstate", onNav);
 /* clic sur le fond assombri : ferme la fenêtre */
 for (const id of ["dlg","cpd"]) document.getElementById(id).addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 
@@ -1690,22 +1799,26 @@ const DEMO = { t:"Board gender diversity and corporate innovation: evidence from
   a:"This study examines whether women on corporate boards affect firm innovation. Using a panel of European listed firms over 2010-2022, we relate board gender diversity to R&D intensity and patent output. Firms with more female directors invest more in research and obtain more patents, especially in industries with high growth opportunities. The results are robust to instrumental variables and to a difference-in-differences design based on national board quota laws. We contribute to research on corporate governance, board composition and innovation.",
   k:"board gender diversity; innovation; corporate governance; R&D; patents" };
 document.getElementById("demo").addEventListener("click", () => { $("#ct").value = DEMO.t; $("#ca").value = DEMO.a; $("#ck").value = DEMO.k; $("#ca").focus(); });
+/* Boutons rapides : ils ajoutent (ou retirent, au 2e clic) leurs pastilles sans effacer la recherche ni les autres filtres. */
+const QUICK = { ft:[["lists","ft"]], fn1:[["fn","1*"],["fn","1"]], ajg4:[["ajg","4*"],["ajg","4"]], diam:[["oa","Diamant (OA sans frais)"]], fr:[["lists","fr"]] };
+function syncQuick(){
+  document.querySelectorAll("[data-quick]").forEach(b => { const c = QUICK[b.dataset.quick]; if (!c) return; const on = c.every(([k,v]) => F[k] && F[k].has(v));
+    b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+}
 document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click", () => {
-  const q = b.dataset.quick;
-  const r = document.getElementById("reset"); if (r) r.click();
-  const click = (k, v) => { const c = document.querySelector(`.chip[data-k="${k}"][data-v="${v}"]`); if (c && !c.classList.contains("on")) c.click(); };
-  if (q==="ft") click("lists","ft");
-  if (q==="fn1") { click("fn","1*"); click("fn","1"); }
-  if (q==="ajg4") { click("ajg","4*"); click("ajg","4"); }
-  if (q==="diam") { const c=[...document.querySelectorAll('.chip[data-k="oa"]')].find(x=>x.dataset.v.startsWith("Diamant")); if (c && !c.classList.contains("on")) c.click(); }
-  if (q==="fr") click("lists","fr");
+  const c = QUICK[b.dataset.quick]; if (!c) return;
+  const all = c.every(([k,v]) => F[k].has(v));
+  for (const [k,v] of c){ const ch = document.querySelector(`.chip[data-k="${k}"][data-v="${CSS.escape(v)}"]`);
+    if (ch && ch.classList.contains("on") === all) ch.click(); else if (!ch) { all ? F[k].delete(v) : F[k].add(v); shown = 50; render(); } }
   document.getElementById("count").scrollIntoView({behavior:"smooth", block:"start"});
 }));
+document.getElementById("skipres").addEventListener("click", e => { e.preventDefault(); const c = document.getElementById("count"); c.scrollIntoView({block:"start"}); c.focus({preventScroll:true}); });
 
 /* ---------------- démarrage ---------------- */
 (async function(){
   route();
   let L0 = 0; try { L0 = +(localStorage.getItem("aj-lang")||0) || 0; } catch(e){}
+  if (![0,1,2].includes(L0)) L0 = 0;   /* valeur enregistrée hors bornes (7, -1, texte) : français */
   $("#lang").value = String(L0); $("#lang").onchange = e => applyLang(+e.target.value);
   if (L0) applyLang(L0);
   /* Les deux fichiers sont demandés en même temps. Fiches « consignes aux auteurs » : faits relevés sur les pages officielles (décembre 2026). */
@@ -1725,14 +1838,13 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   window.addEventListener("langchange", stamp);
   $("#srcs").innerHTML = `<table><tbody>${Object.entries(META.sources).map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>`;
   buildFilters(); buildCiblage(); tiles(); render();
-  if ((location.hash||"").startsWith("#outils")) renderOutils();
-  { const m = /^#revue=(\d+)/.exec(location.hash||""); if (m && J[+m[1]]) openCard(+m[1]); }
   $("#ufile").addEventListener("change", onFile);
   try { const s = JSON.parse(localStorage.getItem("aj-imported")||"[]"); if (s.length) { imported = s; applyImported(); render(); } } catch(e){}
   IDX = new Map(J.map((j, i) => [KEY(i), i]));
   try { const s = JSON.parse(localStorage.getItem("aj-mine")||"{}"); if (s.v === 2) { favs = favsFrom(s.favs); notes = fromStore(s.notes); SUBS = fromStore(s.subs); } } catch(e){}
   try { const f = JSON.parse(localStorage.getItem("aj-facts2")||"{}"); FACTS = fromStore(f); } catch(e){}
   render();
+  VIEW = null; route();   /* données et favoris chargés : redessine la vue demandée (#favoris, #outils, #revue=N…) */
   /* Sécurité : la page ne demande aucune base partagée. Favoris, notes, délais saisis et classements importés
      restent dans le navigateur de chaque lecteur ; personne ne peut écrire un contenu que les autres lecteurs verraient. */
   if (window.claude && claude.use) getSample();

@@ -363,23 +363,46 @@ I18N_PATTERNS.unshift(
   [/^(Lettre d'accompagnement|Suggestion d'évaluateurs|ORCID) \((.+)\)$/, (m,L)=>({"Lettre d'accompagnement":["Cover letter","Carta de presentación"],"Suggestion d'évaluateurs":["Suggested reviewers","Sugerencia de evaluadores"],"ORCID":["ORCID","ORCID"]})[m[1]][L] + ` (${trSub(m[2],L)})`],
 );
 
+/* ---------- Corrections après tests (décembre 2026) ---------- */
+Object.assign(I18N_DICT, {
+"Classements":["Rankings","Clasificaciones"],
+"Aller aux résultats":["Skip to results","Ir a los resultados"],
+"Les revues en accès ouvert dont l'APC est inconnu sont écartées.":["Open-access journals whose APC is unknown are excluded.","Se excluyen las revistas de acceso abierto cuyo APC se desconoce."],
+"Aucun résultat : la recherche porte sur les titres en caractères latins, les ISSN et les éditeurs.":["No results: the search covers titles in Latin characters, ISSNs and publishers.","Sin resultados: la búsqueda abarca los títulos en caracteres latinos, los ISSN y las editoriales."],
+"Collez le résumé de votre article : il suffit, le titre et les mots-clés sont facultatifs.":["Paste your article's abstract: that is enough, the title and keywords are optional.","Pegue el resumen de su artículo: basta con eso, el título y las palabras clave son opcionales."],
+"Montant repris de « Frais de soumission » plus haut (source citée sous la fiche) : la page des consignes ne le précise pas":["Amount taken from “Submission fee” above (source cited below the card): the guidelines page does not state it","Importe tomado de «Tasa de envío» más arriba (fuente citada bajo la ficha): la página de normas no lo indica"],
+"Score global":["Overall score","Puntuación global"],"Prestige":["Prestige","Prestigio"],
+"Le tableau est trié par score global (sur 100), qui mêle la pertinence et le prestige selon le curseur : une revue mieux classée peut passer devant une revue plus pertinente. La pertinence (sur 100) mesure la proximité lexicale avec votre texte ; elle n'est pas rapportée à la 1re revue.":["The table is sorted by overall score (out of 100), which blends relevance and prestige according to the slider: a better-ranked journal can come ahead of a more relevant one. Relevance (out of 100) measures lexical closeness to your text; it is not relative to the first journal.","La tabla está ordenada por puntuación global (sobre 100), que combina pertinencia y prestigio según el cursor: una revista mejor clasificada puede quedar por delante de otra más pertinente. La pertinencia (sobre 100) mide la proximidad léxica con su texto; no se calcula respecto a la primera revista."],
+"Recherche de Claude en cours…":["Looking for Claude…","Buscando a Claude…"],"Claude compare les revues…":["Claude is comparing the journals…","Claude está comparando las revistas…"],
+});
+I18N_PATTERNS.push(
+  [/^score global (\d+)\/100$/, (m,L)=>[`overall score ${m[1]}/100`,`puntuación global ${m[1]}/100`][L]],
+  [/^pertinence (\d+)\/100$/, (m,L)=>[`relevance ${m[1]}/100`,`pertinencia ${m[1]}/100`][L]],
+);
+/* Nombres en anglais : 3 178 → 3,178 ; 100 % → 100% ; 4 650 $ → $4,650 (texte déjà traduit, anglais seulement). */
+const numFix = v => LANG !== 1 || typeof v !== "string" ? v : v
+  .replace(/(\d)[\u202f\u00a0](?=\d{3}(?!\d))/g, "$1,")
+  .replace(/(\d),(\d{1,2})(?=[ \u00a0\u202f]?%)/g, "$1.$2")
+  .replace(/(\d)[ \u00a0\u202f]%/g, "$1%")
+  .replace(/(\d[\d,.]*)[ \u00a0\u202f]\$(?![\w{])/g, "$$$1");
 function trNode(n){
   if (n.nodeType === 3){
     const p = n.parentElement; if (!p || p.closest("script,style,textarea,.noi18n")) return;
     let orig = I18N_ORIG.get(n);
     if (orig === undefined || (n.nodeValue !== orig && n.nodeValue !== n.__tr)) { orig = n.nodeValue; I18N_ORIG.set(n, orig); }
-    const v = trOne(orig); n.__tr = v; if (n.nodeValue !== v) n.nodeValue = v;
+    const v = numFix(trOne(orig)); n.__tr = v; if (n.nodeValue !== v) n.nodeValue = v;
   } else if (n.nodeType === 1){
     if (n.matches && n.matches("script,style,.noi18n")) return;
     for (const a of ["placeholder","aria-label","title"]){
       if (!n.hasAttribute || !n.hasAttribute(a)) continue;
       const key = "data-o-"+a; if (!n.hasAttribute(key) || n.getAttribute(a) !== n.__tra?.[a]) n.setAttribute(key, n.getAttribute(a));
-      const v = trOne(n.getAttribute(key)); n.__tra = Object.assign(n.__tra||{}, {[a]: v}); if (n.getAttribute(a) !== v) n.setAttribute(a, v);
+      const v = numFix(trOne(n.getAttribute(key))); n.__tra = Object.assign(n.__tra||{}, {[a]: v}); if (n.getAttribute(a) !== v) n.setAttribute(a, v);
     }
     for (const c of n.childNodes) trNode(c);
   }
 }
 function applyLang(l){
+  l = +l; if (![0,1,2].includes(l)) l = 0;   /* langue hors bornes (7, -1, texte) : français */
   LANG = l; document.documentElement.lang = ["fr","en","es"][l];
   document.querySelectorAll("[data-lang]").forEach(e => e.hidden = e.dataset.lang !== ["fr","en","es"][l]);
   trNode(document.body);
