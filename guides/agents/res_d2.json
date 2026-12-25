@@ -1,0 +1,19 @@
+{
+ "1453": {"systeme_soumission": "ScholarOne"},
+ "813": {"systeme_soumission": "ScholarOne"},
+ "1629": {"systeme_soumission": "ScholarOne"},
+ "2606": {"resume_mots": 250, "systeme_soumission": "ScholarOne"},
+ "109": {"evaluation": "simple anonyme"},
+ "466": {"evaluation": "double anonyme", "systeme_soumission": "ScholarOne"},
+ "2333": {"systeme_soumission": "ScholarOne"},
+ "517": {"evaluation": "double anonyme"},
+ "463": {"references": "auteur-date (règles de la revue)", "systeme_soumission": "ScholarOne"},
+ "1329": {"systeme_soumission": "ScholarOne"},
+ "2072": {"mots_max": 8000, "systeme_soumission": "ScholarOne"},
+ "2527": {"systeme_soumission": "Editorial Express"},
+ "1278": {"systeme_soumission": "ScholarOne"},
+ "1916": {"evaluation": "double anonyme", "references": "auteur-date (règles de la revue)", "resume_mots": 200, "systeme_soumission": "ScholarOne"},
+ "1393": {"systeme_soumission": "par courriel"},
+ "866": {"systeme_soumission": "ScholarOne"},
+ "1698": {"resume_mots": 150}
+}

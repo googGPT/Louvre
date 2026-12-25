@@ -1,0 +1,17 @@
+{
+ "889": {"references": "auteur-date (règles de la revue)", "systeme_soumission": "ScholarOne"},
+ "790": {"references": "Chicago", "resume_mots": 200},
+ "1623": {"systeme_soumission": "ScholarOne"},
+ "2395": {"references": "Harvard", "resume_mots": 150, "systeme_soumission": "ScholarOne"},
+ "2332": {"references": "auteur-date (règles de la revue)", "systeme_soumission": "ScholarOne"},
+ "424": {"mots_max": 7000, "references": "auteur-date (règles de la revue)", "resume_mots": 250},
+ "1238": {"mots_max": 10000, "references": "auteur-date (règles de la revue)", "systeme_soumission": "ScholarOne"},
+ "2057": {"references": "auteur-date (règles de la revue)", "systeme_soumission": "par courriel"},
+ "588": {"systeme_soumission": "ScholarOne"},
+ "1904": {"references": "auteur-date (règles de la revue)"},
+ "2912": {"references": "Harvard", "systeme_soumission": "ScholarOne"},
+ "724": {"mots_max": 8000, "references": "auteur-date (règles de la revue)", "systeme_soumission": "ScholarOne"},
+ "3086": {"mots_max": 3000, "systeme_soumission": "ScholarOne"},
+ "776": {"systeme_soumission": "ScholarOne"},
+ "1408": {"evaluation": "simple anonyme", "references": "Chicago"}
+}

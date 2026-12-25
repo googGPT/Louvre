@@ -1,0 +1,15 @@
+{
+"1615": {"references": "APA", "systeme_soumission": "ScholarOne"},
+"2335": {"systeme_soumission": "ScholarOne"},
+"1692": {"references": "auteur-date (règles de la revue)", "systeme_soumission": "Editorial Express"},
+"2804": {"resume_mots": 150},
+"381": {"references": "Harvard", "systeme_soumission": "ScholarOne"},
+"1103": {"mots_max": 9000, "resume_mots": 200, "systeme_soumission": "ScholarOne"},
+"2056": {"systeme_soumission": "ScholarOne"},
+"3138": {"references": "auteur-date (règles de la revue)", "systeme_soumission": "ScholarOne"},
+"699": {"resume_mots": 200},
+"2633": {"references": "Chicago", "systeme_soumission": "ScholarOne"},
+"1152": {"resume_mots": 500, "systeme_soumission": "ScholarOne"},
+"1847": {"resume_mots": 250},
+"2911": {"systeme_soumission": "ScholarOne"}
+}

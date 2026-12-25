@@ -1,0 +1,45 @@
+{
+ "2232": {
+  "systeme_soumission": "Editorial Express"
+ },
+ "874": {
+  "mots_max": 10000,
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "ScholarOne"
+ },
+ "1734": {
+  "mots_max": 10000,
+  "systeme_soumission": "ScholarOne"
+ },
+ "341": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "1866": {
+  "evaluation": "double anonyme"
+ },
+ "2154": {
+  "references": "auteur-date (règles de la revue)",
+  "resume_mots": 150
+ },
+ "2537": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "264": {
+  "mots_max": 7000,
+  "references": "APA"
+ },
+ "648": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "1366": {
+  "references": "auteur-date (règles de la revue)",
+  "resume_mots": 150
+ },
+ "2456": {
+  "mots_max": 9000,
+  "references": "auteur-date (règles de la revue)"
+ },
+ "1807": {
+  "references": "style libre à la soumission"
+ }
+}

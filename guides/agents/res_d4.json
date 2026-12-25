@@ -1,0 +1,52 @@
+{
+ "1530": {
+  "references": "Harvard",
+  "systeme_soumission": "ScholarOne"
+ },
+ "1832": {
+  "references": "APA",
+  "systeme_soumission": "ScholarOne"
+ },
+ "344": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "2377": {
+  "evaluation": "simple anonyme",
+  "systeme_soumission": "par courriel"
+ },
+ "3144": {
+  "resume_mots": 150
+ },
+ "2193": {
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "ScholarOne"
+ },
+ "1540": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "2704": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "307": {
+  "references": "Harvard"
+ },
+ "752": {
+  "references": "auteur-date (règles de la revue)",
+  "resume_mots": 200,
+  "systeme_soumission": "ScholarOne"
+ },
+ "1663": {
+  "references": "Harvard"
+ },
+ "3060": {
+  "resume_mots": 250,
+  "systeme_soumission": "ScholarOne"
+ },
+ "1808": {
+  "references": "style libre à la soumission"
+ },
+ "2901": {
+  "references": "Harvard",
+  "resume_mots": 300
+ }
+}
