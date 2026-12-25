@@ -1,0 +1,98 @@
+{
+ "2800": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "507": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "107": {
+  "resume_mots": 100
+ },
+ "3088": {
+  "resume_mots": 125
+ },
+ "1491": {
+  "resume_mots": 200
+ },
+ "2813": {
+  "references": "style libre à la soumission"
+ },
+ "2692": {
+  "references": "IEEE"
+ },
+ "1892": {
+  "evaluation": "simple anonyme"
+ },
+ "74": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "964": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1003": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1026": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1069": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1109": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1141": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2706": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2718": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2858": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2915": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2931": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2958": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2980": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "3012": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1022": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "1311": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "3174": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ }
+}

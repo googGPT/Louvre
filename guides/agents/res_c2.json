@@ -1,0 +1,88 @@
+{
+ "1257": {
+  "evaluation": "double anonyme"
+ },
+ "2044": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "329": {
+  "mots_max": 15000
+ },
+ "562": {
+  "evaluation": "simple anonyme",
+  "references": "auteur-date (règles de la revue)"
+ },
+ "104": {
+  "resume_mots": 100
+ },
+ "1441": {
+  "evaluation": "double anonyme sur option"
+ },
+ "2247": {
+  "references": "Chicago",
+  "resume_mots": 200
+ },
+ "1792": {
+  "references": "auteur-date (règles de la revue)",
+  "resume_mots": 150
+ },
+ "1758": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "980": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "2508": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "986": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "2926": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "936": {
+  "references": "Harvard"
+ },
+ "988": {
+  "references": "Harvard"
+ },
+ "1014": {
+  "references": "Harvard"
+ },
+ "1059": {
+  "references": "Harvard"
+ },
+ "1084": {
+  "references": "Harvard"
+ },
+ "1130": {
+  "references": "Harvard"
+ },
+ "1288": {
+  "references": "Harvard"
+ },
+ "2715": {
+  "references": "Harvard"
+ },
+ "2807": {
+  "references": "Harvard"
+ },
+ "2864": {
+  "references": "Harvard"
+ },
+ "2925": {
+  "references": "Harvard"
+ },
+ "2946": {
+  "references": "Harvard"
+ },
+ "2976": {
+  "references": "Harvard"
+ },
+ "2985": {
+  "references": "Harvard"
+ }
+}

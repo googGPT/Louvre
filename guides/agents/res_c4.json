@@ -1,0 +1,126 @@
+{
+ "1649": {
+  "evaluation": "double anonyme"
+ },
+ "2505": {
+  "references": "style libre à la soumission"
+ },
+ "913": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "1948": {
+  "evaluation": "double anonyme",
+  "references": "auteur-date (règles de la revue)"
+ },
+ "70": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "962": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "994": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1023": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1068": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1097": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1136": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2705": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2717": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2857": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2914": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2930": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2948": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2979": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2993": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2325": {
+  "references": "Chicago",
+  "systeme_soumission": "Editorial Manager"
+ },
+ "106": {
+  "resume_mots": 100
+ },
+ "1377": {
+  "resume_mots": 250
+ },
+ "2449": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "2231": {
+  "mots_max": 10000
+ },
+ "1616": {
+  "mots_max": 10000,
+  "resume_mots": 150,
+  "references": "APA"
+ },
+ "2125": {
+  "references": "style libre à la soumission"
+ },
+ "2175": {
+  "resume_mots": 150
+ },
+ "2889": {
+  "references": "APA"
+ },
+ "573": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "2263": {
+  "evaluation": "double anonyme"
+ },
+ "1015": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "1133": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "2929": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "1700": {
+  "evaluation": "double anonyme"
+ }
+}

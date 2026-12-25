@@ -1,0 +1,103 @@
+{
+ "116": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "976": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1007": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1032": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1073": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1113": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1147": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2708": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2720": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2861": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2917": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2943": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2961": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2982": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "3014": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1935": {
+  "evaluation": "double anonyme",
+  "references": "auteur-date (règles de la revue)"
+ },
+ "920": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "31": {
+  "systeme_soumission": "ScholarOne"
+ },
+ "2530": {
+  "resume_mots": 250
+ },
+ "2677": {
+  "references": "style libre à la soumission"
+ },
+ "2745": {
+  "systeme_soumission": "par courriel"
+ },
+ "3153": {
+  "mots_max": 6000,
+  "resume_mots": 250
+ },
+ "778": {
+  "evaluation": "double anonyme"
+ },
+ "1631": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "1055": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "728": {
+  "resume_mots": 150,
+  "references": "Harvard",
+  "systeme_soumission": "par courriel"
+ },
+ "2169": {
+  "evaluation": "simple anonyme"
+ }
+}

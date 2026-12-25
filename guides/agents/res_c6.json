@@ -1,0 +1,92 @@
+{
+ "1926": {
+  "evaluation": "double anonyme",
+  "references": "auteur-date (règles de la revue)"
+ },
+ "919": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "108": {
+  "resume_mots": 100
+ },
+ "1814": {
+  "evaluation": "double anonyme",
+  "references": "Chicago"
+ },
+ "1527": {
+  "mots_max": 7500
+ },
+ "2853": {
+  "systeme_soumission": "Editorial Manager"
+ },
+ "694": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "844": {
+  "systeme_soumission": "par courriel"
+ },
+ "1043": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "77": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "975": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1006": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1031": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1071": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1110": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1143": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2707": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2719": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2859": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2916": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2942": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2959": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2981": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "3013": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "700": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "977": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1011": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1038": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1078": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1123": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "1149": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2709": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2721": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2862": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2923": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2944": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2973": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2983": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "3022": {
+  "mots_max": 7000,
+  "references": "Harvard"
+ },
+ "2782": {
+  "systeme_soumission": "par courriel"
+ },
+ "2397": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "490": {
+  "resume_mots": 250
+ },
+ "201": {
+  "references": "Chicago",
+  "resume_mots": 250
+ },
+ "2074": {
+  "resume_mots": 500
+ },
+ "2840": {
+  "references": "Chicago",
+  "resume_mots": 250
+ },
+ "91": {
+  "mots_max": 15000,
+  "references": "auteur-date (règles de la revue)"
+ },
+ "2190": {
+  "systeme_soumission": "par courriel"
+ },
+ "2695": {
+  "references": "IEEE"
+ },
+ "2500": {
+  "systeme_soumission": "OJS (site de la revue)"
+ },
+ "1374": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "3156": {
+  "mots_max": 6000,
+  "references": "APA",
+  "resume_mots": 250
+ },
+ "1203": {
+  "systeme_soumission": "par courriel"
+ },
+ "1320": {
+  "evaluation": "double anonyme"
+ },
+ "1596": {
+  "mots_max": 25000
+ },
+ "2075": {
+  "references": "auteur-date (règles de la revue)"
+ },
+ "908": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "1060": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme"
+ },
+ "1470": {
+  "mots_max": 8000,
+  "resume_mots": 100
+ },
+ "2070": {
+  "systeme_soumission": "par courriel"
+ }
+}

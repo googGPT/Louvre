@@ -1,0 +1,149 @@
+{
+ "1588": {
+  "resume_mots": 100,
+  "page": "https://www.journals.uchicago.edu/journals/jole/instruct"
+ },
+ "2442": {
+  "resume_mots": 100,
+  "page": "https://www.aeaweb.org/journals/aer/submissions"
+ },
+ "1511": {
+  "evaluation": "simple anonyme",
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://www.journals.uchicago.edu/journals/jhc/instruct"
+ },
+ "105": {
+  "resume_mots": 100,
+  "page": "https://www.aeaweb.org/journals/pol/submissions"
+ },
+ "1443": {
+  "evaluation": "double anonyme sur option",
+  "page": "https://www.apa.org/pubs/journals/xlm/submit"
+ },
+ "959": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "993": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "1016": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "1065": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "1089": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "1134": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2641": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2716": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2834": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2905": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2928": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2947": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2978": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "2986": {
+  "mots_max": 7000,
+  "references": "Harvard",
+  "page": "https://inderscience.com/info/inauthors/author_mp.php"
+ },
+ "1240": {
+  "systeme_soumission": "ScholarOne",
+  "page": "https://www.degruyterbrill.com/publication/journal_key/JAFIO/downloadAsset/JAFIO_Instructions%20for%20Authors%20JAFIO.pdf"
+ },
+ "2408": {
+  "references": "Chicago",
+  "page": "https://www.degruyterbrill.com/publication/journal_key/SNDE/downloadAsset/SNDE_Instructions_for_Authors.pdf"
+ },
+ "493": {
+  "mots_max": 2500,
+  "evaluation": "double anonyme",
+  "page": "https://aaahq.org/Research/Journals/Current-Issues-in-Auditing"
+ },
+ "1986": {
+  "resume_mots": 100,
+  "page": "https://www.journals.uchicago.edu/journals/ntj/instruct"
+ },
+ "1535": {
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://journalsojs3.fe.up.pt/index.php/jim/about/submissions"
+ },
+ "2826": {
+  "references": "auteur-date (règles de la revue)",
+  "systeme_soumission": "OJS (site de la revue)",
+  "page": "https://reunido.uniovi.es/index.php/EBL/about/submissions"
+ },
+ "275": {
+  "mots_max": 20000,
+  "page": "https://taxinstitute.com.au/resources/journals/australian-tax-forum"
+ },
+ "558": {
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://www.epw.in/style-sheet.html"
+ },
+ "1867": {
+  "references": "Chicago",
+  "page": "https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/6b6f74a3-306b-404b-bfb2-0ce693e482fb/Labor%20Style%20Guide_rev2.pdf"
+ },
+ "1918": {
+  "references": "auteur-date (règles de la revue)",
+  "page": "https://static.francoangeli.it/fa-contenuti/riviste/nr/maco-norme.pdf"
+ },
+ "1072": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme",
+  "page": "https://www.igi-global.com/publish/contributor-resources/before-you-write/"
+ },
+ "2927": {
+  "mots_max": 7000,
+  "evaluation": "double anonyme",
+  "page": "https://www.igi-global.com/publish/contributor-resources/before-you-write/"
+ },
+ "1058": {
+  "mots_max": 7000,
+  "page": "https://www.igi-global.com/publish/contributor-resources/journal-guidelines-for-submission/?titleid=0"
+ }
+}
