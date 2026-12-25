@@ -1,0 +1,324 @@
+{
+ "_lisez_moi": "Règles appliquées par guides/nettoyage.py à chaque mise à jour (update.sh, après build_data.py et appliquer_corrections.py). Chaque valeur vient d'une source citée ; ce qui n'est pas vérifiable est marqué « à vérifier » dans la fiche, jamais deviné.",
+ "verifie_le": "2026-12-25",
+ "motcles_liste_noire": {
+  "_note": "Expressions régulières testées sur chaque mot-clé (forme racinisée, avant affichage). « motifs » : formules d'éditeur et rubriques de résumés, retirées partout. « motifs_si_formules » : termes ambigus (thèmes réels dans certaines revues), retirés seulement si la revue a déjà au moins une formule de la première liste. « mots_vides_autres_langues » : mots grammaticaux (français, espagnol, portugais, allemand) ; un mot-clé qui en contient un est retiré quand la revue en a au moins deux (revue non anglophone).",
+  "motifs": [
+   "\\bjel\\b",
+   "\\bpercent\\b",
+   "^summary\\b",
+   "\\bsummary$",
+   "^availab",
+   "\\bavailabl\\b",
+   "\\bsee text\\b",
+   "\\bcit text\\b",
+   "^sourc cit",
+   "^sourc identifi",
+   "^public sourc",
+   "^supplement",
+   " supplement",
+   "appendix",
+   "appendic",
+   "^publish onlin",
+   "^onlin appendix",
+   "^onlin supplement",
+   "^material onlin",
+   "^oxford university",
+   "^oxford$",
+   "university pres",
+   "^pres$",
+   "\\bintroduction\\b",
+   "^conclusion$",
+   "^keyword",
+   "^journal$",
+   "^paper$",
+   "^vol$",
+   "\\bltd\\b",
+   "^best author",
+   "^author demonstrat",
+   "^author propos",
+   "^author knowledg",
+   "^author estimat",
+   "^author discuss",
+   "^author analys",
+   "^author publish",
+   " author$",
+   "web site",
+   "\\bfurnish",
+   "^file availabl",
+   "^substantially$",
+   "special issu",
+   "special section",
+   "^editor\\b",
+   "\\beditorial\\b",
+   "^article$",
+   "^publish$",
+   "^publish open",
+   "^summary firm",
+   "^limitations?$",
+   "^limitations? implication",
+   "\\bpsycinfo\\b",
+   "^apas?$",
+   "^apa psycinfo",
+   "rights reserv",
+   "^database record"
+  ],
+  "motifs_si_formules": [
+   "^classification$",
+   "^accept$",
+   "^file$",
+   "^material$",
+   "^cit$",
+   "^final$",
+   "^data availabl",
+   "^text$",
+   "^code$",
+   "^grant$",
+   "^fund work",
+   "^work support",
+   "^support grant",
+   "^funding\\b",
+   "^science foundation",
+   "^national science",
+   "^science business"
+  ],
+  "mots_vides_autres_langues": [
+   "de",
+   "des",
+   "du",
+   "la",
+   "le",
+   "les",
+   "un",
+   "une",
+   "que",
+   "qui",
+   "dans",
+   "sur",
+   "pour",
+   "par",
+   "est",
+   "sont",
+   "avec",
+   "entre",
+   "aux",
+   "ces",
+   "cette",
+   "leur",
+   "leurs",
+   "nous",
+   "plus",
+   "ont",
+   "pas",
+   "ses",
+   "sous",
+   "mais",
+   "au",
+   "se",
+   "ne",
+   "cet",
+   "elle",
+   "ils",
+   "lors",
+   "ainsi",
+   "peut",
+   "deux",
+   "comme",
+   "dont",
+   "del",
+   "los",
+   "las",
+   "para",
+   "como",
+   "una",
+   "por",
+   "con",
+   "uma",
+   "nos",
+   "pelo",
+   "pela",
+   "sua",
+   "seu",
+   "ao",
+   "der",
+   "die",
+   "das",
+   "und",
+   "mit",
+   "von",
+   "zur",
+   "den",
+   "dem",
+   "ist"
+  ]
+ },
+ "editeurs_variantes": {
+  "_note": "Même éditeur écrit de deux façons : on garde une seule forme.",
+  "NeilsonJournals Publishing": "Neilson Journals Publishing",
+  "DeGruyter Open": "De Gruyter Open"
+ },
+ "editeurs_transferts": {
+  "_note": "Transferts d'éditeur confirmés par deux sources indépendantes le 2026-12-25 : fiche OpenAlex du jour (host_organization_name) ET éditeur du dernier article déposé chez Crossref (DOI cité). Appliqué seulement si la fiche porte encore l'ancien éditeur.",
+  "419": {
+   "t": "Communication Theory",
+   "ancien": "Wiley",
+   "nouveau": "Oxford University Press",
+   "preuve": "Crossref 10.1093/ct/qtag020 (2026-12-16)",
+   "url": "https://academic.oup.com/ct"
+  },
+  "676": {
+   "t": "EURO Journal on Transportation and Logistics",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Elsevier BV",
+   "preuve": "Crossref 10.1016/j.ejtl.2026.100189 (2027)"
+  },
+  "697": {
+   "t": "European Journal of Information Systems",
+   "ancien": "Palgrave Macmillan",
+   "nouveau": "Taylor & Francis",
+   "preuve": "Crossref 10.1080/0960085x.2026.2780852 (2026-12-23)"
+  },
+  "709": {
+   "t": "European Journal of Political Research",
+   "ancien": "Wiley",
+   "nouveau": "Cambridge University Press",
+   "preuve": "Crossref 10.1017/s1475676526102102 (2026-12-21)"
+  },
+  "735": {
+   "t": "Experimental Economics",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Cambridge University Press",
+   "preuve": "Crossref 10.1017/eec.2026.10064 (2026-12-22)"
+  },
+  "743": {
+   "t": "Federal Law Review",
+   "ancien": "SAGE Publishing",
+   "nouveau": "Cambridge University Press",
+   "preuve": "Crossref 10.1017/fed.2025.10013 (2026)"
+  },
+  "793": {
+   "t": "German Economic Review",
+   "ancien": "Wiley",
+   "nouveau": "De Gruyter",
+   "preuve": "Crossref 10.1515/ger-2026-0063 (2026-12-22)",
+   "url": "https://www.degruyterbrill.com/journal/key/ger/html"
+  },
+  "1397": {
+   "t": "Journal of Economic Science Association",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Cambridge University Press",
+   "preuve": "Crossref 10.1017/esa.2026.10037 (2026-11-30)"
+  },
+  "1709": {
+   "t": "Journal of Real Estate Literature",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Taylor & Francis",
+   "preuve": "Crossref 10.1080/09277544.2026.2740379 (2026-10-28)"
+  },
+  "1741": {
+   "t": "Journal of Small Business Management",
+   "ancien": "Wiley",
+   "nouveau": "Taylor & Francis",
+   "preuve": "Crossref 10.1080/00472778.2026.2764226 (2026-12-22)"
+  },
+  "1804": {
+   "t": "Journal of the Operational Research Society",
+   "ancien": "Palgrave Macmillan",
+   "nouveau": "Taylor & Francis",
+   "preuve": "Crossref 10.1080/01605682.2026.2766338 (2026-12-22)"
+  },
+  "2120": {
+   "t": "Production and Operations Management",
+   "ancien": "Wiley",
+   "nouveau": "SAGE Publishing",
+   "preuve": "Crossref 10.1177/10591478261520815 (2026-12-22)"
+  },
+  "2289": {
+   "t": "Security Dialogue",
+   "ancien": "SAGE Publishing",
+   "nouveau": "Oxford University Press",
+   "preuve": "Crossref, éditeur du dernier article : Oxford University Press (2025-11-28)"
+  },
+  "2620": {
+   "t": "Voluntas: International Journal of Voluntary and Non-Profit Organizations",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Cambridge University Press",
+   "preuve": "Crossref 10.1017/s0957876526001154 (2026-12-23)"
+  },
+  "2728": {
+   "t": "Journal of Computer-Mediated Communication",
+   "ancien": "Wiley",
+   "nouveau": "Oxford University Press",
+   "preuve": "Crossref 10.1093/jcmc/zmag025 (2026-10-08)",
+   "url": "https://academic.oup.com/jcmc"
+  },
+  "2739": {
+   "t": "Journal of Industrial Ecology",
+   "ancien": "Wiley",
+   "nouveau": "Springer Science+Business Media",
+   "preuve": "Crossref 10.1007/s44498-026-00202-0 (2026-12-16)",
+   "url": "https://link.springer.com/journal/44498"
+  },
+  "3003": {
+   "t": "EURO Journal on Computational Optimization",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Elsevier BV",
+   "preuve": "Crossref 10.1016/j.ejco.2026.100154 (2027)"
+  },
+  "3011": {
+   "t": "EURO Journal on Decision Processes",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Elsevier BV",
+   "preuve": "Crossref 10.1016/j.ejdp.2026.100078 (2027)"
+  },
+  "3033": {
+   "t": "Psychometrika",
+   "ancien": "Springer Science+Business Media",
+   "nouveau": "Cambridge University Press",
+   "preuve": "Crossref 10.1017/psy.2026.10170 (2026-12-18)"
+  },
+  "3044": {
+   "t": "Australian Journal of Psychology",
+   "ancien": "Wiley",
+   "nouveau": "Taylor & Francis",
+   "preuve": "Crossref 10.1080/00049530.2026.2763226 (2026-12-21)"
+  },
+  "3114": {
+   "t": "Journal of Public Affairs Education",
+   "ancien": "Taylor & Francis",
+   "nouveau": "SAGE Publishing",
+   "preuve": "Crossref 10.1177/15236803261506029 (2026-12-24)"
+  }
+ },
+ "editeurs_exceptions": {
+  "_note": "Revues dont l'éditeur affiché ne doit pas suivre OpenAlex. IJTC : exception demandée, MAIS OpenAlex et Crossref (10.1080/20565607.2026.2774198, 2026-12-21) indiquent Taylor & Francis : à vérifier.",
+  "1140": {
+   "t": "International Journal of Tourism Cities",
+   "garder": "Emerald Publishing Limited",
+   "note": "Éditeur à vérifier : OpenAlex et Crossref (articles de décembre 2026) indiquent Taylor & Francis."
+  }
+ },
+ "notes": {
+  "_note": "Notes affichées dans l'encadré « Correction » de la fiche (champ nt). Ne retire pas la revue des listes.",
+  "1974": {
+   "t": "MIT Sloan Management Review",
+   "note": "Arrêt de la publication annoncé en 2026 d'après un blog ; information non confirmée par la revue : à vérifier avant de soumettre."
+  }
+ },
+ "appels_a_retirer": {
+  "_note": "Appels qui ne sont pas des numéros spéciaux de la revue (titre exact ou motif). Les appels de conférence génériques sont aussi retirés par règle (titre avec conference/workshop/symposium sans lien « special issue »).",
+  "1219": [
+   {
+    "motif": "^\\d{4} JAE Call for Papers$",
+    "raison": "appel de la conférence annuelle JAE, pas un numéro spécial"
+   }
+  ]
+ },
+ "titres": {
+  "_note": "Corrections de casse sûres (titre officiel). Les sous-titres en minuscules et les titres français en casse de phrase sont corrects et ne sont pas touchés.",
+  "management revue": "Management Revue",
+  "Canadian journal of nonprofit and social economy research": "Canadian Journal of Nonprofit and Social Economy Research",
+  "European Work and Organizational Psychology in practice": "European Work and Organizational Psychology in Practice",
+  "Revue Internationale Pme (ripme)": "Revue Internationale PME (RIPME)"
+ }
+}

@@ -19,4 +19,6 @@ python3 years.py                                    # nombre d'articles par ann�
 # 3. Fichiers du site
 python3 build_data.py                               # site/data/journaux.json et corpus.json
 python3 guides/appliquer_corrections.py                # corrections d'accès vérifiées (DOAJ, OpenAlex)
+python3 guides/cache_openalex.py || echo "Cache OpenAlex non rafraîchi (réseau) : l'ancien cache sert de secours"
+python3 guides/nettoyage.py                            # règles de nettoyage rejouées (ISSN, frais, accès, adresses, éditeurs, mots-clés, appels)
 echo "Terminé : $(date)"

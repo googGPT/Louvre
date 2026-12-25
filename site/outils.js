@@ -35,9 +35,9 @@ function outilsShell(){
   sec.addEventListener("click", e => { const b = e.target.closest("[data-ot]"); if (b) { OT.tab = b.dataset.ot; renderOutils(); } });
 }
 function rankSelects(p){
-  return `<div class="fgroup"><label for="${p}fn">FNEGE au moins</label><select id="${p}fn"><option value="">—</option>${FN_ORD.map(x=>`<option>${x}</option>`).join("")}</select></div>
-  <div class="fgroup"><label for="${p}ajg">AJG au moins</label><select id="${p}ajg"><option value="">—</option>${AJG_ORD.map(x=>`<option>${x}</option>`).join("")}</select></div>
-  <div class="fgroup"><label for="${p}abdc">ABDC au moins</label><select id="${p}abdc"><option value="">—</option>${ABDC_ORD.map(x=>`<option>${x}</option>`).join("")}</select></div>`;
+  return `<div class="fgroup"><label for="${p}fn">FNEGE au moins</label><select id="${p}fn"><option value="">—</option>${FN_ORD.map(x=>`<option value="${x}">${x}</option>`).join("")}</select></div>
+  <div class="fgroup"><label for="${p}ajg">AJG au moins</label><select id="${p}ajg"><option value="">—</option>${AJG_ORD.map(x=>`<option value="${x}">${x}</option>`).join("")}</select></div>
+  <div class="fgroup"><label for="${p}abdc">ABDC au moins</label><select id="${p}abdc"><option value="">—</option>${ABDC_ORD.map(x=>`<option value="${x}">${x}</option>`).join("")}</select></div>`;
 }
 const rankPass = (j, p) => rankOK(j.fn, FN_ORD, $("#"+p+"fn").value) && rankOK(j.ajg, AJG_ORD, $("#"+p+"ajg").value) && rankOK(j.abdc, ABDC_ORD, $("#"+p+"abdc").value);
 
@@ -64,7 +64,7 @@ function oFiltres(){
     <div class="fgroup"><label class="ck"><input type="checkbox" id="of_free"> Écarter les revues à frais de soumission</label></div>
     <div class="fgroup"><label for="of_apc">APC maximum (USD)</label><input type="number" id="of_apc" min="0" step="500" placeholder="sans limite"><small class="note">Les revues en accès ouvert dont l'APC est inconnu sont écartées.</small></div>
     <div class="fgroup"><label class="ck"><input type="checkbox" id="of_oa"> Libre accès complet seulement</label></div>
-    <div class="fgroup"><label for="of_eval">Évaluation</label><select id="of_eval"><option value="">Peu importe</option><option>double anonyme</option><option>simple anonyme</option><option>triple anonyme</option><option>ouverte</option></select></div>
+    <div class="fgroup"><label for="of_eval">Évaluation</label><select id="of_eval"><option value="">Peu importe</option>${EV_OPT.map(x=>`<option value="${x}">${x}</option>`).join("")}</select></div>
     <div class="fgroup"><label for="of_words">Mon article fait (mots)</label><input type="number" id="of_words" min="0" step="500" placeholder="ex. 9000"></div>
     <div class="fgroup"><label for="of_d1">1re décision en moins de (jours)</label><input type="number" id="of_d1" min="0" step="10"></div>
     <div class="fgroup"><label for="of_ar">Taux d'acceptation d'au moins (%)</label><input type="number" id="of_ar" min="0" max="100" step="1"></div>
@@ -89,7 +89,7 @@ function oFiltres(){
       if (g.statut_revue) return false;
       if (known && !isReal(g)) return false;
       if (free && !feeFree(j, g)) return false;
-      if (apc != null) { const a = j.apc ?? (/^(\d+) USD/.exec(g.apc||"")||[])[1]; if (a != null ? +a > apc : apcUnknown(j)) return false; }
+      if (apcExcl(j, apc)) return false;   /* même règle que le catalogue et « Trouver mon journal » */
       if (oa && g.modele_acces !== "libre accès complet" && !(j.oa||"").startsWith("Accès ouvert") && !(j.oa||"").startsWith("Diamant")) return false;
       if (ev && !(g.evaluation||"").startsWith(ev)) return false;
       if (w && !(wmax(g) >= w)) return false;
@@ -111,7 +111,7 @@ function exportCSV(list, name){
   saveFile(name, [head.map(q).join(";"), ...rows].join("\n"));
 }
 function miniFacts(i){ const g = gOf(i), out = [];
-  if (wmax(g)) out.push(`${g.mots_max} mots max.`); if (g.evaluation) out.push(g.evaluation);
+  if (wmax(g)) out.push(`${nf(g.mots_max)} mots max.`); if (g.evaluation) out.push(g.evaluation);
   if (d1(g) != null) out.push(`1re décision ~${d1(g)} j${d1(g) <= 7 ? " (tri éditorial rapide)" : ""}`); if (taux(g) != null) out.push(`${taux(g)} % acceptés`);
   return out.length ? `<div class="note" style="margin-top:4px">${esc(out.join(" · "))}</div>` : ""; }
 
@@ -119,7 +119,7 @@ function miniFacts(i){ const g = gOf(i), out = [];
 const REFS = ["APA","Harvard","Chicago","Vancouver","IEEE","auteur-date (règles de la revue)"];
 function gaps(g, m){
   const out = [];
-  if (wmax(g) && m.w > g.mots_max) out.push(`couper ${(m.w - g.mots_max).toLocaleString("fr-FR")} mots (limite ${g.mots_max})`);
+  if (wmax(g) && m.w > g.mots_max) out.push(`couper ${(m.w - g.mots_max).toLocaleString("fr-FR")} mots (limite ${nf(g.mots_max)})`);
   if (num(g.resume_mots) && m.ab > g.resume_mots) out.push(`résumé à ${g.resume_mots} mots (−${m.ab - g.resume_mots})`);
   const kr = kwRange(g.mots_cles); if (kr && m.kw && (m.kw < kr[0] || m.kw > kr[1])) out.push(kr[0] === kr[1] ? `${kr[0]} mots-clés` : `${kr[0]}–${kr[1]} mots-clés`);
   if (g.references && m.ref && g.references !== m.ref && !/^style libre/.test(g.references)) out.push(`passer en ${g.references}`);
@@ -134,7 +134,7 @@ function oManuscrit(){
     <div class="fgroup"><label for="om_w">Nombre de mots (texte complet)</label><input type="number" id="om_w" value="9000" step="250" min="0"></div>
     <div class="fgroup"><label for="om_ab">Mots du résumé</label><input type="number" id="om_ab" value="200" step="10" min="0"></div>
     <div class="fgroup"><label for="om_kw">Nombre de mots-clés</label><input type="number" id="om_kw" value="5" min="0"></div>
-    <div class="fgroup"><label for="om_ref">Style de références actuel</label><select id="om_ref"><option value="">—</option>${REFS.map(r=>`<option>${r}</option>`).join("")}</select></div>
+    <div class="fgroup"><label for="om_ref">Style de références actuel</label><select id="om_ref"><option value="">—</option>${REFS.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join("")}</select></div>
     <div class="fgroup"><label class="ck"><input type="checkbox" id="om_hl"> J'ai des highlights</label><label class="ck"><input type="checkbox" id="om_ga"> J'ai un résumé graphique</label><label class="ck"><input type="checkbox" id="om_st"> Mon résumé est structuré</label><label class="ck"><input type="checkbox" id="om_jel"> J'ai des codes JEL</label></div>
     ${rankSelects("om_")}
     <div class="fgroup"><label class="ck"><input type="checkbox" id="om_free"> Écarter les revues à frais de soumission</label></div>
@@ -174,7 +174,7 @@ function oChecklist(){
     if (i == null) { $("#oc_out").innerHTML = `<p class="note">Choisissez une revue dans la liste.</p>`; return; }
     OT.chk = i; const j = J[i], g = gOf(i), it = [];
     const add = (cond, txt) => { if (cond) it.push(txt); };
-    add(wmax(g), `Longueur : ${g.mots_max} mots au maximum`); add(num(g.pages_max), `Longueur : ${g.pages_max} pages au maximum`);
+    add(wmax(g), `Longueur : ${nf(g.mots_max)} mots au maximum`); add(num(g.pages_max), `Longueur : ${nf(g.pages_max)} pages au maximum`);
     add(num(g.resume_mots), `Résumé : ${g.resume_mots} mots au maximum${g.resume_structure==="obligatoire"?", structuré":""}`);
     add(g.mots_cles, `Mots-clés : ${g.mots_cles}`); add(g.codes_jel, "Codes JEL");
     add(g.highlights === "obligatoire", "Highlights (points clés)"); add(g.resume_graphique === "obligatoire", "Résumé graphique");
@@ -202,7 +202,7 @@ function oChecklist(){
 
 /* ---------- 4. Cascade de soumissions ---------- */
 function picker(listKey, max, onChange){
-  return `<div style="display:flex;gap:8px;flex-wrap:wrap"><input type="text" class="pick" list="otitles" id="pk_${listKey}" placeholder="Ajouter une revue…" aria-label="Ajouter une revue…">
+  return `<div class="pickrow" style="display:flex;gap:8px;flex-wrap:wrap"><input type="text" class="pick" list="otitles" id="pk_${listKey}" placeholder="Ajouter une revue…" aria-label="Ajouter une revue…">
     <button type="button" class="btn" id="pkb_${listKey}">Ajouter</button><button type="button" class="btn ghost" id="pkf_${listKey}">Ajouter mes favoris</button><button type="button" class="btn ghost" id="pkc_${listKey}">Vider</button></div>`;
 }
 function bindPicker(listKey, max, cb){
@@ -233,7 +233,7 @@ function oCascade(){
     const tbl = (s, label) => { const st = cascadeStats(s);
       return `<h3 style="margin-top:12px">${label}</h3><div class="tablewrap"><table><thead><tr><th>#</th><th>Revue</th><th>Taux</th><th>Délai (j)</th><th>Accepté à cette étape</th><th>Accepté au plus tard ici</th><th>Jours cumulés si refus</th><th></th></tr></thead><tbody>${
         st.rows.map((r, k) => `<tr><td>${k+1}</td><td>${esc(J[r.i].t)}</td><td>${esc(taux(gOf(r.i)) ?? "?")} %</td><td>${esc(dRev(gOf(r.i)) ?? "?")}</td><td>${(r.pAcc*100).toFixed(0)} %</td><td><b>${(r.cumP*100).toFixed(0)} %</b></td><td>${r.t}</td><td>${label.startsWith("Votre")?`<button type="button" class="btn ghost" data-up="${k}" title="Monter" aria-label="Monter">↑</button> <button type="button" class="btn ghost" data-rm="${k}" title="Retirer" aria-label="Retirer">✕</button>`:""}</td></tr>`).join("")}</tbody></table></div>
-      <p>Probabilité d'être accepté dans l'une de ces revues : <b>${(st.pAll*100).toFixed(0)} %</b>. Temps moyen passé en évaluation avant acceptation ou fin de liste : <b>${Math.round(st.eT)} jours</b> (≈ ${(st.eT/30.4).toFixed(1)} mois, hors temps de révision).</p>`; };
+      <p>Probabilité d'être accepté dans l'une de ces revues : <b>${(st.pAll*100).toFixed(0)} %</b>. Temps moyen passé en évaluation avant acceptation ou fin de liste : <b>${Math.round(st.eT)} jours</b> (≈ ${nf(st.eT/30.4, 1)} mois, hors temps de révision).</p>`; };
     const fast = [...seq].filter(i => taux(gOf(i)) != null && dRev(gOf(i))).sort((a, b) => (taux(gOf(b))/dRev(gOf(b))) - (taux(gOf(a))/dRev(gOf(a))));
     $("#oca_out").innerHTML = tbl(seq, "Votre ordre") + (fast.length > 1 && fast.join() !== seq.join() ? tbl(fast, "Ordre le plus rapide (même liste)") : "")
       + (miss.length ? `<p class="note">Sans taux ou délai publié, comptées comme 0 % et 0 jour : ${miss.map(i => esc(J[i].t)).join(", ")}.</p>` : "")
@@ -255,8 +255,9 @@ function oComparer(){
     const rows = [["pub","Éditeur"],["fn","FNEGE"],["ajg","AJG"],["abdc","ABDC"],["q","Quartile Scopus"], ...GLAB.filter(([k]) => !["source_fiche","consignes_en_ligne"].includes(k))];
     const body = rows.map(([k, l]) => { const v = L.map(i => val(i, k)); if (v.every(x => x == null || x === "")) return "";
       const same = v.every(x => String(x) === String(v[0]));
-      return `<tr><th>${esc(l)}</th>${v.map(x => `<td${same?"":" style=\"background:var(--paper)\""}>${x == null || x === "" ? `<span class="note">—</span>` : esc(String(x))}</td>`).join("")}</tr>`; }).join("");
-    $("#ocm_out").innerHTML = `<div class="tablewrap"><table><thead><tr><th></th>${L.map((i, k) => `<th>${esc(J[i].t)} <button type="button" class="btn ghost" data-crm="${k}" title="Retirer" aria-label="Retirer" style="padding:2px 8px">✕</button></th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>
+      return `<tr><th>${esc(l)}</th>${v.map(x => `<td${same?"":" style=\"background:var(--paper)\""}>${x == null || x === "" ? `<span class="note">—</span>` : esc(typeof x === "number" ? nf(x) : nsp(x))}</td>`).join("")}</tr>`; }).join("");
+    const today = new Date().toLocaleDateString(["fr-FR","en-GB","es-ES"][typeof LANG === "number" ? LANG : 0], { day:"numeric", month:"long", year:"numeric" });
+    $("#ocm_out").innerHTML = `<h2 class="printonly">Comparaison de revues · Atlas Journaux</h2><p class="printonly note">Imprimé le <span class="noi18n">${esc(today)}</span> · données indicatives : vérifiez sur le site officiel de chaque revue.</p><div class="tablewrap"><table><thead><tr><th></th>${L.map((i, k) => `<th>${esc(J[i].t)} <button type="button" class="btn ghost" data-crm="${k}" title="Retirer" aria-label="Retirer" style="padding:2px 8px">✕</button></th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>
       <p class="note">Les lignes surlignées diffèrent entre les revues. « — » : information non trouvée.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn ghost" id="ocm_link">Copier le lien de cette comparaison</button><button type="button" class="btn ghost" id="ocm_csv">Exporter (CSV)</button></div>`;
     $("#ocm_link").onclick = () => { /* dans la page Claude, l'adresse de la page ne se partage pas : on donne le lien du site public */
@@ -272,7 +273,7 @@ function oComparer(){
 /* ---------- 6. Après un refus : revues où le manuscrit repart avec le moins de reformatage ---------- */
 function reformat(a, b){ /* travail pour passer d'un manuscrit prêt pour A à B */
   const out = [];
-  if (wmax(b) && wmax(a) && b.mots_max < a.mots_max) out.push(`couper jusqu'à ${a.mots_max - b.mots_max} mots`);
+  if (wmax(b) && wmax(a) && b.mots_max < a.mots_max) out.push(`couper jusqu'à ${nf(a.mots_max - b.mots_max)} mots`);
   if (num(b.resume_mots) && num(a.resume_mots) && b.resume_mots < a.resume_mots) out.push(`résumé à ${b.resume_mots} mots`);
   if (b.references && a.references && b.references !== a.references && !/^style libre/.test(b.references)) out.push(`références en ${b.references}`);
   if (b.highlights === "obligatoire" && a.highlights !== "obligatoire") out.push("highlights");
@@ -302,7 +303,7 @@ function oRefus(){
 function oSousCote(){
   $("#obody").innerHTML = `<div class="layout"><aside class="filters">${rankSelects("os_")}
     <div class="fgroup"><label class="ck"><input type="checkbox" id="os_free"> Écarter les revues à frais de soumission</label></div>
-    <div class="fgroup"><label for="os_dom">Domaine AJG</label><select id="os_dom"><option value="">Tous</option>${[...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort().map(x=>`<option>${esc(x)}</option>`).join("")}</select></div>
+    <div class="fgroup"><label for="os_dom">Domaine AJG</label><select id="os_dom"><option value="">Tous</option>${[...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort().map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("")}</select></div>
     <p class="note">Score = prestige des classements × taux d'acceptation ÷ délai de 1re décision.</p>
     <p class="cover" style="margin:0"><span>${coverNote()}</span> <span>Ce classement ne compare que ces revues.</span></p></aside>
     <div><div class="tablewrap panel" id="os_out" style="padding:8px 12px"></div></div></div>`;
@@ -310,7 +311,7 @@ function oSousCote(){
     const res = J.filter(j => { const g = gOf(j.i); return taux(g) != null && d1(g) != null && j._p > 0 && rankPass(j, "os_") && (!free || feeFree(j, g)) && (!dom || j.ajgf === dom); })
       .map(j => { const g = gOf(j.i); return { j, s: j._p * taux(g) / Math.max(7, d1(g)) }; }).sort((a, b) => b.s - a.s).slice(0, 60);
     $("#os_out").innerHTML = `<table><thead><tr><th>Revue</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Acceptés</th><th>1re décision</th><th>Frais</th></tr></thead><tbody>${res.map(({ j }) => { const g = gOf(j.i);
-      return `<tr class="row" data-i="${j.i}" style="cursor:pointer"><td><button type="button" class="rt">${esc(j.t)}</button></td><td>${esc(j.fn||"")}</td><td>${esc(j.ajg||"")}</td><td>${esc(j.abdc||"")}</td><td>${esc(taux(g))} %</td><td>${esc(d1(g))} j</td><td>${esc(feeTxt(j, g))}</td></tr>`; }).join("")}</tbody></table>` + (res.length ? "" : `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`);
+      return `<tr class="row" data-i="${j.i}" style="cursor:pointer"><td><button type="button" class="rt">${esc(j.t)}</button></td><td>${esc(j.fn||"")}</td><td>${esc(j.ajg||"")}</td><td>${esc(j.abdc||"")}</td><td>${esc(taux(g))} %</td><td>${esc(d1(g))} j</td><td data-fem>${esc(feeTxt(j, g))}</td></tr>`; }).join("")}</tbody></table>` + (res.length ? "" : `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`);
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
 }
@@ -322,7 +323,7 @@ async function loadAppels(){ if (APPELS) return APPELS; try { APPELS = await (aw
 async function oAppels(){
   const AP = await loadAppels(); if (OT.tab !== "appels" || !$("#obody")) return;
   $("#obody").innerHTML = `<div class="layout"><aside class="filters">${rankSelects("oa_")}
-    <div class="fgroup"><label for="oa_dom">Domaine AJG</label><select id="oa_dom"><option value="">Tous</option>${[...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort().map(x=>`<option>${esc(x)}</option>`).join("")}</select></div>
+    <div class="fgroup"><label for="oa_dom">Domaine AJG</label><select id="oa_dom"><option value="">Tous</option>${[...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort().map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("")}</select></div>
     <div class="fgroup"><label for="oa_q">Mot du titre de l'appel</label><input type="search" id="oa_q" placeholder="ex. climate, AI"></div>
     <p class="note">Appels relevés sur les pages officielles des éditeurs, des revues ou des sociétés savantes, pour les revues FNEGE 1*, 1, 2 et AJG 4*, 4. Liste partielle : certaines pages d'éditeurs (Elsevier, Wiley) n'ont pas pu être lues. Vérifiez toujours la date sur la page de l'appel.</p></aside>
     <div><div class="bar"><span id="oa_count" aria-live="polite" style="font-weight:600;color:var(--ink)"></span><span>${AP_DATE()}</span></div><div class="tablewrap panel" id="oa_out" style="padding:8px 12px"></div></div></div>`;

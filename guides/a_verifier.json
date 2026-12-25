@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-25",
+ "revues": {
+  "33": {
+   "t": "Accounting, Organizations and Society",
+   "points": [
+    "Délai soumission → acceptation de 920 j : à vérifier"
+   ]
+  },
+  "239": {
+   "t": "Auditing: A Journal of Practice and Theory",
+   "points": [
+    "Délai soumission → acceptation de 783 j : à vérifier"
+   ]
+  },
+  "421": {
+   "t": "Communications in Transportation Research",
+   "points": [
+    "APC à vérifier : la page de la revue indique « aucun » alors qu'OpenAlex indique 1250 USD"
+   ]
+  },
+  "486": {
+   "t": "Critical Perspectives on Accounting",
+   "points": [
+    "Délai soumission → acceptation de 762 j : à vérifier"
+   ]
+  },
+  "735": {
+   "t": "Experimental Economics",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (Springer Science+Business Media) : nouvelle adresse chez Cambridge University Press à vérifier"
+   ]
+  },
+  "743": {
+   "t": "Federal Law Review",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (SAGE Publishing) : nouvelle adresse chez Cambridge University Press à vérifier"
+   ]
+  },
+  "1090": {
+   "t": "International Journal of Operations & Production Management",
+   "points": [
+    "appel « Reshaping Organisations and Supply Chains in a Polycrisis Er… » retiré : même appel publié par British Journal of Management ; appel conjoint possible"
+   ]
+  },
+  "1140": {
+   "t": "International Journal of Tourism Cities",
+   "points": [
+    "Éditeur à vérifier : OpenAlex et Crossref (articles de décembre 2026) indiquent Taylor & Francis."
+   ]
+  },
+  "1310": {
+   "t": "Journal of Case Studies",
+   "points": [
+    "ISSN 2328-700X retiré : ce n'est pas un ISSN valide (somme de contrôle) ; ISSN correct à vérifier"
+   ]
+  },
+  "1397": {
+   "t": "Journal of Economic Science Association",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (Springer Science+Business Media) : nouvelle adresse chez Cambridge University Press à vérifier"
+   ]
+  },
+  "1634": {
+   "t": "Journal of Medical Economics",
+   "points": [
+    "taux d'acceptation 69%"
+   ]
+  },
+  "1711": {
+   "t": "Journal of Real Estate Practice and Education",
+   "points": [
+    "taux d'acceptation 92%"
+   ]
+  },
+  "1741": {
+   "t": "Journal of Small Business Management",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (Wiley) : nouvelle adresse chez Taylor & Francis à vérifier"
+   ]
+  },
+  "1768": {
+   "t": "Journal of Statistics and Data Science Education",
+   "points": [
+    "Modèle d'accès à vérifier : la page de la revue indique un APC (925 GBP) alors qu'OpenAlex et le DOAJ n'en indiquent pas"
+   ]
+  },
+  "1974": {
+   "t": "MIT Sloan Management Review",
+   "points": [
+    "Arrêt de la publication annoncé en 2026 d'après un blog ; information non confirmée par la revue : à vérifier avant de soumettre."
+   ]
+  },
+  "2046": {
+   "t": "Organization Theory",
+   "points": [
+    "Modèle d'accès à vérifier : la page de la revue indique un APC (750 USD) alors qu'OpenAlex et le DOAJ n'en indiquent pas"
+   ]
+  },
+  "2120": {
+   "t": "Production and Operations Management",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (Wiley) : nouvelle adresse chez SAGE Publishing à vérifier"
+   ]
+  },
+  "2199": {
+   "t": "Research in Hospitality Management",
+   "points": [
+    "taux d'acceptation 70%"
+   ]
+  },
+  "2289": {
+   "t": "Security Dialogue",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (SAGE Publishing) : nouvelle adresse chez Oxford University Press à vérifier"
+   ]
+  },
+  "2369": {
+   "t": "Stanford Social Innovation Review",
+   "points": [
+    "ISSN 1542-7009 retiré : ce n'est pas un ISSN valide (somme de contrôle) ; ISSN correct à vérifier"
+   ]
+  },
+  "2381": {
+   "t": "Statistics & Probability Letters",
+   "points": [
+    "résumé 40 mots"
+   ]
+  },
+  "2440": {
+   "t": "The Accounting Review",
+   "points": [
+    "Délai soumission → acceptation de 739 j : à vérifier"
+   ]
+  },
+  "2794": {
+   "t": "Schmalenbach Journal of Business Research",
+   "points": [
+    "Modèle d'accès à vérifier : la page de la revue indique un APC (2750 USD) alors qu'OpenAlex et le DOAJ n'en indiquent pas"
+   ]
+  },
+  "3114": {
+   "t": "Journal of Public Affairs Education",
+   "points": [
+    "Adresse du site encore chez l'ancien éditeur (Taylor & Francis) : nouvelle adresse chez SAGE Publishing à vérifier"
+   ]
+  },
+  "3148": {
+   "t": "International Sociology",
+   "points": [
+    "résumé 40 mots"
+   ]
+  }
+ }
+}
