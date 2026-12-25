@@ -92,7 +92,8 @@ function oFiltres(){
   $("#of_csv").onclick = () => exportCSV(OT.lastList || [], "atlas_revues.csv");
 }
 function exportCSV(list, name){
-  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  /* Sécurité : un texte qui commence par = + - ou @ serait lu comme une formule par Excel ; on le fait précéder d'une apostrophe. Les nombres ne changent pas. */
+  const q = v => { let x = String(v ?? ""); if (typeof v === "string" && /^[=+@\t\r]|^-(?!\d+([.,]\d+)?$)/.test(x)) x = "'" + x; return `"${x.replace(/"/g, '""')}"`; };
   const head = ["Revue","ISSN","Éditeur","FNEGE","AJG","ABDC","Scopus","Mots max","Évaluation","Frais de soumission","APC","1re décision (j)","Taux d'acceptation","Guide officiel"];
   const rows = list.map(j => { const g = gOf(j.i); return [j.t, (j.is||[]).join(" / "), j.pub, j.fn, j.ajg, j.abdc, j.q, g.mots_max, g.evaluation, g.frais_soumission, g.apc || (j.apc ? j.apc + " USD" : ""), d1(g), g.taux_acceptation, g.page].map(q).join(";"); });
   saveFile(name, [head.map(q).join(";"), ...rows].join("\n"));
@@ -171,7 +172,7 @@ function oChecklist(){
       ${isReal(g) ? "" : `<p class="cover">Pas de consignes propres trouvées pour cette revue : la liste ci-dessous ne contient que les pièces habituelles.</p>`}
       <h3 style="margin-top:10px">À préparer</h3><ul id="oc_items" style="line-height:1.9;list-style:none;padding:0;margin:0">${it.map((t, k) => `<li><label class="ck"><input type="checkbox" id="oc_i${k}"> <span>${esc(t)}</span></label></li>`).join("")}</ul>
       <h3><label for="oc_letter">Squelette de lettre à l'éditeur</label></h3><p class="note" style="margin:0">Lettre en anglais, sauf pour les revues francophones.</p><textarea id="oc_letter" style="min-height:260px">${esc(letter)}</textarea>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn ghost" id="oc_copy">Copier la liste et la lettre</button>${IN_CLAUDE() ? "" : `<button type="button" class="btn ghost" id="oc_print">Imprimer</button>`}${g.page?`<a class="btn ghost" href="${esc(g.page)}" target="_blank" rel="noopener">Ouvrir le guide officiel</a>`:""}</div>`;
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn ghost" id="oc_copy">Copier la liste et la lettre</button>${IN_CLAUDE() ? "" : `<button type="button" class="btn ghost" id="oc_print">Imprimer</button>`}${safeUrl(g.page)?`<a class="btn ghost" href="${esc(safeUrl(g.page))}" target="_blank" rel="noopener noreferrer">Ouvrir le guide officiel</a>`:""}</div>`;
     $("#oc_copy").onclick = () => copyDialog(j.t, [...document.querySelectorAll("#oc_items span")].map(e => "[ ] " + e.textContent).join("\n") + "\n\n" + $("#oc_letter").value, "");
     if ($("#oc_print")) $("#oc_print").onclick = () => { try { window.print(); } catch(e){} };
   };
@@ -210,7 +211,7 @@ function oCascade(){
     if (!seq.length) { $("#oca_out").innerHTML = ""; return; }
     const tbl = (s, label) => { const st = cascadeStats(s);
       return `<h3 style="margin-top:12px">${label}</h3><div class="tablewrap"><table><thead><tr><th>#</th><th>Revue</th><th>Taux</th><th>Délai (j)</th><th>Accepté à cette étape</th><th>Accepté au plus tard ici</th><th>Jours cumulés si refus</th><th></th></tr></thead><tbody>${
-        st.rows.map((r, k) => `<tr><td>${k+1}</td><td>${esc(J[r.i].t)}</td><td>${taux(gOf(r.i)) ?? "?"} %</td><td>${dRev(gOf(r.i)) ?? "?"}</td><td>${(r.pAcc*100).toFixed(0)} %</td><td><b>${(r.cumP*100).toFixed(0)} %</b></td><td>${r.t}</td><td>${label.startsWith("Votre")?`<button type="button" class="btn ghost" data-up="${k}" title="Monter" aria-label="Monter">↑</button> <button type="button" class="btn ghost" data-rm="${k}" title="Retirer" aria-label="Retirer">✕</button>`:""}</td></tr>`).join("")}</tbody></table></div>
+        st.rows.map((r, k) => `<tr><td>${k+1}</td><td>${esc(J[r.i].t)}</td><td>${esc(taux(gOf(r.i)) ?? "?")} %</td><td>${esc(dRev(gOf(r.i)) ?? "?")}</td><td>${(r.pAcc*100).toFixed(0)} %</td><td><b>${(r.cumP*100).toFixed(0)} %</b></td><td>${r.t}</td><td>${label.startsWith("Votre")?`<button type="button" class="btn ghost" data-up="${k}" title="Monter" aria-label="Monter">↑</button> <button type="button" class="btn ghost" data-rm="${k}" title="Retirer" aria-label="Retirer">✕</button>`:""}</td></tr>`).join("")}</tbody></table></div>
       <p>Probabilité d'être accepté dans l'une de ces revues : <b>${(st.pAll*100).toFixed(0)} %</b>. Temps moyen passé en évaluation avant acceptation ou fin de liste : <b>${Math.round(st.eT)} jours</b> (≈ ${(st.eT/30.4).toFixed(1)} mois, hors temps de révision).</p>`; };
     const fast = [...seq].filter(i => taux(gOf(i)) != null && dRev(gOf(i))).sort((a, b) => (taux(gOf(b))/dRev(gOf(b))) - (taux(gOf(a))/dRev(gOf(a))));
     $("#oca_out").innerHTML = tbl(seq, "Votre ordre") + (fast.length > 1 && fast.join() !== seq.join() ? tbl(fast, "Ordre le plus rapide (même liste)") : "")
@@ -287,7 +288,7 @@ function oSousCote(){
     const res = J.filter(j => { const g = gOf(j.i); return taux(g) != null && d1(g) != null && j._p > 0 && rankPass(j, "os_") && (!free || feeFree(j, g)) && (!dom || j.ajgf === dom); })
       .map(j => { const g = gOf(j.i); return { j, s: j._p * taux(g) / Math.max(7, d1(g)) }; }).sort((a, b) => b.s - a.s).slice(0, 60);
     $("#os_out").innerHTML = `<table><thead><tr><th>Revue</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Acceptés</th><th>1re décision</th><th>Frais</th></tr></thead><tbody>${res.map(({ j }) => { const g = gOf(j.i);
-      return `<tr class="row" data-i="${j.i}" style="cursor:pointer"><td><button type="button" class="rt">${esc(j.t)}</button></td><td>${esc(j.fn||"")}</td><td>${esc(j.ajg||"")}</td><td>${esc(j.abdc||"")}</td><td>${taux(g)} %</td><td>${d1(g)} j</td><td>${esc(feeTxt(j, g))}</td></tr>`; }).join("")}</tbody></table>` + (res.length ? "" : `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`);
+      return `<tr class="row" data-i="${j.i}" style="cursor:pointer"><td><button type="button" class="rt">${esc(j.t)}</button></td><td>${esc(j.fn||"")}</td><td>${esc(j.ajg||"")}</td><td>${esc(j.abdc||"")}</td><td>${esc(taux(g))} %</td><td>${esc(d1(g))} j</td><td>${esc(feeTxt(j, g))}</td></tr>`; }).join("")}</tbody></table>` + (res.length ? "" : `<p class="note">Aucune revue ne remplit toutes ces conditions.</p>`);
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
 }
@@ -311,7 +312,7 @@ async function oAppels(){
     $("#oa_count").textContent = plur(rows.length, "appel ouvert", "appels ouverts");
     $("#oa_out").innerHTML = `<table><thead><tr><th>Date limite</th><th>Revue</th><th>Classements</th><th>Numéro spécial</th></tr></thead><tbody>${rows.map(({ j, c }) => {
       const d = Math.round((new Date(c.date_limite) - Date.now()) / 864e5);
-      return `<tr><td><b>${esc(c.date_limite)}</b>${d >= 0 && d <= 45 ? ` <span class="b warn">${d} j</span>` : ""}</td><td><button type="button" class="rt" data-card="${j.i}" style="color:var(--accent)">${esc(j.t)}</button></td><td>${[j.fn&&"FNEGE "+j.fn, j.ajg&&"AJG "+j.ajg, j.abdc&&"ABDC "+j.abdc].filter(Boolean).map(esc).join(" · ")}</td><td class="noi18n"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.titre)}</a></td></tr>`; }).join("")}</tbody></table>` + (rows.length ? "" : `<p class="note">Aucun appel ouvert ne correspond à ces filtres.</p>`);
+      return `<tr><td><b>${esc(c.date_limite)}</b>${d >= 0 && d <= 45 ? ` <span class="b warn">${d} j</span>` : ""}</td><td><button type="button" class="rt" data-card="${j.i}" style="color:var(--accent)">${esc(j.t)}</button></td><td>${[j.fn&&"FNEGE "+j.fn, j.ajg&&"AJG "+j.ajg, j.abdc&&"ABDC "+j.abdc].filter(Boolean).map(esc).join(" · ")}</td><td class="noi18n">${safeUrl(c.url)?`<a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">${esc(c.titre)}</a>`:esc(c.titre)}</td></tr>`; }).join("")}</tbody></table>` + (rows.length ? "" : `<p class="note">Aucun appel ouvert ne correspond à ces filtres.</p>`);
     $("#oa_out").querySelectorAll("[data-card]").forEach(a => a.onclick = e => { e.preventDefault(); openCard(+a.dataset.card); });
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();

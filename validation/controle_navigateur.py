@@ -2,6 +2,9 @@
 # quelques fiches, recherche par résumé, bascule anglais / espagnol, et liste des phrases restées en français.
 # Usage : servir site/ (cd site && python3 -m http.server 8765) puis : python3 validation/controle_navigateur.py [--captures]
 import asyncio, json, sys, os
+import subprocess
+# La politique de sécurité (CSP) doit correspondre aux scripts de la page, sinon le navigateur les refuse.
+if subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "csp.py"), "--verifie"]).returncode: sys.exit(1)
 from playwright.async_api import async_playwright
 BASE="http://localhost:8765/index.html"
 TOOLS=["filtres","manuscrit","checklist","cascade","comparer","refus","souscote","appels"]

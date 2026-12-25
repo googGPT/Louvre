@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zEzp0xsdQnbbO1EEFavB3nn//gAupANPC79iB7UMroI=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
 <meta name="claude:search" content="Atlas Journaux est un annuaire de plus de 3 100 revues de gestion, d'économie et de finance avec leurs classements FNEGE, AJG/ABS, ABDC, FT50 et Scopus. On y filtre les revues, on lit leurs consignes aux auteurs, et on colle un résumé pour obtenir les revues les plus proches. Page claire à en-tête bleu nuit, en français, anglais et espagnol. Journal finder, journal ranking list, choix de revue.">
@@ -306,26 +308,26 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
       <div class="panel prose noi18n" style="margin-top:14px"><div data-lang="fr"><h3>Autres outils pour choisir une revue</h3>
 <p class="note">Ces outils complètent l'atlas ; aucun ne réunit à la fois les classements français et anglais, les frais et la recherche par résumé.</p>
 <ul>
-<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener">Journal Quality List (Anne-Wil Harzing)</a> : 11 classements pour plus de 840 revues de gestion et d'économie, dont des listes absentes de l'atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, liste danoise, META). 72e et dernière édition (mars 2026), en PDF ; sa copie n'est permise qu'en entier, avec ses notes : l'atlas n'en reprend donc pas le contenu.</li>
-<li><a href="https://scirev.org/" target="_blank" rel="noopener">SciRev</a> : expériences de relecture déclarées par des chercheurs (durée du 1er tour, durée totale, délai de rejet immédiat, qualité des rapports). Chaque fiche de l'atlas propose un lien de recherche vers SciRev.</li>
-<li>Outils des éditeurs (titre et résumé, revues de l'éditeur seulement) : <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a>.</li>
-<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener">Clarivate Master Journal List (Manuscript Matcher)</a> : plusieurs éditeurs, revues de Web of Science seulement, avec facteur d'impact.</li>
+<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener noreferrer">Journal Quality List (Anne-Wil Harzing)</a> : 11 classements pour plus de 840 revues de gestion et d'économie, dont des listes absentes de l'atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, liste danoise, META). 72e et dernière édition (mars 2026), en PDF ; sa copie n'est permise qu'en entier, avec ses notes : l'atlas n'en reprend donc pas le contenu.</li>
+<li><a href="https://scirev.org/" target="_blank" rel="noopener noreferrer">SciRev</a> : expériences de relecture déclarées par des chercheurs (durée du 1er tour, durée totale, délai de rejet immédiat, qualité des rapports). Chaque fiche de l'atlas propose un lien de recherche vers SciRev.</li>
+<li>Outils des éditeurs (titre et résumé, revues de l'éditeur seulement) : <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener noreferrer">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener noreferrer">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener noreferrer">Taylor &amp; Francis Journal Suggester</a>.</li>
+<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener noreferrer">Clarivate Master Journal List (Manuscript Matcher)</a> : plusieurs éditeurs, revues de Web of Science seulement, avec facteur d'impact.</li>
 <li>Services commerciaux (payants) annonçant facteur d'impact, APC et délais, par exemple Researcher.Life Journal Finder ; ils ne couvrent pas FNEGE ni les listes françaises.</li>
 </ul></div><div data-lang="en" hidden><h3>Other tools for choosing a journal</h3>
 <p class="note">These tools complement the atlas; none combines French and English rankings, fees and abstract-based search.</p>
 <ul>
-<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener">Journal Quality List (Anne-Wil Harzing)</a>: 11 rankings for more than 840 business and economics journals, including lists not in the atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, Danish list, META). 72nd and final edition (March 2026), PDF; it may be copied only in full, with its notes: the atlas therefore does not reproduce its content.</li>
-<li><a href="https://scirev.org/" target="_blank" rel="noopener">SciRev</a>: review experiences reported by researchers (first-round duration, total handling time, immediate rejection time, report quality). Each journal card links to a SciRev search.</li>
-<li>Publisher tools (title and abstract, own journals only): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a>.</li>
-<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener">Clarivate Master Journal List (Manuscript Matcher)</a>: several publishers, Web of Science journals only, with impact factor.</li>
+<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener noreferrer">Journal Quality List (Anne-Wil Harzing)</a>: 11 rankings for more than 840 business and economics journals, including lists not in the atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, Danish list, META). 72nd and final edition (March 2026), PDF; it may be copied only in full, with its notes: the atlas therefore does not reproduce its content.</li>
+<li><a href="https://scirev.org/" target="_blank" rel="noopener noreferrer">SciRev</a>: review experiences reported by researchers (first-round duration, total handling time, immediate rejection time, report quality). Each journal card links to a SciRev search.</li>
+<li>Publisher tools (title and abstract, own journals only): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener noreferrer">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener noreferrer">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener noreferrer">Taylor &amp; Francis Journal Suggester</a>.</li>
+<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener noreferrer">Clarivate Master Journal List (Manuscript Matcher)</a>: several publishers, Web of Science journals only, with impact factor.</li>
 <li>Paid commercial services listing impact factor, APC and turnaround, e.g. Researcher.Life Journal Finder; they do not cover FNEGE or French lists.</li>
 </ul></div><div data-lang="es" hidden><h3>Otras herramientas para elegir revista</h3>
 <p class="note">Estas herramientas complementan el atlas; ninguna combina clasificaciones francesas e inglesas, tasas y búsqueda por resumen.</p>
 <ul>
-<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener">Journal Quality List (Anne-Wil Harzing)</a>: 11 clasificaciones para más de 840 revistas de gestión y economía, incluidas listas ausentes del atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, lista danesa, META). 72.ª y última edición (marzo de 2026), en PDF; solo puede copiarse completa, con sus notas: por eso el atlas no reproduce su contenido.</li>
-<li><a href="https://scirev.org/" target="_blank" rel="noopener">SciRev</a>: experiencias de evaluación declaradas por investigadores (duración de la 1.ª ronda, duración total, plazo de rechazo inmediato, calidad de los informes). Cada ficha enlaza con una búsqueda en SciRev.</li>
-<li>Herramientas de las editoriales (título y resumen, solo sus revistas): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a>.</li>
-<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener">Clarivate Master Journal List (Manuscript Matcher)</a>: varias editoriales, solo revistas de Web of Science, con factor de impacto.</li>
+<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener noreferrer">Journal Quality List (Anne-Wil Harzing)</a>: 11 clasificaciones para más de 840 revistas de gestión y economía, incluidas listas ausentes del atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, lista danesa, META). 72.ª y última edición (marzo de 2026), en PDF; solo puede copiarse completa, con sus notas: por eso el atlas no reproduce su contenido.</li>
+<li><a href="https://scirev.org/" target="_blank" rel="noopener noreferrer">SciRev</a>: experiencias de evaluación declaradas por investigadores (duración de la 1.ª ronda, duración total, plazo de rechazo inmediato, calidad de los informes). Cada ficha enlaza con una búsqueda en SciRev.</li>
+<li>Herramientas de las editoriales (título y resumen, solo sus revistas): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener noreferrer">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener noreferrer">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener noreferrer">Taylor &amp; Francis Journal Suggester</a>.</li>
+<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener noreferrer">Clarivate Master Journal List (Manuscript Matcher)</a>: varias editoriales, solo revistas de Web of Science, con factor de impacto.</li>
 <li>Servicios comerciales de pago con factor de impacto, APC y plazos, p. ej. Researcher.Life Journal Finder; no cubren FNEGE ni las listas francesas.</li>
 </ul></div></div>
     </div>
@@ -367,18 +369,18 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
   <h3>Classements</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Classement des revues scientifiques en sciences de gestion, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), éditions 2019, 2022 et 2025. Reproduit avec l'accord de la FNEGE.</p></div>
-    <div class="src"><h4>AJG / ABS 2024</h4><p>Academic Journal Guide 2024, © Chartered Association of Business Schools, avec les éditions 2018 et 2021. Reproduit avec l'accord de la Chartered ABS. <a href="https://charteredabs.org/academic-journal-guide" target="_blank" rel="noopener">Site officiel</a></p></div>
-    <div class="src"><h4>ABDC 2025</h4><p>Journal Quality List 2025 (version de mai 2026) et liste 2022, Australian Business Deans Council. <a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank" rel="noopener">Site officiel</a></p></div>
+    <div class="src"><h4>AJG / ABS 2024</h4><p>Academic Journal Guide 2024, © Chartered Association of Business Schools, avec les éditions 2018 et 2021. Reproduit avec l'accord de la Chartered ABS. <a href="https://charteredabs.org/academic-journal-guide" target="_blank" rel="noopener noreferrer">Site officiel</a></p></div>
+    <div class="src"><h4>ABDC 2025</h4><p>Journal Quality List 2025 (version de mai 2026) et liste 2022, Australian Business Deans Council. <a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank" rel="noopener noreferrer">Site officiel</a></p></div>
     <div class="src"><h4>FT50</h4><p>Liste des 50 revues utilisées par le Financial Times pour son classement de la recherche, version révisée en avril 2026.</p></div>
   </div>
   <h3>Indicateurs</h3>
   <div class="srcgrid">
-    <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, quartile et h-index, calculés par SCImago à partir de Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener">scimagojr.com</a></p></div>
-    <div class="src"><h4>OpenAlex</h4><p>Éditeur, citations, nombre d'articles par année, pays des auteurs, accès ouvert, APC, statut DOAJ et articles utilisés pour la recherche par résumé. Données libres (CC0). Priem, Piwowar et Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener">openalex.org</a></p></div>
+    <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, quartile et h-index, calculés par SCImago à partir de Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener noreferrer">scimagojr.com</a></p></div>
+    <div class="src"><h4>OpenAlex</h4><p>Éditeur, citations, nombre d'articles par année, pays des auteurs, accès ouvert, APC, statut DOAJ et articles utilisés pour la recherche par résumé. Données libres (CC0). Priem, Piwowar et Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">openalex.org</a></p></div>
     <div class="src"><h4>Frais de soumission</h4><p>Compilation publique et collaborative des frais de soumission (consultée en avril 2026), complétée par les pages officielles de l'American Finance Association (Journal of Finance) et de la Society for Financial Studies (Review of Financial Studies), consultées en novembre 2026.</p></div>
     <div class="src"><h4>Consignes aux auteurs</h4><p>Faits relevés sur la page officielle de chaque revue ou de son éditeur : longueurs, résumé, références, évaluation, frais, délais, taux d'acceptation. Aucun texte d'éditeur n'est recopié. Les délais et les taux d'acceptation ne sont publiés que par une minorité de revues, presque toutes chez Taylor &amp; Francis. Certaines règles (IA générative, prépublications, données) viennent du modèle commun de l'éditeur : elles sont signalées sur la fiche.</p></div>
     <div class="src"><h4>Appels à contributions</h4><p>Relevés sur les pages officielles des éditeurs, des revues ou des sociétés savantes, pour les revues FNEGE 1*, 1, 2 et AJG 4*, 4. Liste partielle.</p></div>
-    <div class="src"><h4>Contrôle des accès (DOAJ, OpenAlex)</h4><p>Quand la base et la page d'une revue se contredisaient sur le libre accès ou sur l'APC, la fiche a été recoupée le 25 décembre 2026 avec le registre DOAJ et avec OpenAlex : 25 fiches ont été corrigées, les autres restent signalées « À vérifier ». <a href="https://doaj.org/" target="_blank" rel="noopener">doaj.org</a></p></div>
+    <div class="src"><h4>Contrôle des accès (DOAJ, OpenAlex)</h4><p>Quand la base et la page d'une revue se contredisaient sur le libre accès ou sur l'APC, la fiche a été recoupée le 25 décembre 2026 avec le registre DOAJ et avec OpenAlex : 25 fiches ont été corrigées, les autres restent signalées « À vérifier ». <a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">doaj.org</a></p></div>
     <div class="src"><h4>Liens externes</h4><p>SciRev, Clarivate Master Journal List et les outils de recherche des éditeurs sont proposés en lien seulement : leur contenu n'est pas copié dans l'atlas.</p></div>
   </div>
   <h3>Méthodes</h3>
@@ -400,18 +402,18 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
   <h3>Rankings</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Ranking of scientific journals in management, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), 2019, 2022 and 2025 editions. Reproduced with FNEGE's agreement.</p></div>
-    <div class="src"><h4>AJG / ABS 2024</h4><p>Academic Journal Guide 2024, © Chartered Association of Business Schools, with the 2018 and 2021 editions. Reproduced with the Chartered ABS's agreement. <a href="https://charteredabs.org/academic-journal-guide" target="_blank" rel="noopener">Official site</a></p></div>
-    <div class="src"><h4>ABDC 2025</h4><p>Journal Quality List 2025 (May 2026 version) and 2022 list, Australian Business Deans Council. <a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank" rel="noopener">Official site</a></p></div>
+    <div class="src"><h4>AJG / ABS 2024</h4><p>Academic Journal Guide 2024, © Chartered Association of Business Schools, with the 2018 and 2021 editions. Reproduced with the Chartered ABS's agreement. <a href="https://charteredabs.org/academic-journal-guide" target="_blank" rel="noopener noreferrer">Official site</a></p></div>
+    <div class="src"><h4>ABDC 2025</h4><p>Journal Quality List 2025 (May 2026 version) and 2022 list, Australian Business Deans Council. <a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank" rel="noopener noreferrer">Official site</a></p></div>
     <div class="src"><h4>FT50</h4><p>The 50 journals used by the Financial Times for its research rank, list revised in April 2026.</p></div>
   </div>
   <h3>Indicators</h3>
   <div class="srcgrid">
-    <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, quartile and h-index, computed by SCImago from Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener">scimagojr.com</a></p></div>
-    <div class="src"><h4>OpenAlex</h4><p>Publisher, citations, articles per year, author countries, open access, APC, DOAJ status and the articles used for abstract-based search. Open data (CC0). Priem, Piwowar and Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener">openalex.org</a></p></div>
+    <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, quartile and h-index, computed by SCImago from Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener noreferrer">scimagojr.com</a></p></div>
+    <div class="src"><h4>OpenAlex</h4><p>Publisher, citations, articles per year, author countries, open access, APC, DOAJ status and the articles used for abstract-based search. Open data (CC0). Priem, Piwowar and Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">openalex.org</a></p></div>
     <div class="src"><h4>Submission fees</h4><p>Public collaborative compilation of submission fees (checked April 2026), supplemented by the official pages of the American Finance Association (Journal of Finance) and the Society for Financial Studies (Review of Financial Studies), checked November 2026.</p></div>
     <div class="src"><h4>Author guidelines</h4><p>Facts recorded from the official page of each journal or its publisher: lengths, abstract, references, peer review, fees, turnaround, acceptance rate. No publisher text is copied. Turnaround times and acceptance rates are published by a minority of journals only, nearly all at Taylor &amp; Francis. Some rules (generative AI, preprints, data) come from the publisher's common template: the card flags them.</p></div>
     <div class="src"><h4>Calls for papers</h4><p>Recorded from the official pages of publishers, journals or learned societies, for FNEGE 1*, 1, 2 and AJG 4*, 4 journals. Partial list.</p></div>
-    <div class="src"><h4>Access check (DOAJ, OpenAlex)</h4><p>Where the database and a journal's page disagreed on open access or on the APC, the card was cross-checked on 25 December 2026 against the DOAJ registry and OpenAlex: 25 cards were corrected, the others remain flagged "To check". <a href="https://doaj.org/" target="_blank" rel="noopener">doaj.org</a></p></div>
+    <div class="src"><h4>Access check (DOAJ, OpenAlex)</h4><p>Where the database and a journal's page disagreed on open access or on the APC, the card was cross-checked on 25 December 2026 against the DOAJ registry and OpenAlex: 25 cards were corrected, the others remain flagged "To check". <a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">doaj.org</a></p></div>
     <div class="src"><h4>External links</h4><p>SciRev, Clarivate Master Journal List and publishers' journal finders are offered as links only: their content is not copied into the atlas.</p></div>
   </div>
   <h3>Methods</h3>
@@ -433,18 +435,18 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
   <h3>Clasificaciones</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Clasificación de revistas científicas en ciencias de gestión, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), ediciones 2019, 2022 y 2025. Reproducida con el acuerdo de la FNEGE.</p></div>
-    <div class="src"><h4>AJG / ABS 2024</h4><p>Academic Journal Guide 2024, © Chartered Association of Business Schools, con las ediciones 2018 y 2021. Reproducida con el acuerdo de la Chartered ABS. <a href="https://charteredabs.org/academic-journal-guide" target="_blank" rel="noopener">Sitio oficial</a></p></div>
-    <div class="src"><h4>ABDC 2025</h4><p>Journal Quality List 2025 (versión de mayo de 2026) y lista 2022, Australian Business Deans Council. <a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank" rel="noopener">Sitio oficial</a></p></div>
+    <div class="src"><h4>AJG / ABS 2024</h4><p>Academic Journal Guide 2024, © Chartered Association of Business Schools, con las ediciones 2018 y 2021. Reproducida con el acuerdo de la Chartered ABS. <a href="https://charteredabs.org/academic-journal-guide" target="_blank" rel="noopener noreferrer">Sitio oficial</a></p></div>
+    <div class="src"><h4>ABDC 2025</h4><p>Journal Quality List 2025 (versión de mayo de 2026) y lista 2022, Australian Business Deans Council. <a href="https://abdc.edu.au/abdc-journal-quality-list/" target="_blank" rel="noopener noreferrer">Sitio oficial</a></p></div>
     <div class="src"><h4>FT50</h4><p>Las 50 revistas que usa el Financial Times para su clasificación de investigación, lista revisada en abril de 2026.</p></div>
   </div>
   <h3>Indicadores</h3>
   <div class="srcgrid">
-    <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, cuartil e índice h, calculados por SCImago a partir de Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener">scimagojr.com</a></p></div>
-    <div class="src"><h4>OpenAlex</h4><p>Editorial, citas, artículos por año, países de los autores, acceso abierto, APC, estado DOAJ y artículos usados para la búsqueda por resumen. Datos abiertos (CC0). Priem, Piwowar y Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener">openalex.org</a></p></div>
+    <div class="src"><h4>SCImago Journal Rank 2025</h4><p>SJR, cuartil e índice h, calculados por SCImago a partir de Scopus (Elsevier). <a href="https://www.scimagojr.com/" target="_blank" rel="noopener noreferrer">scimagojr.com</a></p></div>
+    <div class="src"><h4>OpenAlex</h4><p>Editorial, citas, artículos por año, países de los autores, acceso abierto, APC, estado DOAJ y artículos usados para la búsqueda por resumen. Datos abiertos (CC0). Priem, Piwowar y Orr (2022), <i>OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</i>, arXiv:2205.01833. <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">openalex.org</a></p></div>
     <div class="src"><h4>Tasas de envío</h4><p>Recopilación pública y colaborativa de tasas de envío (consultada en abril de 2026), completada con las páginas oficiales de la American Finance Association (Journal of Finance) y de la Society for Financial Studies (Review of Financial Studies), consultadas en noviembre de 2026.</p></div>
     <div class="src"><h4>Normas para autores</h4><p>Datos recogidos en la página oficial de cada revista o de su editorial: extensión, resumen, referencias, evaluación, tasas, plazos, tasa de aceptación. No se copia ningún texto de las editoriales. Solo una minoría de revistas publica sus plazos y su tasa de aceptación, casi todas de Taylor &amp; Francis. Algunas reglas (IA generativa, preprints, datos) proceden del modelo común de la editorial: la ficha las señala.</p></div>
     <div class="src"><h4>Convocatorias de artículos</h4><p>Recogidas en las páginas oficiales de editoriales, revistas o sociedades científicas, para las revistas FNEGE 1*, 1, 2 y AJG 4*, 4. Lista parcial.</p></div>
-    <div class="src"><h4>Control del acceso (DOAJ, OpenAlex)</h4><p>Cuando la base y la página de una revista se contradecían sobre el acceso abierto o el APC, la ficha se contrastó el 25 de diciembre de 2026 con el registro DOAJ y con OpenAlex: se corrigieron 25 fichas y las demás siguen marcadas «Por verificar». <a href="https://doaj.org/" target="_blank" rel="noopener">doaj.org</a></p></div>
+    <div class="src"><h4>Control del acceso (DOAJ, OpenAlex)</h4><p>Cuando la base y la página de una revista se contradecían sobre el acceso abierto o el APC, la ficha se contrastó el 25 de diciembre de 2026 con el registro DOAJ y con OpenAlex: se corrigieron 25 fichas y las demás siguen marcadas «Por verificar». <a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">doaj.org</a></p></div>
     <div class="src"><h4>Enlaces externos</h4><p>SciRev, Clarivate Master Journal List y los buscadores de las editoriales se ofrecen solo como enlaces: su contenido no se copia en el atlas.</p></div>
   </div>
   <h3>Métodos</h3>
@@ -518,10 +520,10 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
 </ul><h3>Autres outils pour choisir une revue</h3>
 <p class="note">Ces outils complètent l'atlas ; aucun ne réunit à la fois les classements français et anglais, les frais et la recherche par résumé.</p>
 <ul>
-<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener">Journal Quality List (Anne-Wil Harzing)</a> : 11 classements pour plus de 840 revues de gestion et d'économie, dont des listes absentes de l'atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, liste danoise, META). 72e et dernière édition (mars 2026), en PDF ; sa copie n'est permise qu'en entier, avec ses notes : l'atlas n'en reprend donc pas le contenu.</li>
-<li><a href="https://scirev.org/" target="_blank" rel="noopener">SciRev</a> : expériences de relecture déclarées par des chercheurs (durée du 1er tour, durée totale, délai de rejet immédiat, qualité des rapports). Chaque fiche de l'atlas propose un lien de recherche vers SciRev.</li>
-<li>Outils des éditeurs (titre et résumé, revues de l'éditeur seulement) : <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a>.</li>
-<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener">Clarivate Master Journal List (Manuscript Matcher)</a> : plusieurs éditeurs, revues de Web of Science seulement, avec facteur d'impact.</li>
+<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener noreferrer">Journal Quality List (Anne-Wil Harzing)</a> : 11 classements pour plus de 840 revues de gestion et d'économie, dont des listes absentes de l'atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, liste danoise, META). 72e et dernière édition (mars 2026), en PDF ; sa copie n'est permise qu'en entier, avec ses notes : l'atlas n'en reprend donc pas le contenu.</li>
+<li><a href="https://scirev.org/" target="_blank" rel="noopener noreferrer">SciRev</a> : expériences de relecture déclarées par des chercheurs (durée du 1er tour, durée totale, délai de rejet immédiat, qualité des rapports). Chaque fiche de l'atlas propose un lien de recherche vers SciRev.</li>
+<li>Outils des éditeurs (titre et résumé, revues de l'éditeur seulement) : <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener noreferrer">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener noreferrer">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener noreferrer">Taylor &amp; Francis Journal Suggester</a>.</li>
+<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener noreferrer">Clarivate Master Journal List (Manuscript Matcher)</a> : plusieurs éditeurs, revues de Web of Science seulement, avec facteur d'impact.</li>
 <li>Services commerciaux (payants) annonçant facteur d'impact, APC et délais, par exemple Researcher.Life Journal Finder ; ils ne couvrent pas FNEGE ni les listes françaises.</li>
 </ul></div>
 <div data-lang="en" hidden><h2>User guide</h2>
@@ -574,10 +576,10 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
 </ul><h3>Other tools for choosing a journal</h3>
 <p class="note">These tools complement the atlas; none combines French and English rankings, fees and abstract-based search.</p>
 <ul>
-<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener">Journal Quality List (Anne-Wil Harzing)</a>: 11 rankings for more than 840 business and economics journals, including lists not in the atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, Danish list, META). 72nd and final edition (March 2026), PDF; it may be copied only in full, with its notes: the atlas therefore does not reproduce its content.</li>
-<li><a href="https://scirev.org/" target="_blank" rel="noopener">SciRev</a>: review experiences reported by researchers (first-round duration, total handling time, immediate rejection time, report quality). Each journal card links to a SciRev search.</li>
-<li>Publisher tools (title and abstract, own journals only): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a>.</li>
-<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener">Clarivate Master Journal List (Manuscript Matcher)</a>: several publishers, Web of Science journals only, with impact factor.</li>
+<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener noreferrer">Journal Quality List (Anne-Wil Harzing)</a>: 11 rankings for more than 840 business and economics journals, including lists not in the atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, Danish list, META). 72nd and final edition (March 2026), PDF; it may be copied only in full, with its notes: the atlas therefore does not reproduce its content.</li>
+<li><a href="https://scirev.org/" target="_blank" rel="noopener noreferrer">SciRev</a>: review experiences reported by researchers (first-round duration, total handling time, immediate rejection time, report quality). Each journal card links to a SciRev search.</li>
+<li>Publisher tools (title and abstract, own journals only): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener noreferrer">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener noreferrer">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener noreferrer">Taylor &amp; Francis Journal Suggester</a>.</li>
+<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener noreferrer">Clarivate Master Journal List (Manuscript Matcher)</a>: several publishers, Web of Science journals only, with impact factor.</li>
 <li>Paid commercial services listing impact factor, APC and turnaround, e.g. Researcher.Life Journal Finder; they do not cover FNEGE or French lists.</li>
 </ul></div>
 <div data-lang="es" hidden><h2>Guía de uso</h2>
@@ -630,10 +632,10 @@ tr.row:hover{transform:none;background:var(--accent-soft)}
 </ul><h3>Otras herramientas para elegir revista</h3>
 <p class="note">Estas herramientas complementan el atlas; ninguna combina clasificaciones francesas e inglesas, tasas y búsqueda por resumen.</p>
 <ul>
-<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener">Journal Quality List (Anne-Wil Harzing)</a>: 11 clasificaciones para más de 840 revistas de gestión y economía, incluidas listas ausentes del atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, lista danesa, META). 72.ª y última edición (marzo de 2026), en PDF; solo puede copiarse completa, con sus notas: por eso el atlas no reproduce su contenido.</li>
-<li><a href="https://scirev.org/" target="_blank" rel="noopener">SciRev</a>: experiencias de evaluación declaradas por investigadores (duración de la 1.ª ronda, duración total, plazo de rechazo inmediato, calidad de los informes). Cada ficha enlaza con una búsqueda en SciRev.</li>
-<li>Herramientas de las editoriales (título y resumen, solo sus revistas): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a>.</li>
-<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener">Clarivate Master Journal List (Manuscript Matcher)</a>: varias editoriales, solo revistas de Web of Science, con factor de impacto.</li>
+<li><a href="https://harzing.com/resources/journal-quality-list" target="_blank" rel="noopener noreferrer">Journal Quality List (Anne-Wil Harzing)</a>: 11 clasificaciones para más de 840 revistas de gestión y economía, incluidas listas ausentes del atlas (HCERES 2021, CNRS 2020, VHB 2024, EJL 2024, lista danesa, META). 72.ª y última edición (marzo de 2026), en PDF; solo puede copiarse completa, con sus notas: por eso el atlas no reproduce su contenido.</li>
+<li><a href="https://scirev.org/" target="_blank" rel="noopener noreferrer">SciRev</a>: experiencias de evaluación declaradas por investigadores (duración de la 1.ª ronda, duración total, plazo de rechazo inmediato, calidad de los informes). Cada ficha enlaza con una búsqueda en SciRev.</li>
+<li>Herramientas de las editoriales (título y resumen, solo sus revistas): <a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener noreferrer">Elsevier Journal Finder</a>, <a href="https://journalsuggester.springer.com/" target="_blank" rel="noopener noreferrer">Springer Nature Journal Finder</a>, <a href="https://journalfinder.wiley.com/search?type=match" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>, <a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener noreferrer">Taylor &amp; Francis Journal Suggester</a>.</li>
+<li><a href="https://mjl.clarivate.com/home?mm=" target="_blank" rel="noopener noreferrer">Clarivate Master Journal List (Manuscript Matcher)</a>: varias editoriales, solo revistas de Web of Science, con factor de impacto.</li>
 <li>Servicios comerciales de pago con factor de impacto, APC y plazos, p. ej. Researcher.Life Journal Finder; no cubren FNEGE ni las listas francesas.</li>
 </ul></div>
   </div>
@@ -660,6 +662,9 @@ const favsFrom = a => new Set((a || []).filter(k => IDX.has(k)).map(k => IDX.get
 let db = null, uid = null, sampleFn = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* Sécurité : un lien venu des données n'est écrit dans la page que s'il commence par http:// ou https://
+   (jamais javascript:, data:, ni adresse relative). Sinon le lien n'est pas affiché. */
+const safeUrl = u => { u = String(u ?? "").trim(); return /^https?:\/\/[^\s"'<>`\\]+$/i.test(u) ? u : ""; };
 const toast = m => { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 2600); };
 /* Dans la page Claude (artefact), les téléchargements directs, prompt() et print() sont refusés :
    on passe par la capacité « downloads » si elle existe, sinon par une fenêtre « Copier ». Hors Claude, téléchargement classique. */
@@ -709,7 +714,7 @@ function badges(j){
   else if (j.sc) out.push(`<span class="b">Scopus</span>`);
   if (j.oa) out.push(`<span class="b ${j.oa.startsWith("Diamant")?"good":j.oa.startsWith("Accès")?"warn":""}">${esc(j.oa)}${j.apc?` · ${j.apc.toLocaleString("fr-FR")} $`:""}</span>`);
   if (j.fee===0) out.push(`<span class="b good">Soumission gratuite</span>`);
-  else if (j.fee) out.push(`<span class="b warn">Soumission ${j.fee} $</span>`);
+  else if (j.fee) out.push(`<span class="b warn">Soumission ${esc(j.fee)} $</span>`);
   const t1 = d1Of(j); if (t1 != null) out.push(`<span class="b">1re décision ~${esc(t1)} j</span>`);
   const st = STATUT(GUIDES[j.i] || {}); if (st) out.push(`<span class="b bad">${st}</span>`);
   if (j.fr) out.push(`<span class="b">Francophone</span>`);
@@ -725,7 +730,7 @@ function rowHTML(j, extra=""){
     <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px">
       <button type="button" class="star ${on?"on":""}" data-fav="${j.i}" aria-pressed="${on}" aria-label="${on?"Retirer des favoris":"Ajouter aux favoris"}" title="${on?"Retirer des favoris":"Ajouter aux favoris"}">${on?"★":"☆"}</button>
       ${j.cit2!=null?`<span class="note">${j.cit2.toFixed(2)} cit./art.</span>`:""}
-      ${j.sjr!=null?`<span class="note">SJR ${j.sjr}</span>`:""}
+      ${j.sjr!=null?`<span class="note">SJR ${esc(j.sjr)}</span>`:""}
     </div></div>`;
 }
 
@@ -871,7 +876,7 @@ function guideHTML(i){
     ${real && !hasSel?`<p class="cover" style="margin:0">Cette revue ne publie pas ses délais ni son taux d'acceptation sur sa page. Ces chiffres sont connus pour ${COVER.taux} revues seulement, presque toutes chez Taylor &amp; Francis.</p>`:""}
     ${g.page && PAGES_N.get(g.page) >= 4?`<p class="cover" style="margin:0">Ces consignes viennent d'une page commune à ${PAGES_N.get(g.page)} revues du même éditeur, pas d'une page propre à cette revue.</p>`:""}
     ${anyTpl?`<p class="note" style="margin:0">Cadre en pointillés : règle identique pour presque toutes les revues de cet éditeur dans l'atlas. Elle vient du modèle de l'éditeur ; la revue peut ajouter ses propres exigences.</p>`:""}
-    <p class="note" style="margin:0">${g.page?`<a href="${esc(g.page)}" target="_blank" rel="noopener">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a> · `:""}<a href="https://github.com/googGPT/atlas-journaux/issues/new?title=${encodeURIComponent("Correction : " + (jj.t||""))}&body=${encodeURIComponent("Revue : " + (jj.t||"") + " (id " + i + ")\nChamp à corriger :\nValeur exacte :\nSource (lien officiel) :")}" target="_blank" rel="noopener">Signaler une erreur</a></p></div>`;
+    <p class="note" style="margin:0">${safeUrl(g.page)?`<a href="${esc(safeUrl(g.page))}" target="_blank" rel="noopener noreferrer">${g.consignes_en_ligne?"Site de la revue":"Ouvrir le guide officiel"}</a> · `:""}<a href="https://github.com/googGPT/atlas-journaux/issues/new?title=${encodeURIComponent("Correction : " + (jj.t||""))}&body=${encodeURIComponent("Revue : " + (jj.t||"") + " (id " + i + ")\nChamp à corriger :\nValeur exacte :\nSource (lien officiel) :")}" target="_blank" rel="noopener noreferrer">Signaler une erreur</a></p></div>`;
 }
 function openCard(i){
   const j = J[i]; if (!j) return;
@@ -888,35 +893,35 @@ function openCard(i){
     ${j.nt?`<div class="warn-box">Correction : ${esc(j.nt)}</div>`:""}
     ${j.noa?`<div class="warn-box">Revue non couverte par OpenAlex : pas de métriques de citations, d'auteurs ni d'articles.</div>`:""}
     ${j.oly===0?`<div class="warn-box">OpenAlex n'indexe aucun article de cette revue depuis 2018 : citations, pays des auteurs et articles proches sont absents ou anciens.</div>`:""}
-    ${j.oly?`<div class="warn-box">OpenAlex n'indexe plus les articles de cette revue depuis ${j.oly} : citations, pays des auteurs et articles proches sont incomplets.</div>`:""}
+    ${j.oly?`<div class="warn-box">OpenAlex n'indexe plus les articles de cette revue depuis ${esc(j.oly)} : citations, pays des auteurs et articles proches sont incomplets.</div>`:""}
     ${sec("Classements", `
       ${kv("FNEGE (2019 → 2022 → 2025)", j.fn||j.fn22||j.fn19 ? esc(evol(j.fn,j.fn22,j.fn19)) + (j.fnd?` · ${esc(j.fnd)}`:"") : "")}
       ${kv("AJG / ABS (2018 → 2021 → 2024)", j.ajg ? esc(evol(j.ajg,j.ajg21,j.ajg18)) + (j.ajgf?` · ${esc(j.ajgf)}`:"") : "")}
       ${kv("ABDC (2022 → 2025)", j.abdc ? esc(evol(j.abdc,j.abdc22,null)) + (j.for?` · ${esc(FOR[j.for]||"FoR "+j.for)}`:"") : "")}
       ${kv("FT50", j.ft ? "Oui (liste 2026)" : j.ftx ? "Retiré en avril 2026" : "")}
-      ${kv("Scopus (SCImago)", j.sc ? `Oui${j.q?` · ${j.q}`:""}${j.sjr!=null?` · SJR ${j.sjr}`:""}${j.sjry?` (${j.sjry})`:""}` : "Non trouvé")}`)}
+      ${kv("Scopus (SCImago)", j.sc ? `Oui${j.q?` · ${esc(j.q)}`:""}${j.sjr!=null?` · SJR ${esc(j.sjr)}`:""}${j.sjry?` (${esc(j.sjry)})`:""}` : "Non trouvé")}`)}
     ${sec("Accès et coûts", `
       ${kv("Accès et frais", j.oa ? esc(j.oa) + (j.apc?` · APC ${j.apc.toLocaleString("fr-FR")} $`:"") + (j.doaj?" · DOAJ":"") : "", j.av ? esc("Recoupé : " + j.av) : "")}
-      ${kv("Frais de soumission", fs === "unknown" ? (g.frais_soumission === "aucun mentionné" ? "Aucun mentionné sur la page de la revue (à confirmer)" : "Inconnus (voir les instructions aux auteurs)") : (j.fee === 0 ? "Aucun" : j.fee ? `${j.fee} $` : esc(g.frais_soumission||"")) + (j.feeg ? " (guide aux auteurs)" : ""))}
-      ${kv("Articles en accès ouvert", j.oap!=null ? j.oap+" %" : "")}`)}
+      ${kv("Frais de soumission", fs === "unknown" ? (g.frais_soumission === "aucun mentionné" ? "Aucun mentionné sur la page de la revue (à confirmer)" : "Inconnus (voir les instructions aux auteurs)") : (j.fee === 0 ? "Aucun" : j.fee ? `${esc(j.fee)} $` : esc(g.frais_soumission||"")) + (j.feeg ? " (guide aux auteurs)" : ""))}
+      ${kv("Articles en accès ouvert", j.oap!=null ? esc(j.oap)+" %" : "")}`)}
     ${sec("Activité et influence", `
       ${kv("Citations moyennes à 2 ans", j.cit2!=null ? j.cit2.toFixed(2) : "")}
-      ${kv("h-index", j.h)}
-      ${kv("Articles l'an dernier", j.wy!=null ? j.wy : (j.noa ? "" : "0"))}
+      ${kv("h-index", j.h==null ? "" : esc(j.h))}
+      ${kv("Articles l'an dernier", j.wy!=null ? esc(j.wy) : (j.noa ? "" : "0"))}
       ${kv("Articles au total", j.nw!=null ? j.nw.toLocaleString("fr-FR") : "")}
       ${kv("Articles depuis 2021", j.n21!=null ? j.n21.toLocaleString("fr-FR") : "")}
-      ${kv("Croissance du volume (3 ans)", j.gr!=null ? (j.gr>0?"+":"")+j.gr+" %" : "")}
+      ${kv("Croissance du volume (3 ans)", j.gr!=null ? (j.gr>0?"+":"")+esc(j.gr)+" %" : "")}
       ${kv("Articles avec un auteur en France", j.frp!=null ? j.frp.toLocaleString("fr-FR")+" %" : (j.n21!=null && j.n21<20 ? "Trop peu d'articles pour calculer" : ""))}
-      ${kv("Articles rétractés (total)", j.ret ? j.ret : (j.oaid ? "0" : ""))}`)}
+      ${kv("Articles rétractés (total)", j.ret ? esc(j.ret) : (j.oaid ? "0" : ""))}`)}
     ${sec("Identité", `
       ${kv("Éditeur", esc(j.pub||""))}
-      ${kv("Pays · création", [j.cc, j.y0].filter(Boolean).join(" · "))}
+      ${kv("Pays · création", esc([j.cc, j.y0].filter(Boolean).join(" · ")))}
       ${kv("Ancien nom", esc(j.fo||""))}
       ${kv("ISSN", j.is ? `<span class="mono">${esc(j.is.join(" / "))}</span>` : "")}
       ${kv("Société savante", esc((j.soc||[]).join(" ; ")))}`)}
     ${guideHTML(i)}
-    ${j.feed||j.feeu?`<p class="note" style="margin:0"><span>Frais :</span> <span>${esc(j.feed||"")}</span> ${j.feeu?`<a href="${esc(j.feeu)}" target="_blank" rel="noopener">Source</a>`:""} · ${j.fees==="officiel"?"page officielle consultée en novembre 2026":"compilation publique consultée en avril 2026, à vérifier avant de soumettre"}</p>`:""}
-    ${j.ctry&&j.ctry.length?`<div><b>Pays des auteurs</b> <span class="note">(part des ${j.n21.toLocaleString("fr-FR")} articles 2021+ avec au moins un auteur du pays)</span><div class="badges" style="margin-top:6px">${j.ctry.map(c=>`<span class="b">${esc(c[0])} ${c[1]} %</span>`).join("")}</div></div>`:""}
+    ${j.feed||j.feeu?`<p class="note" style="margin:0"><span>Frais :</span> <span>${esc(j.feed||"")}</span> ${safeUrl(j.feeu)?`<a href="${esc(safeUrl(j.feeu))}" target="_blank" rel="noopener noreferrer">Source</a>`:""} · ${j.fees==="officiel"?"page officielle consultée en novembre 2026":"compilation publique consultée en avril 2026, à vérifier avant de soumettre"}</p>`:""}
+    ${j.ctry&&j.ctry.length?`<div><b>Pays des auteurs</b> <span class="note">(part des ${j.n21.toLocaleString("fr-FR")} articles 2021+ avec au moins un auteur du pays)</span><div class="badges" style="margin-top:6px">${j.ctry.map(c=>`<span class="b">${esc(c[0])} ${esc(c[1])} %</span>`).join("")}</div></div>`:""}
     ${j.top&&j.top.length?`<div><b>Thèmes les plus publiés</b><div class="badges" style="margin-top:6px">${j.top.map(t=>`<span class="b">${esc(t[0])}</span>`).join("")}</div></div>`:""}
     ${j.kw&&j.kw.length?`<div><b>Mots-clés propres au journal</b> <span class="note">(calculés sur ses articles 2021+)</span><div class="badges" style="margin-top:6px">${j.kw.map(t=>`<span class="b">${esc(t)}</span>`).join("")}</div></div>`:""}
     <div id="dlgart"></div>
@@ -948,16 +953,16 @@ function openCard(i){
     </div></details>
     <div class="fgroup"><label for="dlgnote">Mes notes sur ce journal</label><textarea id="dlgnote" placeholder="Délais, retours d'éditeurs, numéros spéciaux…">${esc(notes[i]||"")}</textarea></div>
     <div class="badges">
-      ${j.url?`<a class="btn ghost" href="${esc(j.url)}" target="_blank" rel="noopener">Site du journal (aims & scope)</a>`:""}
-      ${j.oaid?`<a class="btn ghost" href="https://openalex.org/sources/${esc(j.oaid)}" target="_blank" rel="noopener">Fiche OpenAlex</a>`:""}
-      ${j.is&&j.is[0]?`<a class="btn ghost" href="https://www.scimagojr.com/journalsearch.php?q=${encodeURIComponent(j.is[0])}" target="_blank" rel="noopener">SCImago</a>`:""}
-      <a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent('site:scirev.org "'+j.t+'"')}" target="_blank" rel="noopener">Expériences SciRev</a>
-      ${j.is&&j.is[0]?`<a class="btn ghost" href="https://mjl.clarivate.com/search-results?issn=${encodeURIComponent(j.is[0])}" target="_blank" rel="noopener">Web of Science (Clarivate)</a>`:""}
-      ${finderFor(j)?`<a class="btn ghost" href="${finderFor(j)}" target="_blank" rel="noopener">Outil de l'éditeur pour cibler une revue</a>`:""}
+      ${safeUrl(j.url)?`<a class="btn ghost" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">Site du journal (aims & scope)</a>`:""}
+      ${j.oaid?`<a class="btn ghost" href="https://openalex.org/sources/${esc(j.oaid)}" target="_blank" rel="noopener noreferrer">Fiche OpenAlex</a>`:""}
+      ${j.is&&j.is[0]?`<a class="btn ghost" href="https://www.scimagojr.com/journalsearch.php?q=${encodeURIComponent(j.is[0])}" target="_blank" rel="noopener noreferrer">SCImago</a>`:""}
+      <a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent('site:scirev.org "'+j.t+'"')}" target="_blank" rel="noopener noreferrer">Expériences SciRev</a>
+      ${j.is&&j.is[0]?`<a class="btn ghost" href="https://mjl.clarivate.com/search-results?issn=${encodeURIComponent(j.is[0])}" target="_blank" rel="noopener noreferrer">Web of Science (Clarivate)</a>`:""}
+      ${finderFor(j)?`<a class="btn ghost" href="${finderFor(j)}" target="_blank" rel="noopener noreferrer">Outil de l'éditeur pour cibler une revue</a>`:""}
       ${typeof OT !== "undefined"?`<button class="btn ghost" type="button" id="dlgchk">Préparer ma soumission (liste de contrôle)</button><button class="btn ghost" type="button" id="dlgcmp">Ajouter au comparateur</button>`:""}
       <button class="btn" type="button" data-fav="${i}">${favs.has(i)?"Retirer des favoris":"Ajouter aux favoris"}</button>
     </div>`;
-  if (CORPUS && CORPUS.art[i]) $("#dlgart").innerHTML = `<b>Articles récents les plus cités</b><ul>${CORPUS.art[i].slice(0,5).map(a=>`<li>${a[1]?`<a href="https://doi.org/${esc(a[1])}" target="_blank" rel="noopener">${esc(a[0])}</a>`:esc(a[0])} <span class="note">(${a[2]}, ${a[3]} cit.)</span></li>`).join("")}</ul>`;
+  if (CORPUS && CORPUS.art[i]) $("#dlgart").innerHTML = `<b>Articles récents les plus cités</b><ul>${CORPUS.art[i].slice(0,5).map(a=>`<li>${a[1]?`<a href="https://doi.org/${esc(a[1])}" target="_blank" rel="noopener noreferrer">${esc(a[0])}</a>`:esc(a[0])} <span class="note">(${esc(a[2])}, ${esc(a[3])} cit.)</span></li>`).join("")}</ul>`;
   $("#dlgx").onclick = () => $("#dlg").close();
   if ($("#dlgchk")) $("#dlgchk").onclick = () => { OT.chk = i; OT.tab = "checklist"; $("#dlg").close(); if (location.hash === "#outils") renderOutils(); else location.hash = "#outils"; };
   if ($("#dlgcmp")) $("#dlgcmp").onclick = () => { if (!OT.cmp.includes(i) && OT.cmp.length < 5) { OT.cmp.push(i); toast("Ajoutée au comparateur (Outils de soumission)."); } else toast(OT.cmp.includes(i) ? "Déjà dans le comparateur." : "Le comparateur est plein (5 revues)."); };
@@ -1228,10 +1233,10 @@ function renderMatch(){
     const extra = `<div style="display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap"><b>#${k+1}</b><span class="meter" title="Pertinence"><i style="width:${Math.round(r.relN*100)}%"></i></span><span class="note">pertinence ${Math.round(r.relN*100)} %</span>${r.shared.length?`<span class="note">· termes communs : ${esc(r.shared.join(", "))}</span>`:""}</div>
       ${r.fragile?`<p class="note" style="margin:6px 0 0"><span class="b warn">fragile</span> <span>Classement fragile : cette revue doit surtout son rang à un seul article proche du vôtre.</span></p>`:""}
       ${typeof miniFacts === "function" ? miniFacts(r.i) : ""}
-      ${r.best.length?`<p class="note" style="margin:6px 0 0"><b>Articles voisins à prendre comme modèle :</b></p><ul class="note" style="margin:2px 0 0;padding-left:18px">${r.best.map(x=>`<li>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener">${esc(x.a[0])}</a>`:esc(x.a[0])} (${x.a[2]})</li>`).join("")}</ul>`:""}`;
+      ${r.best.length?`<p class="note" style="margin:6px 0 0"><b>Articles voisins à prendre comme modèle :</b></p><ul class="note" style="margin:2px 0 0;padding-left:18px">${r.best.map(x=>`<li>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener noreferrer">${esc(x.a[0])}</a>`:esc(x.a[0])} (${esc(x.a[2])})</li>`).join("")}</ul>`:""}`;
     return rowHTML(j, extra);
   }).join("");
-  const ar = arts.map(x => `<tr><td>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener">${esc(x.a[0])}</a>`:esc(x.a[0])}</td><td>${esc(J[x.i].t)}</td><td>${x.a[2]}</td><td>${Math.round(Math.min(1,x.s)*100)}</td></tr>`).join("");
+  const ar = arts.map(x => `<tr><td>${x.a[1]?`<a href="https://doi.org/${esc(x.a[1])}" target="_blank" rel="noopener noreferrer">${esc(x.a[0])}</a>`:esc(x.a[0])}</td><td>${esc(J[x.i].t)}</td><td>${esc(x.a[2])}</td><td>${Math.round(Math.min(1,x.s)*100)}</td></tr>`).join("");
   $("#cout").innerHTML = `<h2 style="margin:6px 0 10px">Comparer les 5 premières revues</h2>
     <div class="tablewrap panel"><table><thead><tr><th>Revue</th><th>Pertinence</th><th>FNEGE</th><th>AJG</th><th>ABDC</th><th>Scopus</th><th>Accès</th><th>Solidité</th></tr></thead><tbody>${top5}</tbody></table>
     <p class="note">« Fragile » : la revue doit surtout son rang à un seul article proche du vôtre ; vérifiez ses aims & scope.</p>
@@ -1252,7 +1257,7 @@ async function refine(){
   if (!LAST) return;
   const btn = $("#refine"); btn.disabled = true; btn.textContent = "Connexion à Claude…";
   if (!(await getSample())) {
-    $("#refineout").innerHTML = `<p class="note">« Affiner avec Claude » fonctionne seulement dans la version Claude du site (<a href="https://claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE" target="_blank" rel="noopener">claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE</a>), avec un compte Claude connecté.</p>`;
+    $("#refineout").innerHTML = `<p class="note">« Affiner avec Claude » fonctionne seulement dans la version Claude du site (<a href="https://claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE" target="_blank" rel="noopener noreferrer">claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE</a>), avec un compte Claude connecté.</p>`;
     btn.disabled = false; btn.textContent = "Affiner avec Claude"; return;
   }
   btn.textContent = "Claude réfléchit…";
@@ -1290,7 +1295,17 @@ function indexes(){
   if (IDX_T) return; IDX_T = new Map(); IDX_I = new Map();
   for (const j of J){ IDX_T.set(normT(j.t), j.i); for (const s of (j.is||[])) IDX_I.set(s, j.i); }
 }
+/* Sécurité : un classement importé (relu depuis le navigateur) ne peut écrire que dans les colonnes prévues,
+   avec des valeurs courtes. Tout enregistrement mal formé est ignoré. */
+const IMP_LISTS = ["fn","ajg","abdc","ft","custom"];
+function cleanImported(a){
+  if (!Array.isArray(a)) return [];
+  return a.filter(x => x && typeof x === "object" && x.v === 2 && IMP_LISTS.includes(x.list) && Array.isArray(x.rows)).slice(0, 30).map(x => ({ v:2, list:x.list,
+    name:String(x.name ?? "").slice(0, 80), date:String(x.date ?? "").slice(0, 10),
+    rows:x.rows.filter(r => Array.isArray(r) && typeof r[0] === "string").slice(0, 20000).map(r => [r[0], String(r[1] ?? "").slice(0, 40)]) }));
+}
 function applyImported(){
+  imported = cleanImported(imported);
   for (const j of J) { delete j.extra; }
   for (const imp of imported){
     if (imp.v !== 2) continue;
@@ -1324,7 +1339,10 @@ function parseCSV(text){
 let xlsxP = null;
 function loadXLSX(){
   if (typeof XLSX !== "undefined") return Promise.resolve();
-  return xlsxP || (xlsxP = new Promise((ok, ko) => { const sc = document.createElement("script"); sc.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"; sc.onload = ok; sc.onerror = () => { xlsxP = null; ko(); }; document.head.appendChild(sc); }));
+  return xlsxP || (xlsxP = new Promise((ok, ko) => { const sc = document.createElement("script"); sc.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js";
+    /* Sécurité : version figée et empreinte du fichier. Si le fichier servi diffère d'un seul octet, le navigateur refuse de l'exécuter. */
+    sc.integrity = "sha512-r22gChDnGvBylk90+2e/ycr3RVrDi8DIOkIGNhJlKfuyQM4tIRAI062MaV8sfjQKYVGjOBaZBOA87z+IhZE9DA=="; sc.crossOrigin = "anonymous"; sc.referrerPolicy = "no-referrer";
+    sc.onload = ok; sc.onerror = () => { xlsxP = null; ko(); }; document.head.appendChild(sc); }));
 }
 async function onFile(ev){
   const f = ev.target.files[0]; if (!f) return;
@@ -1461,15 +1479,9 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   try { const s = JSON.parse(localStorage.getItem("aj-mine")||"{}"); if (s.v === 2) { favs = favsFrom(s.favs); notes = fromStore(s.notes); SUBS = fromStore(s.subs); } } catch(e){}
   try { const f = JSON.parse(localStorage.getItem("aj-facts2")||"{}"); FACTS = fromStore(f); } catch(e){}
   render();
-  if (window.claude && claude.use) {
-    getSample();
-    try {
-      db = await claude.use("db");
-      const u = await claude.use("user");
-      if (u) uid = await u.id();
-      if (db) { await loadImported(); await loadMine(); await loadFacts(); tiles(); render(); }
-    } catch(e){}
-  }
+  /* Sécurité : la page ne demande aucune base partagée. Favoris, notes, délais saisis et classements importés
+     restent dans le navigateur de chaque lecteur ; personne ne peut écrire un contenu que les autres lecteurs verraient. */
+  if (window.claude && claude.use) getSample();
 })();
 </script>
 <script src="outils.js"></script>

@@ -13,6 +13,10 @@ LAB = [("mots_max","Longueur maximale (mots)"),("pages_max","Longueur maximale (
   ("highlights","Highlights"),("resume_graphique","Résumé graphique"),("ia","IA générative"),("donnees","Données"),("statut_revue","Statut de la revue")]
 DJ = [("premiere_decision_j","1re décision (jours)"),("decision_apres_revue_j","Décision après évaluation (jours)"),("acceptation_j","Soumission → acceptation (jours)"),("publication_en_ligne_j","Acceptation → en ligne (jours)")]
 e = lambda s: html.escape(str(s))
+# Sécurité : un lien n'est écrit que s'il commence par http:// ou https:// (jamais javascript:, data:, ni adresse relative).
+ok_url = lambda u: bool(re.match(r"^https?://[^\s\"'<>`\\]+$", str(u or "").strip(), re.I))
+# Ces pages n'ont aucun script : la politique de sécurité interdit tout script, toute image externe et tout formulaire.
+CSP = "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
 def slug(t):
   t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
   return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:70]
@@ -29,8 +33,8 @@ for j in J:
   rows += [(l, (g.get("delais_jours") or {}).get(k)) for k, l in DJ if (g.get("delais_jours") or {}).get(k) is not None]
   desc_bits = ranks[:3] + [f"{g['mots_max']} mots max." if isinstance(g.get("mots_max"), int) and g["mots_max"] >= 2000 else None, g.get("evaluation"), f"frais : {g['frais_soumission']}" if g.get("frais_soumission") and g["frais_soumission"] != "aucun mentionné" else None]
   desc = f"{j['t']} : classements, consignes aux auteurs et frais. " + " · ".join(x for x in desc_bits if x)
-  calls = "".join(f'<li>{e(c["date_limite"])} : <a href="{e(c["url"])}" rel="noopener">{e(c["titre"])}</a></li>' for c in A.get(str(i), []))
-  page = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  calls = "".join((f'<li>{e(c["date_limite"])} : <a href="{e(c["url"].strip())}" rel="noopener noreferrer">{e(c["titre"])}</a></li>' if ok_url(c.get("url")) else f'<li>{e(c["date_limite"])} : {e(c["titre"])}</li>') for c in A.get(str(i), []))
+  page = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="{CSP}"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(j['t'])} : consignes aux auteurs, classements, frais | Atlas Journaux</title>
 <meta name="description" content="{e(desc[:300])}"><link rel="canonical" href="{BASE}revue/{name}">
 <style>body{{font-family:system-ui,sans-serif;max-width:820px;margin:2em auto;padding:0 1em;line-height:1.6;color:#1d2433}}table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #e3e6ee;padding:6px;text-align:left}}th{{width:45%;color:#5b6475;font-weight:500}}.b{{display:inline-block;background:#eef1f8;border-radius:99px;padding:2px 10px;margin:2px;font-size:14px}}a.btn{{display:inline-block;background:#2b4a8b;color:#fff;padding:9px 16px;border-radius:10px;text-decoration:none}}</style></head><body>
@@ -40,7 +44,7 @@ for j in J:
 <p>{''.join(f'<span class="b">{e(r)}</span>' for r in ranks)}</p>
 <h2>Consignes aux auteurs : l'essentiel</h2>
 {('<table>' + ''.join(f'<tr><th>{e(l)}</th><td>{e(v)}</td></tr>' for l, v in rows) + '</table>') if rows else '<p>Consignes non trouvées.</p>'}
-{f'<p>Source : <a href="{e(g["page"])}" rel="noopener">page officielle</a>, relevée le {e(g.get("verifie_le",""))}. Une case absente veut dire « non trouvé ».</p>' if g.get('page') else ''}
+{f'<p>Source : <a href="{e(g["page"].strip())}" rel="noopener noreferrer">page officielle</a>, relevée le {e(g.get("verifie_le",""))}. Une case absente veut dire « non trouvé ».</p>' if ok_url(g.get('page')) else ''}
 {f'<h2>Appels à contributions ouverts</h2><ul>{calls}</ul>' if calls else ''}
 <p><a class="btn" href="{BASE}#revue={i}">Ouvrir la fiche complète dans l'Atlas</a></p>
 </body></html>"""

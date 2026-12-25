@@ -12,10 +12,19 @@ Site publié : https://claude.ai/artifact/SkNR9du8en4tkeXEnxmwDE (artefact `d082
 
 ## Publication (depuis le 25 décembre 2026)
 Fichiers à publier : `index.html`, `outils.js`, `i18n.js`, `data/journaux.json`, `data/guides.json`, `data/appels.json`, `data/corpus.json`, `data/corpus-index.txt`.
+0. Si un script de `index.html` a changé : `python3 validation/csp.py` (met à jour les empreintes de la CSP).
 1. Contrôle de la recherche par résumé : la commande ci-dessus doit donner top10 = 67 (jamais moins).
 2. Contrôle dans un navigateur sans tête : `cd site && python3 -m http.server 8765`, puis `python3 validation/controle_navigateur.py` → « ERRORS: 0 » et aucune phrase française non traduite en anglais ou en espagnol.
 3. Dépôt googGPT/atlas-journaux (GitHub Pages) : copier les fichiers, puis `python3 guides/pages_revues.py <clone>` (pages par revue et sitemap), commit, push.
 4. Artefact Claude : publier les fichiers modifiés (capacités déclarées : `sample`, `downloads`).
+
+## Sécurité (audit du 25 décembre 2026)
+- **Aucun secret dans le site** : la page est statique, tout ce qu'elle contient est lisible par n'importe quel visiteur. Ne jamais y mettre de clé, de jeton ni de mot de passe. Des « variables d'environnement » n'ont de sens que sur un serveur ou dans GitHub Actions (Settings → Secrets and variables → Actions).
+- **Politique de sécurité du contenu (CSP)** : la balise `<meta http-equiv="Content-Security-Policy">` de `index.html` liste l'empreinte de chaque script écrit dans la page. **Après toute modification d'un script de `index.html`, lancer `python3 validation/csp.py`** (sinon la page reste vide ; `python3 validation/csp.py --verifie` et le contrôle navigateur le détectent). Pas d'attribut `onclick=` dans le HTML : brancher les événements en JavaScript.
+- **Texte venu des données ou de l'utilisateur** : toujours passer par `esc()` avant de l'écrire avec `innerHTML` ; tout lien venu des données passe par `safeUrl()` (http/https seulement) ; tout lien externe porte `rel="noopener noreferrer"`.
+- **Classements importés** : `cleanImported()` n'accepte que les colonnes `fn`, `ajg`, `abdc`, `ft`, `custom` et des valeurs courtes.
+- **Bibliothèque Excel** : version figée (0.18.5) avec empreinte `integrity` ; pour changer de version, recalculer l'empreinte (`openssl dgst -sha512 -binary fichier | openssl base64 -A`) et mettre à jour `XLSX` dans `validation/csp.py`.
+- **Pas de base partagée** dans l'artefact Claude (capacité `db` non déclarée et non demandée) : favoris, notes et imports restent dans le navigateur de chaque lecteur.
 
 Règles de l'interface :
 - Tout texte français ajouté dans `index.html` ou `outils.js` doit avoir sa traduction dans `i18n.js` (dictionnaire, ou motif si le texte contient un nombre).
