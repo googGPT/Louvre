@@ -165,6 +165,7 @@ footer a{color:var(--muted)}
     <nav id="nav">
       <a href="#journaux" data-v="journaux">Journaux</a>
       <a href="#ciblage" data-v="ciblage">Trouver mon journal</a>
+      <a href="#outils" data-v="outils">Outils de soumission</a>
       <a href="#favoris" data-v="favoris">Mes favoris et soumissions</a>
       <a href="#actualiser" data-v="actualiser">Actualiser les classements</a>
       <a href="#guide" data-v="guide">Mode d'emploi</a>
@@ -223,6 +224,9 @@ footer a{color:var(--muted)}
     </div>
   </div>
 </section>
+
+<!-- ================= OUTILS ================= -->
+<section class="view" id="v-outils"></section>
 
 <!-- ================= CIBLAGE ================= -->
 <section class="view" id="v-ciblage">
@@ -1159,10 +1163,11 @@ function stamp(){
 /* ---------------- routage ---------------- */
 function route(){
   const v = (location.hash||"#journaux").slice(1);
-  const ok = ["journaux","ciblage","favoris","actualiser","guide","sources"].includes(v) ? v : "journaux";
+  const ok = ["journaux","ciblage","outils","favoris","actualiser","guide","sources"].includes(v) ? v : "journaux";
   document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-"+ok));
   document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.dataset.v === ok));
   if (ok === "favoris") renderFavs();
+  if (ok === "outils" && J.length && window.renderOutils) renderOutils();
 }
 document.addEventListener("click", e => {
   const f = e.target.closest("[data-fav]"); if (f) { e.stopPropagation(); toggleFav(f.dataset.fav); return; }
@@ -1212,6 +1217,7 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   window.addEventListener("langchange", stamp);
   $("#srcs").innerHTML = `<table><tbody>${Object.entries(META.sources).map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>`;
   buildFilters(); buildCiblage(); tiles(); render();
+  if ((location.hash||"") === "#outils") renderOutils();
   $("#ufile").addEventListener("change", onFile);
   try { const s = JSON.parse(localStorage.getItem("aj-imported")||"[]"); if (s.length) { imported = s; applyImported(); render(); } } catch(e){}
   IDX = new Map(J.map((j, i) => [KEY(i), i]));
@@ -1229,5 +1235,6 @@ document.querySelectorAll("[data-quick]").forEach(b => b.addEventListener("click
   }
 })();
 </script>
+<script src="outils.js"></script>
 </body>
 </html>
