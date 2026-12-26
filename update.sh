@@ -22,4 +22,5 @@ bash build/reconstruire.sh                          # corpus élargi + modèle a
 python3 guides/appliquer_corrections.py                # corrections d'accès vérifiées (DOAJ, OpenAlex)
 python3 guides/cache_openalex.py || echo "Cache OpenAlex non rafraîchi (réseau) : l'ancien cache sert de secours"
 python3 guides/nettoyage.py                            # règles de nettoyage rejouées (ISSN, frais, accès, adresses, éditeurs, mots-clés, appels)
+python3 guides/fusion_frais_moments.py                 # frais par moment de paiement (soumission, après acceptation, optionnels, APC) depuis guides/frais_moments/res_*.json
 echo "Terminé : $(date)"

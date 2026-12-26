@@ -1,0 +1,51 @@
+{
+ "note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
+ "n": 5,
+ "contradictions": [
+  {
+   "id": 458,
+   "journal": "Contemporary Accounting Research",
+   "probleme": "montants différents",
+   "frais_soumission": "250 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "700 CAD non-membres ; 300 CAD membres CAAA",
+   "source": "https://caaa.ca/journals-and-research/contemporary-accounting-research-car",
+   "lu_le": "2026-12-26"
+  },
+  {
+   "id": 921,
+   "journal": "INFORMS Transactions on Education",
+   "probleme": "fiche : frais à la soumission ; relevé : aucun",
+   "frais_soumission": "oui (montant à vérifier)",
+   "frais_moments_soumission": "aucun",
+   "source": "https://pubsonline.informs.org/page/ited/submission-guidelines",
+   "lu_le": "2026-12-26"
+  },
+  {
+   "id": 1219,
+   "journal": "Journal of Accounting and Economics",
+   "probleme": "montants différents",
+   "frais_soumission": "650 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "500 USD (+ TVA pour les auteurs de l'UE)",
+   "source": "https://accounting.wharton.upenn.edu/jae-payment/",
+   "lu_le": "2026-12-26"
+  },
+  {
+   "id": 2277,
+   "journal": "Scandinavian Journal of Economics",
+   "probleme": "montants différents",
+   "frais_soumission": "100 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "135 USD non remboursables",
+   "source": "https://sje.scholasticahq.com/for-authors",
+   "lu_le": "2026-12-26"
+  },
+  {
+   "id": 2970,
+   "journal": "Benchmarking",
+   "probleme": "fiche : aucun frais ; relevé : frais à la soumission",
+   "frais_soumission": "aucun (indiqué par la revue)",
+   "frais_moments_soumission": "0 IDR (Article Submission: 0.00) ; la page mentionne aussi un « processing fee » dans la phase de soumission",
+   "source": "https://jurnal.uinsu.ac.id/index.php/benchmarking/about/submissions",
+   "lu_le": "2026-12-26"
+  }
+ ]
+}

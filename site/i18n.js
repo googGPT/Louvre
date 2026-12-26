@@ -462,5 +462,24 @@ I18N_PATTERNS.push(
   [new RegExp(`^délai (soumission → acceptation|soumission → 1re décision|acceptation → en ligne) de (${NUM}) j : (.+)$`), (m,L)=>{ const k={"soumission → acceptation":["submission → acceptance time","plazo envío → aceptación"],"soumission → 1re décision":["submission → 1st decision time","plazo envío → 1.ª decisión"],"acceptation → en ligne":["acceptance → online time","plazo aceptación → en línea"]}[m[1]][L]; const r=trSub(m[3],L); return `${k} ${L?"de":"of"} ${m[2]} d: ${r}`; }],
   [new RegExp(`^≤ (${NUM}) mots$`), (m,L)=>[`≤ ${m[1]} words`,`≤ ${m[1]} palabras`][L]],
 );
+/* Frais par moment de paiement (rubrique de la fiche et filtre « Aucun frais obligatoire connu ») */
+Object.assign(I18N_DICT, {
+"Frais : quand et combien":["Fees: when and how much","Tasas: cuándo y cuánto"],
+"À la soumission":["At submission","En el envío"],
+"Après acceptation (obligatoire)":["After acceptance (mandatory)","Tras la aceptación (obligatorias)"],
+"Optionnels (accès ouvert, couleur…)":["Optional (open access, colour…)","Opcionales (acceso abierto, color…)"],
+"APC obligatoire (revue en accès ouvert)":["Mandatory APC (open-access journal)","APC obligatorio (revista de acceso abierto)"],
+"Non mentionné sur la page":["Not mentioned on the page","No mencionado en la página"],
+"Relevé le":["Checked on","Consultado el"],
+"Frais après acceptation : non vérifiés":["Fees after acceptance: not checked","Tasas tras la aceptación: no verificadas"],
+"La page de la revue indique qu'il n'y a ni frais de soumission ni frais de publication obligatoires.":["The journal's page states that there is no submission fee and no mandatory publication fee.","La página de la revista indica que no hay tasa de envío ni tasa de publicación obligatoria."],
+"Aucun frais obligatoire connu (ni avant ni après acceptation)":["No known mandatory fee (neither before nor after acceptance)","Ninguna tasa obligatoria conocida (ni antes ni después de la aceptación)"],
+"aucun frais obligatoire connu":["no known mandatory fee","ninguna tasa obligatoria conocida"],
+});
+I18N_PATTERNS.push(
+  [new RegExp(`^Aucun frais obligatoire connu : frais vérifiés \\(avant et après acceptation\\) pour (${NUM}) revues sur (${NUM}), dont (${NUM}) sans frais obligatoire\\. Les revues non vérifiées sont écartées par ce filtre\\.$`),
+   (m,L)=>[`No known mandatory fee: fees checked (before and after acceptance) for ${m[1].trim()} journals out of ${m[2].trim()}, of which ${m[3].trim()} have no mandatory fee. Unchecked journals are excluded by this filter.`,
+           `Ninguna tasa obligatoria conocida: tasas verificadas (antes y después de la aceptación) para ${m[1].trim()} revistas de ${m[2].trim()}, de las cuales ${m[3].trim()} sin tasa obligatoria. Las revistas no verificadas quedan excluidas por este filtro.`][L]],
+);
 const I18N_OBS = new MutationObserver(ms => { if (!LANG) { for (const m of ms) for (const n of m.addedNodes) if (n.nodeType===3) I18N_ORIG.set(n, n.nodeValue); return; } for (const m of ms){ if (m.type === "characterData") trNode(m.target); else m.addedNodes.forEach(trNode); } });
 I18N_OBS.observe(document.body, { childList:true, subtree:true, characterData:true });

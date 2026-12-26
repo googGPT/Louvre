@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-HEgqNWvTOGnHR3+S9j98K3p6osmwI+T51LfRvlRJC1w=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TtrpNFBdPo4PdevjbeXMT+FVvjmQNZcRt4HTR3EjmBQ=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -211,6 +211,9 @@ details.opts>.in{display:flex;flex-direction:column;gap:14px}
 .sec>h3{font-family:var(--body);font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);display:flex;align-items:center;gap:10px}
 .sec>h3::after{content:"";flex:1;height:1px;background:var(--line)}
 .kv.tpl{border-style:dashed}
+.fm .fm-nm{font-weight:400;color:var(--muted)}
+.fm .fm-nv{font-style:italic}
+.fm .fm-cit{font-style:italic}
 .kv small{display:block;font-size:.7188rem;color:var(--muted);font-weight:400;margin-top:2px}
 .cover{border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 8px 8px 0;padding:8px 11px;font-size:.8125rem;color:var(--ink)}
 .dlgtop{display:flex;justify-content:space-between;gap:10px;align-items:start;position:sticky;top:-22px;background:var(--card);padding:10px 0 8px;margin-top:-10px;z-index:2;border-bottom:1px solid var(--line)}
@@ -609,7 +612,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
       <div class="fgroup"><span>Quartile Scopus (SJR)</span><div class="chips" data-f="q"></div></div>
       <div class="fgroup"><span>Listes</span><div class="chips" data-f="lists"></div></div>
       <div class="fgroup"><span>Modèle économique</span><div class="chips" data-f="oa"></div></div>
-      <div class="fgroup"><span>Frais de soumission</span><div class="chips" data-f="fee"></div></div>
+      <div class="fgroup"><span>Frais de soumission</span><div class="chips" data-f="fee"></div><small class="note" id="nofeenote"></small></div>
       <div class="fgroup"><label for="apcmax">APC maximum (USD)</label><input type="number" id="apcmax" min="0" step="500" placeholder="sans limite" aria-describedby="apcnote"><small class="note" id="apcnote">Les revues en accès ouvert dont l'APC est inconnu sont écartées.</small></div>
       <div class="fgroup"><label for="fnd">Domaine FNEGE</label><select id="fnd"><option value="">Tous</option></select></div>
       <div class="fgroup"><label for="ajgf">Champ AJG</label><select id="ajgf"><option value="">Tous</option></select></div>
@@ -659,6 +662,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
       <div class="fgroup"><label for="capc">APC maximum (USD)</label><input type="number" id="capc" min="0" step="500" placeholder="sans limite" aria-describedby="capcnote"><small class="note" id="capcnote">Les revues en accès ouvert dont l'APC est inconnu sont écartées.</small></div>
       <div class="fgroup"><span>Contraintes de soumission (consignes des revues)</span>
         <label class="ck"><input type="checkbox" id="cs_free"> Écarter les revues à frais de soumission</label>
+        <label class="ck"><input type="checkbox" id="cs_nofee" aria-describedby="cs_nofeenote"> Aucun frais obligatoire connu (ni avant ni après acceptation)</label><small class="note" id="cs_nofeenote"></small>
         <label for="cs_fn">FNEGE au moins</label><select id="cs_fn"><option value="">—</option><option value="1*">1*</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
         <label for="cs_words">Mon article fait (mots)</label><input type="number" id="cs_words" min="0" step="500" placeholder="ex. 9000">
         <label for="cs_eval">Évaluation</label><select id="cs_eval"><option value="">Peu importe</option><option value="double anonyme">double anonyme</option><option value="simple anonyme">simple anonyme</option></select>
@@ -1067,7 +1071,7 @@ const OAS = ["Abonnement / hybride","Accès ouvert (APC)","Accès ouvert (frais 
 const LISTS = [["ft","FT50"],["sc","Scopus"],["doaj","DOAJ"],["fr","Francophone FNEGE"]];
 const PTS = { fn:{"1*":5,"1":4,"2":3,"3":2,"4":1}, ajg:{"4*":5,"4":4,"3":3,"2":2,"1":1}, abdc:{"A*":4,"A":3,"B":2,"C":1} };
 const F = { fn:new Set(), ajg:new Set(), abdc:new Set(), q:new Set(), lists:new Set(), oa:new Set(), fee:new Set() };
-const FEEF = [["free","Gratuite"],["paid","Payante"],["known","Montant connu"]];
+const FEEF = [["free","Gratuite"],["paid","Payante"],["known","Montant connu"],["nofee","Aucun frais obligatoire connu (ni avant ni après acceptation)"]];
 let FACTS = {}, SUBS = {};
 
 function prestige(j){
@@ -1110,6 +1114,7 @@ function rowHTML(j, extra=""){
 function buildFilters(){
   for (const [k, vals] of Object.entries(RANKS)) $(`[data-f="${k}"]`).innerHTML = vals.map(v=>`<button type="button" class="chip" aria-pressed="false" data-k="${k}" data-v="${v}">${v}</button>`).join("");
   $(`[data-f="lists"]`).innerHTML = LISTS.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-k="lists" data-v="${k}">${l}</button>`).join("");
+  $("#nofeenote").textContent = nofeeNote();
   $(`[data-f="fee"]`).innerHTML = FEEF.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-k="fee" data-v="${k}">${l}</button>`).join("");
   $(`[data-f="oa"]`).innerHTML = OAS.map(v=>`<button type="button" class="chip" aria-pressed="false" data-k="oa" data-v="${v}">${v}</button>`).join("");
   const dom = [...new Set(J.map(j=>j.fnd).filter(Boolean))].sort(), fld = [...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort();
@@ -1165,6 +1170,7 @@ function filtered(){
     if (F.fee.has("free") && feeState(j) !== "free") return false;
     if (F.fee.has("paid") && feeState(j) !== "paid") return false;
     if (F.fee.has("known") && j.fee == null) return false;
+    if (F.fee.has("nofee") && !noFeeKnown(GUIDES[j.i])) return false;   /* inconnu ≠ gratuit : sans relevé, la revue est écartée */
     if (apcExcl(j, apc)) return false;
     if (fnd && j.fnd !== fnd) return false;
     if (ajgf && j.ajgf !== ajgf) return false;
@@ -1234,12 +1240,13 @@ function d1Of(j){ const f = +(FACTS[j.i] || {}).t1; if (f) return f; const d = (
 /* Règles communes à un éditeur : un champ est marqué ainsi quand au moins 90 % des fiches de l'éditeur (20 fiches ou plus)
    portent la même valeur. La valeur vient alors du gabarit de l'éditeur, pas d'un choix propre à la revue. */
 const TPL_FIELDS = ["ia","preprints","donnees","credit","orcid","anglais","references","evaluation","latex","page_titre_separee"];
-const TPL = new Map(), COVER = { real:0, taux:0, d1:0, tauxTF:0 };
+const TPL = new Map(), COVER = { real:0, taux:0, d1:0, tauxTF:0, fm:0, fmok:0 };
 function prepGuides(){
   const by = new Map(), TF = /Taylor & Francis|Routledge|Cogent|Informa/;
   for (const [k, g] of Object.entries(GUIDES)){
     const j = J[+k]; if (!j) continue;
     if (g.page) PAGES_N.set(g.page, (PAGES_N.get(g.page) || 0) + 1);
+    if (g.frais_moments) { COVER.fm++; if (noFeeKnown(g)) COVER.fmok++; }
     if (/^\d+ ?%/.test(g.taux_acceptation || "")) { COVER.taux++; if (TF.test(j.pub || "")) COVER.tauxTF++; }
     if ((g.delais_jours || {}).premiere_decision_j != null) COVER.d1++;
     if (g.consignes_en_ligne || g.source_fiche) continue;
@@ -1261,6 +1268,31 @@ function guideWarn(i){
   if (g.modele_acces === "libre accès complet" && jj.oa === "Abonnement / hybride") warn.push("La page de la revue annonce un libre accès complet ; OpenAlex et le DOAJ ne le confirment pas.");
   if (jj.apc && ga && Math.abs(+ga[1] - jj.apc) / jj.apc > 0.1) warn.push(`Deux montants d'APC différents : ${nf(jj.apc)} USD dans les bases, ${nf(+ga[1])} USD sur la page de la revue.`);
   return warn;
+}
+/* Frais par moment de paiement (champ frais_moments, relevé sur la page de la revue par guides/fusion_frais_moments.py).
+   Sans relevé : « non vérifiés » (jamais « aucun frais » faute de données). Valeur absente du relevé = la page n'en parle pas. */
+const FM_ROWS = [["soumission","À la soumission"],["apres_acceptation","Après acceptation (obligatoire)"],["optionnels","Optionnels (accès ouvert, couleur…)"],["apc_obligatoire","APC obligatoire (revue en accès ouvert)"]];
+const fmNone = v => v == null || v === "aucun";
+/* Filtre « Aucun frais obligatoire connu » : relevé présent, rien d'obligatoire avant ni après acceptation, et gratuité dite par la page. */
+function noFeeKnown(g){
+  const fm = g && g.frais_moments; if (!fm) return false;
+  return fmNone(fm.soumission) && fmNone(fm.apres_acceptation) && fmNone(fm.apc_obligatoire) && (fm.aucun_frais_obligatoire === true || fm.soumission === "aucun");
+}
+/* Note sous le filtre : nombre de revues dont les frais par moment de paiement ont été relevés. */
+const nofeeNote = () => `Aucun frais obligatoire connu : frais vérifiés (avant et après acceptation) pour ${nf(COVER.fm)} revues sur ${nf(J.length)}, dont ${nf(COVER.fmok)} sans frais obligatoire. Les revues non vérifiées sont écartées par ce filtre.`;
+function fraisMomentsHTML(g){
+  const fm = g && g.frais_moments;
+  if (!fm) return `<div class="sec fm"><h3>Frais : quand et combien</h3><p class="note fm-nv" style="margin:0">Frais après acceptation : non vérifiés</p></div>`;
+  const rows = FM_ROWS.map(([k, l]) => { const v = fm[k];
+    const val = v == null ? `<b class="fm-nm">Non mentionné sur la page</b>` : v === "aucun" ? `<b>Aucun</b>` : `<b>${esc(nsp(v))}</b>`;
+    return `<div class="kv" data-fm="${k}"><span>${l}</span>${val}</div>`; }).join("");
+  const cit = (fm.citation || []).map(c => `<span class="fm-cit noi18n">« ${esc(c)} »</span>`).join(" ");
+  const src = safeUrl(fm.source);
+  return `<div class="sec fm"><h3>Frais : quand et combien</h3>
+    ${fm.aucun_frais_obligatoire === true ? `<p class="note" style="margin:0">La page de la revue indique qu'il n'y a ni frais de soumission ni frais de publication obligatoires.</p>` : ""}
+    <div class="grid2">${rows}</div>
+    ${cit ? `<p class="note" style="margin:0">${cit}</p>` : ""}
+    <p class="note" style="margin:0">${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a> · ` : ""}<span>Relevé le</span> <span>${esc(fm.lu_le || "")}</span></p></div>`;
 }
 function guideHTML(i){
   const g = GUIDES[i]; if (!g) return "";
@@ -1284,7 +1316,8 @@ function guideHTML(i){
         : (k === "mots_max" && typeof v === "number" && v < 2000 ? `<small>Limite basse : elle concerne peut-être un autre format que l'article</small>` : ""));
       return `<div class="kv${tpl ? " tpl" : ""}"><span>${GLABEL[k]}</span><b>${esc(typeof v === "number" ? nf(v) : nsp(v))}</b>${more}</div>`; }).join("");
     const dn = title === "Délais et sélectivité" && dnote && !dnUsed && rows ? `<p class="cover dnote" style="margin:0">${esc(dnote)}</p>` : "";
-    return rows ? `<div class="sec"><h3>${title}</h3>${dn}<div class="grid2">${rows}</div></div>` : ""; }).join("");
+    const fmh = title === "Frais et accès" ? fraisMomentsHTML(g) : "";
+    return (rows ? `<div class="sec"><h3>${title}</h3>${dn}<div class="grid2">${rows}</div></div>` : "") + fmh; }).join("");
   const warn = guideWarn(i), real = !g.consignes_en_ligne && !g.source_fiche;
   return `<div class="panel" style="padding:14px;gap:12px"><b>Consignes aux auteurs : l'essentiel</b>
     <p class="note" style="margin:0">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
@@ -1662,6 +1695,7 @@ function cibFilters(){
   const apc = parseFloat($("#capc").value); if (!isNaN(apc)) out.push(`APC ≤ ${nf(Math.max(0, apc))} $`);
   const c = readCrit("cs_");
   if (c.free) out.push("sans frais de soumission");
+  if (c.nofee) out.push("aucun frais obligatoire connu");
   if (c.fn) out.push(`FNEGE ≥ ${c.fn}`);
   if (c.words) out.push(`≤ ${nf(c.words)} mots`);
   if (c.ev) out.push(c.ev);
@@ -1671,12 +1705,13 @@ function cibFilters(){
 /* « Mes critères » : contraintes de soumission enregistrées une fois, appliquées dans « Trouver mon journal » et les outils */
 const FNO = ["1*","1","2","3","4"];
 function readCrit(p){ if (typeof document === "undefined" || !document.getElementById) return {}; const el = id => document.getElementById(p+id); if (!el("free")) return {};
-  return { free: el("free").checked, fn: el("fn").value, words: +el("words").value || 0, ev: el("eval").value, hl: el("hl").checked }; }
+  return { free: el("free").checked, nofee: !!(el("nofee") && el("nofee").checked), fn: el("fn").value, words: +el("words").value || 0, ev: el("eval").value, hl: el("hl").checked }; }
 function fillCrit(p, c){ const el = id => document.getElementById(p+id); if (!el("free") || !c) return;
-  el("free").checked = !!c.free; el("fn").value = c.fn||""; el("words").value = c.words||""; el("eval").value = c.ev||""; el("hl").checked = !!c.hl; }
+  el("free").checked = !!c.free; if (el("nofee")) el("nofee").checked = !!c.nofee; el("fn").value = c.fn||""; el("words").value = c.words||""; el("eval").value = c.ev||""; el("hl").checked = !!c.hl; }
 function myCrit(){ try { return JSON.parse(localStorage.getItem("aj-crit")||"null"); } catch(e){ return null; } }
 function critOk(j, c){ if (!c || !Object.keys(c).length) return true; const g = (typeof GUIDES !== "undefined" && GUIDES[j.i]) || {};
   if (c.free && feeState(j, g) === "paid") return false;
+  if (c.nofee && !noFeeKnown(g)) return false;   /* inconnu ≠ gratuit */
   if (c.fn && !(j.fn && FNO.indexOf(j.fn) > -1 && FNO.indexOf(j.fn) <= FNO.indexOf(c.fn))) return false;
   if (c.words && wmax(g) && wmax(g) < c.words) return false;
   if (c.ev && g.evaluation && !g.evaluation.startsWith(c.ev)) return false;
@@ -1805,7 +1840,8 @@ function buildCiblage(){
   $("#go").onclick = goRun;
   $("#ca").addEventListener("input", preloadCorpus, { once:true });
   for (const id of ["ct","ca","ck","cm"]) $("#"+id).addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); goRun(); } });
-  { const c = myCrit(); if (c && (c.free || c.fn || c.words || c.ev || c.hl)) $("#copts").open = true; }
+  { const c = myCrit(); if (c && (c.free || c.nofee || c.fn || c.words || c.ev || c.hl)) $("#copts").open = true; }
+  $("#cs_nofeenote").textContent = nofeeNote();
   fillCrit("cs_", myCrit());
   $("#cs_save").onclick = () => { try { localStorage.setItem("aj-crit", JSON.stringify(readCrit("cs_"))); toast("Critères enregistrés : ils s'appliqueront aussi dans les outils."); } catch(e){} };
 }
