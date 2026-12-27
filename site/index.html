@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TtrpNFBdPo4PdevjbeXMT+FVvjmQNZcRt4HTR3EjmBQ=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-PiGW4hPkV/l1dF/Dl0EA7X2vS1ZL0CmECubkd2zJ3jc=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -1071,7 +1071,7 @@ const OAS = ["Abonnement / hybride","Accès ouvert (APC)","Accès ouvert (frais 
 const LISTS = [["ft","FT50"],["sc","Scopus"],["doaj","DOAJ"],["fr","Francophone FNEGE"]];
 const PTS = { fn:{"1*":5,"1":4,"2":3,"3":2,"4":1}, ajg:{"4*":5,"4":4,"3":3,"2":2,"1":1}, abdc:{"A*":4,"A":3,"B":2,"C":1} };
 const F = { fn:new Set(), ajg:new Set(), abdc:new Set(), q:new Set(), lists:new Set(), oa:new Set(), fee:new Set() };
-const FEEF = [["free","Gratuite"],["paid","Payante"],["known","Montant connu"],["nofee","Aucun frais obligatoire connu (ni avant ni après acceptation)"]];
+const FEEF = [["free","Gratuite"],["paid","Payante"],["known","Montant connu"],["nofee","Aucun frais obligatoire connu (ni avant ni après acceptation)"],["afteronly","Frais seulement après acceptation (rien à la soumission)"]];
 let FACTS = {}, SUBS = {};
 
 function prestige(j){
@@ -1170,7 +1170,8 @@ function filtered(){
     if (F.fee.has("free") && feeState(j) !== "free") return false;
     if (F.fee.has("paid") && feeState(j) !== "paid") return false;
     if (F.fee.has("known") && j.fee == null) return false;
-    if (F.fee.has("nofee") && !noFeeKnown(GUIDES[j.i])) return false;   /* inconnu ≠ gratuit : sans relevé, la revue est écartée */
+    if (F.fee.has("nofee") && !noFeeKnown(GUIDES[j.i])) return false;
+    if (F.fee.has("afteronly") && !afterOnly(GUIDES[j.i])) return false;   /* relevé requis : rien à la soumission, frais obligatoires après acceptation */   /* inconnu ≠ gratuit : sans relevé, la revue est écartée */
     if (apcExcl(j, apc)) return false;
     if (fnd && j.fnd !== fnd) return false;
     if (ajgf && j.ajgf !== ajgf) return false;
@@ -1277,6 +1278,11 @@ const fmNone = v => v == null || v === "aucun";
 function noFeeKnown(g){
   const fm = g && g.frais_moments; if (!fm) return false;
   return fmNone(fm.soumission) && fmNone(fm.apres_acceptation) && fmNone(fm.apc_obligatoire) && (fm.aucun_frais_obligatoire === true || fm.soumission === "aucun");
+}
+/* Filtre « Frais seulement après acceptation » : relevé présent, rien à payer à la soumission, frais obligatoires après acceptation (frais de page ou APC). */
+function afterOnly(g){
+  const fm = g && g.frais_moments; if (!fm) return false;
+  return fmNone(fm.soumission) && (!fmNone(fm.apres_acceptation) || !fmNone(fm.apc_obligatoire));
 }
 /* Note sous le filtre : nombre de revues dont les frais par moment de paiement ont été relevés. */
 const nofeeNote = () => `Aucun frais obligatoire connu : frais vérifiés (avant et après acceptation) pour ${nf(COVER.fm)} revues sur ${nf(J.length)}, dont ${nf(COVER.fmok)} sans frais obligatoire. Les revues non vérifiées sont écartées par ce filtre.`;
