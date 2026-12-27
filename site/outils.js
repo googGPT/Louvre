@@ -340,3 +340,10 @@ async function oAppels(){
   };
   $("#obody").addEventListener("input", go); $("#obody").addEventListener("change", go); go();
 }
+
+/* Adresse de contact : absente du code HTML en clair (contre les robots qui ramassent les adresses).
+   Les deux parties sont écrites à l'envers dans data-u et data-d ; le script les remet à l'endroit et rend le lien cliquable. */
+document.querySelectorAll("a.mel").forEach(a => {
+  const r = t => [...(t || "")].reverse().join(""), m = r(a.dataset.u) + "@" + r(a.dataset.d);
+  a.href = "mailto:" + m; a.textContent = m;
+});
