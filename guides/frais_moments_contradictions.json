@@ -1,16 +1,7 @@
 {
  "note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
- "n": 6,
+ "n": 4,
  "contradictions": [
-  {
-   "id": 628,
-   "journal": "Energy Economics",
-   "probleme": "montants différents",
-   "frais_soumission": "100 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
-   "frais_moments_soumission": "Full-time students are offered a reduced submission fee (USD 50).",
-   "source": "https://www.sciencedirect.com/journal/energy-economics/publish/guide-for-authors",
-   "lu_le": "2026-12-27"
-  },
   {
    "id": 676,
    "journal": "EURO Journal on Transportation and Logistics",
@@ -25,7 +16,7 @@
    "journal": "European Journal of Political Economy",
    "probleme": "montants différents",
    "frais_soumission": "60 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
-   "frais_moments_soumission": "Authors from Group A are eligible for a submission fee waiver through research4Life.",
+   "frais_moments_soumission": "oui probable (le guide mentionne une dispense de frais de soumission ; montant non indiqué) — Authors from Group A are eligible for a submission fee waiver through research4Life.",
    "source": "https://www.sciencedirect.com/journal/european-journal-of-political-economy/publish/guide-for-authors",
    "lu_le": "2026-12-27"
   },
@@ -36,15 +27,6 @@
    "frais_soumission": "oui (montant à vérifier)",
    "frais_moments_soumission": "aucun",
    "source": "https://pubsonline.informs.org/page/ited/submission-guidelines",
-   "lu_le": "2026-12-26"
-  },
-  {
-   "id": 1219,
-   "journal": "Journal of Accounting and Economics",
-   "probleme": "montants différents",
-   "frais_soumission": "650 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
-   "frais_moments_soumission": "500 USD (+ TVA pour les auteurs de l'UE)",
-   "source": "https://accounting.wharton.upenn.edu/jae-payment/",
    "lu_le": "2026-12-26"
   },
   {
