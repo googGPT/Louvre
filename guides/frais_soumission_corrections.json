@@ -1,0 +1,10 @@
+{"note": "Montants de frais de soumission corrigés d'après la page des consignes de l'éditeur relue le 2026-12-27 (prioritaire sur la source secondaire précédente). Appliqué par fusion_frais_moments.py.",
+ "corrections": {
+  "708": "75 EUR (dispense possible pour les pays à faible revenu)",
+  "1219": "750 USD (nouvelles soumissions ; pas de frais pour les resoumissions)",
+  "1382": "175 USD (nouvelles soumissions non sollicitées)",
+  "1509": "100 USD",
+  "1836": "100 USD (tarif plein)",
+  "2186": "100 USD (tarif plein)",
+  "2209": "100 USD (tarif plein)"
+ }}

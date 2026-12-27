@@ -16,7 +16,12 @@ PG, PJ = os.path.join(DATA, "guides.json"), os.path.join(DATA, "journaux.json")
 OUT_C = os.path.join(BASE, "guides/frais_moments_contradictions.json")            # contradictions signalées
 
 G = json.load(open(PG, encoding="utf-8"))                                          # fiches « consignes » {id: fiche}
-J = json.load(open(PJ, encoding="utf-8"))["J"]                                     # fiches revues (titres, pour contrôle)
+J = json.load(open(PJ, encoding="utf-8"))["J"]
+# Corrections validées des frais de soumission (page de l'éditeur relue, prioritaire)
+_PC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "frais_soumission_corrections.json")
+if os.path.exists(_PC):
+    for _k, _v in json.load(open(_PC, encoding="utf-8"))["corrections"].items():
+        if _k in G: G[_k]["frais_soumission"] = _v                                     # fiches revues (titres, pour contrôle)
 
 VIDES = {"", "aucun mentionné", "aucun mentionne", "non précisé", "non precise", "non mentionné", "none", "null", "n/a"}
 AUCUN = {"aucun", "aucuns", "aucune", "aucunes", "none (explicit)"}
@@ -94,6 +99,10 @@ for k, r in sorted(releves.items(), key=lambda x: int(x[0])):
         if a and b and not (a & b): pb = "montants différents"
     if pb: contra.append({"id": int(k), "journal": r.get("journal"), "probleme": pb, "frais_soumission": fs,
                           "frais_moments_soumission": ms, "source": fm["source"], "lu_le": fm["lu_le"]})
+    elif eg == "paid" and nombres(ms) and "la page des consignes ne le précise pas" in fs:
+        # montant concordant et désormais lu sur la page de l'éditeur : on met à jour la mention de source
+        g["frais_soumission"] = fs.replace("(montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+                                           f"(confirmé par la page des consignes de l'éditeur, lue le {fm['lu_le']})")
 
 json.dump(G, open(PG, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump({"note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",

@@ -1,6 +1,6 @@
 {
  "note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
- "n": 5,
+ "n": 4,
  "contradictions": [
   {
    "id": 458,
@@ -9,15 +9,6 @@
    "frais_soumission": "250 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
    "frais_moments_soumission": "700 CAD non-membres ; 300 CAD membres CAAA",
    "source": "https://onlinelibrary.wiley.com/page/journal/19113846/homepage/forauthors.html",
-   "lu_le": "2026-12-27"
-  },
-  {
-   "id": 708,
-   "journal": "European Journal of Political Economy",
-   "probleme": "montants différents",
-   "frais_soumission": "60 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
-   "frais_moments_soumission": "oui probable (le guide mentionne une dispense de frais de soumission ; montant non indiqué) — Authors from Group A are eligible for a submission fee waiver through research4Life.",
-   "source": "https://www.sciencedirect.com/journal/european-journal-of-political-economy/publish/guide-for-authors",
    "lu_le": "2026-12-27"
   },
   {
