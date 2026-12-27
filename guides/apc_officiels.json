@@ -1,0 +1,4498 @@
+{
+"note": "Montants (USD) relevés dans les listes de prix officielles des éditeurs (fichiers dans guides/listes_apc/). Rejoué par guides/apc_officiels.py. Clé = numéro de revue (champ i) ; t = titre attendu (garde-fou).",
+"releve_le": "2026-12-23",
+"sources": {
+"APC Elsevier": "liste officielle Elsevier du 2 déc. 2026",
+"APC Wiley": "listes officielles Wiley du 23 déc. 2026",
+"APC Sage": "listes officielles Sage 2026",
+"APC Springer Nature": "listes officielles Springer Nature 2026 (avril 2026)"
+},
+"revues": {
+"0": {
+"t": "4OR",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"2": {
+"t": "Abacus",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"11": {
+"t": "Accident Analysis and Prevention",
+"apc": 4600,
+"liste": "Elsevier"
+},
+"16": {
+"t": "Accounting and Finance",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"24": {
+"t": "Accounting History",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"28": {
+"t": "Accounting Perspectives",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"33": {
+"t": "Accounting, Organizations and Society",
+"apc": 3460,
+"liste": "Elsevier"
+},
+"37": {
+"t": "Acta Psychologica",
+"apc": 2650,
+"liste": "Elsevier"
+},
+"42": {
+"t": "Active Learning in Higher Education",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"45": {
+"t": "Administration and Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"46": {
+"t": "Administrative Science Quarterly",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"50": {
+"t": "Advances in Accounting",
+"apc": 3260,
+"liste": "Elsevier"
+},
+"55": {
+"t": "Advances in Developing Human Resources",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"80": {
+"t": "Agribusiness: An international journal",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"82": {
+"t": "Agricultural Economics",
+"apc": 4440,
+"liste": "Wiley ou Sage"
+},
+"87": {
+"t": "Agriculture and Human Values",
+"apc": 4190,
+"liste": "Springer Nature"
+},
+"97": {
+"t": "Alternative Law Journal",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"98": {
+"t": "Alternatives: global, local, political",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"101": {
+"t": "American Behavioral Scientist",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"102": {
+"t": "American Business Law Journal",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"109": {
+"t": "American Economist",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"111": {
+"t": "American Journal of Agricultural Economics",
+"apc": 4140,
+"liste": "Wiley ou Sage"
+},
+"114": {
+"t": "American Journal of Economics and Sociology",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"115": {
+"t": "American Journal of Evaluation",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"118": {
+"t": "American Journal of Political Science",
+"apc": 4300,
+"liste": "Wiley ou Sage"
+},
+"126": {
+"t": "American Review of Public Administration",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"127": {
+"t": "American Sociological Review",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"128": {
+"t": "AMS Review",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"130": {
+"t": "Analytic Methods in Accident Research",
+"apc": 5590,
+"liste": "Elsevier"
+},
+"137": {
+"t": "Annals of Finance",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"139": {
+"t": "Annals of Operations Research",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"141": {
+"t": "Annals of Public and Cooperative Economics",
+"apc": 3400,
+"liste": "Wiley ou Sage"
+},
+"143": {
+"t": "Annals of the American Academy of Political and Social Science",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"144": {
+"t": "Annals of the Institute of Statistical Mathematics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"145": {
+"t": "Annals of Tourism Research",
+"apc": 3500,
+"liste": "Elsevier"
+},
+"146": {
+"t": "Annals of Tourism Research Empirical Insights",
+"apc": 2600,
+"liste": "Elsevier"
+},
+"156": {
+"t": "Antitrust Bulletin",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"157": {
+"t": "Appetite",
+"apc": 4150,
+"liste": "Elsevier"
+},
+"158": {
+"t": "Applied Cognitive Psychology",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"162": {
+"t": "Applied Economic Perspectives and Policy",
+"apc": 3940,
+"liste": "Wiley ou Sage"
+},
+"166": {
+"t": "Applied Energy",
+"apc": 4210,
+"liste": "Elsevier"
+},
+"169": {
+"t": "Applied Health Economics and Health Policy",
+"apc": 5190,
+"liste": "Springer Nature"
+},
+"171": {
+"t": "Applied Psychological Measurement",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"173": {
+"t": "Applied Research in Quality of Life",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"174": {
+"t": "Applied Stochastic Models in Business and Industry",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"182": {
+"t": "Asia Europe Journal",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"188": {
+"t": "Asia Pacific Journal of Management",
+"apc": 3790,
+"liste": "Springer Nature"
+},
+"195": {
+"t": "Asia-Pacific Financial Markets",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"198": {
+"t": "Asia-Pacific Journal of Financial Studies",
+"apc": 2950,
+"liste": "Wiley ou Sage"
+},
+"199": {
+"t": "Asia-Pacific Journal of Human Resources",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"208": {
+"t": "Asian and Pacific Migration Journal",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"209": {
+"t": "Asian Business and Management",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"211": {
+"t": "Asian Economic Journal",
+"apc": 2950,
+"liste": "Wiley ou Sage"
+},
+"213": {
+"t": "Asian Economic Policy Review",
+"apc": 2850,
+"liste": "Wiley ou Sage"
+},
+"220": {
+"t": "Asian Journal of Business Ethics",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"223": {
+"t": "Asian Journal of Management Cases",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"226": {
+"t": "Asian Journal of Social Science",
+"apc": 3310,
+"liste": "Elsevier"
+},
+"230": {
+"t": "Asian-Pacific Economic Literature",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"233": {
+"t": "AStA Advances in Statistical Analysis",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"236": {
+"t": "Atlantic Economic Journal",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"247": {
+"t": "Australasian Journal on Ageing",
+"apc": 3950,
+"liste": "Wiley ou Sage"
+},
+"248": {
+"t": "Australasian Marketing Journal",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"249": {
+"t": "Australian Accounting Review",
+"apc": 3070,
+"liste": "Wiley ou Sage"
+},
+"251": {
+"t": "Australian and New Zealand Journal of Statistics",
+"apc": 3120,
+"liste": "Wiley ou Sage"
+},
+"255": {
+"t": "Asia‐Pacific Economic History Review",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"256": {
+"t": "Australian Economic Papers",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"261": {
+"t": "Australian Journal of Career Development",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"269": {
+"t": "Australian Journal of Management",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"271": {
+"t": "Australian Journal of Public Administration",
+"apc": 3440,
+"liste": "Wiley ou Sage"
+},
+"296": {
+"t": "Biometrical Journal",
+"apc": 3930,
+"liste": "Wiley ou Sage"
+},
+"309": {
+"t": "British Journal of Educational Technology",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"311": {
+"t": "British Journal of Industrial Relations",
+"apc": 4050,
+"liste": "Wiley ou Sage"
+},
+"312": {
+"t": "British Journal of Management",
+"apc": 4090,
+"liste": "Wiley ou Sage"
+},
+"313": {
+"t": "British Journal of Mathematical and Statistical Psychology",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"315": {
+"t": "British Journal of Social Psychology",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"316": {
+"t": "British Journal of Sociology",
+"apc": 4030,
+"liste": "Wiley ou Sage"
+},
+"325": {
+"t": "Bulletin of Economic Research",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"329": {
+"t": "Business & Information Systems Engineering",
+"apc": 4290,
+"liste": "Springer Nature"
+},
+"334": {
+"t": "Business and Professional Communication Quarterly",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"336": {
+"t": "Business and Society",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"337": {
+"t": "Business and Society Review",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"339": {
+"t": "Business Economics",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"348": {
+"t": "Business Perspectives and Research",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"351": {
+"t": "Business Strategy and the Environment",
+"apc": 4700,
+"liste": "Wiley ou Sage"
+},
+"354": {
+"t": "California Management Review",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"360": {
+"t": "Canadian Journal of Administrative Sciences / Revue Canadienne des Sciences de l'Administration",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"361": {
+"t": "Canadian Journal of Agricultural Economics / Revue Canadienne d'Agroeconomie",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"363": {
+"t": "Canadian Journal of Economics / Revue Canadienne D'Economique",
+"apc": 3280,
+"liste": "Wiley ou Sage"
+},
+"365": {
+"t": "Canadian Journal of Statistics",
+"apc": 3120,
+"liste": "Wiley ou Sage"
+},
+"370": {
+"t": "Capital and Class",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"378": {
+"t": "Central Bank Review",
+"apc": 1350,
+"liste": "Elsevier"
+},
+"380": {
+"t": "Central European Journal of Operations Research",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"386": {
+"t": "China and World Economy",
+"apc": 2900,
+"liste": "Wiley ou Sage"
+},
+"389": {
+"t": "China Economic Review",
+"apc": 3740,
+"liste": "Elsevier"
+},
+"391": {
+"t": "China Information",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"400": {
+"t": "Cleaner Logistics and Supply Chain",
+"apc": 2940,
+"liste": "Elsevier"
+},
+"404": {
+"t": "Cliometrica: journal of historical economics and econometric history",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"413": {
+"t": "Common Law World Review",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"416": {
+"t": "Communication & Sport",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"417": {
+"t": "Communication Research",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"428": {
+"t": "Comparative Economic Studies",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"430": {
+"t": "Comparative Political Studies",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"432": {
+"t": "Compensation & Benefits Review",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"433": {
+"t": "Competition and Change",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"435": {
+"t": "Competition and Regulation in Network Industries",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"439": {
+"t": "Computational Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"440": {
+"t": "Computational Management Science",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"444": {
+"t": "Computer Supported Cooperative Work",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"445": {
+"t": "Computers & Industrial Engineering",
+"apc": 3740,
+"liste": "Elsevier"
+},
+"446": {
+"t": "Computers and Operations Research",
+"apc": 3260,
+"liste": "Elsevier"
+},
+"447": {
+"t": "Computers in Human Behavior",
+"apc": 4840,
+"liste": "Elsevier"
+},
+"448": {
+"t": "Conflict Management and Peace Science",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"449": {
+"t": "Conflict Resolution Quarterly",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"450": {
+"t": "Constitutional Political Economy",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"458": {
+"t": "Contemporary Accounting Research",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"459": {
+"t": "Contemporary Economic Policy",
+"apc": 3280,
+"liste": "Wiley ou Sage"
+},
+"461": {
+"t": "Contemporary Sociology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"466": {
+"t": "Cornell Hospitality Quarterly",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"474": {
+"t": "Corporate Governance: an international review",
+"apc": 4230,
+"liste": "Wiley ou Sage"
+},
+"475": {
+"t": "Corporate Reputation Review",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"476": {
+"t": "Corporate Social Responsibility and Environmental Management",
+"apc": 4300,
+"liste": "Wiley ou Sage"
+},
+"478": {
+"t": "Cost Effectiveness and Resource Allocation",
+"apc": 2890,
+"liste": "Springer Nature"
+},
+"480": {
+"t": "Creativity and Innovation Management",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"482": {
+"t": "Crime, Law and Social Change",
+"apc": 3690,
+"liste": "Springer Nature"
+},
+"486": {
+"t": "Critical Perspectives on Accounting",
+"apc": 4080,
+"liste": "Elsevier"
+},
+"498": {
+"t": "Customer Needs and Solutions",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"504": {
+"t": "De Economist",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"508": {
+"t": "Decision Sciences",
+"apc": 3240,
+"liste": "Wiley ou Sage"
+},
+"509": {
+"t": "Decision Sciences Journal of Innovative Education",
+"apc": 2900,
+"liste": "Wiley ou Sage"
+},
+"510": {
+"t": "Decision Support Systems",
+"apc": 4060,
+"liste": "Elsevier"
+},
+"511": {
+"t": "DECISION: Official journal of indian institute of management calcutta",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"512": {
+"t": "Decisions in Economics and Finance",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"520": {
+"t": "Design Studies",
+"apc": 5020,
+"liste": "Elsevier"
+},
+"521": {
+"t": "Developing Economies",
+"apc": 2900,
+"liste": "Wiley ou Sage"
+},
+"522": {
+"t": "Development and Change",
+"apc": 4060,
+"liste": "Wiley ou Sage"
+},
+"524": {
+"t": "Development Policy Review",
+"apc": 3540,
+"liste": "Wiley ou Sage"
+},
+"526": {
+"t": "Digital Business",
+"apc": 2480,
+"liste": "Elsevier"
+},
+"528": {
+"t": "Disasters",
+"apc": 3800,
+"liste": "Wiley ou Sage"
+},
+"529": {
+"t": "Discourse & Communication",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"530": {
+"t": "Discourse & Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"531": {
+"t": "Discourse Studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"538": {
+"t": "Eastern Economic Journal",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"541": {
+"t": "Ecological Economics",
+"apc": 3690,
+"liste": "Elsevier"
+},
+"542": {
+"t": "Ecology",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"546": {
+"t": "Econometrica",
+"apc": 5550,
+"liste": "Wiley ou Sage"
+},
+"548": {
+"t": "Econometrics and Statistics",
+"apc": 3180,
+"liste": "Elsevier"
+},
+"553": {
+"t": "Economic Affairs",
+"apc": 3050,
+"liste": "Wiley ou Sage"
+},
+"554": {
+"t": "Economic Analysis and Policy",
+"apc": 3840,
+"liste": "Elsevier"
+},
+"556": {
+"t": "Economic and Industrial Democracy: an international journal",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"560": {
+"t": "Economic Change and Restructuring",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"563": {
+"t": "Economic Development Quarterly",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"566": {
+"t": "Economic Inquiry",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"568": {
+"t": "Economic Modelling",
+"apc": 3520,
+"liste": "Elsevier"
+},
+"569": {
+"t": "Economic Notes",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"570": {
+"t": "Economic Papers: a journal of applied economics and policy",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"577": {
+"t": "Economic Systems",
+"apc": 3110,
+"liste": "Elsevier"
+},
+"579": {
+"t": "Economic Theory",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"580": {
+"t": "Economic Theory Bulletin",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"582": {
+"t": "Economica",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"583": {
+"t": "Economics & Politics",
+"apc": 3400,
+"liste": "Wiley ou Sage"
+},
+"587": {
+"t": "Economics and Human Biology",
+"apc": 2850,
+"liste": "Elsevier"
+},
+"591": {
+"t": "Economics Letters",
+"apc": 3240,
+"liste": "Elsevier"
+},
+"592": {
+"t": "Economics of Disasters and Climate Change",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"593": {
+"t": "Economics of Education Review",
+"apc": 3050,
+"liste": "Elsevier"
+},
+"595": {
+"t": "Economics of Governance",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"597": {
+"t": "Economics of Transition and Institutional Change",
+"apc": 3160,
+"liste": "Wiley ou Sage"
+},
+"598": {
+"t": "Economics of Transportation",
+"apc": 2080,
+"liste": "Elsevier"
+},
+"607": {
+"t": "Educational and Psychological Measurement",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"608": {
+"t": "Educational Management Administration & Leadership",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"611": {
+"t": "Electronic Commerce Research",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"612": {
+"t": "Electronic Commerce Research and Applications",
+"apc": 3840,
+"liste": "Elsevier"
+},
+"615": {
+"t": "Electronic Journal of Information Systems in Developing Countries",
+"apc": 3770,
+"liste": "Wiley ou Sage"
+},
+"618": {
+"t": "Electronic Markets",
+"apc": 3690,
+"liste": "Springer Nature"
+},
+"620": {
+"t": "Emerging Markets Review",
+"apc": 3020,
+"liste": "Elsevier"
+},
+"621": {
+"t": "Empirica",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"622": {
+"t": "Empirical Economics",
+"apc": 3590,
+"liste": "Springer Nature"
+},
+"626": {
+"t": "Employee Responsibilities and Rights Journal",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"627": {
+"t": "Energy and Environment",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"628": {
+"t": "Energy Economics",
+"apc": 4400,
+"liste": "Elsevier"
+},
+"629": {
+"t": "Energy Journal",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"630": {
+"t": "Energy Policy",
+"apc": 4360,
+"liste": "Elsevier"
+},
+"647": {
+"t": "Entrepreneurship Theory and Practice",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"649": {
+"t": "Environment and Planning A: Economy and Space",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"651": {
+"t": "Environment and Planning C Politics and Space",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"652": {
+"t": "Environment and Planning D: society and space",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"653": {
+"t": "Environment and Urbanization Asia",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"654": {
+"t": "Environmental and Ecological Statistics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"656": {
+"t": "Environmental and Resource Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"657": {
+"t": "Environmental Economics and Policy Studies",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"659": {
+"t": "Environmental Innovation and Societal Transitions",
+"apc": 3860,
+"liste": "Elsevier"
+},
+"660": {
+"t": "Environmental Management",
+"apc": 4290,
+"liste": "Springer Nature"
+},
+"661": {
+"t": "Environmetrics",
+"apc": 5020,
+"liste": "Wiley ou Sage"
+},
+"670": {
+"t": "Ethics and Information Technology",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"672": {
+"t": "Eurasian Business Review",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"673": {
+"t": "Eurasian Economic Review",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"677": {
+"t": "EuroChoices",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"680": {
+"t": "European Actuarial Journal",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"682": {
+"t": "European Business Organization Law Review",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"687": {
+"t": "European Economic Review",
+"apc": 3870,
+"liste": "Elsevier"
+},
+"688": {
+"t": "European Financial Management",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"690": {
+"t": "European Journal of Communication",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"692": {
+"t": "European Journal of Development Research",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"695": {
+"t": "European Journal of Health Economics",
+"apc": 4990,
+"liste": "Springer Nature"
+},
+"696": {
+"t": "European Journal of Industrial Relations",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"701": {
+"t": "European Journal of International Relations",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"702": {
+"t": "European Journal of Law and Economics",
+"apc": 3590,
+"liste": "Springer Nature"
+},
+"706": {
+"t": "European Journal of Operational Research",
+"apc": 3780,
+"liste": "Elsevier"
+},
+"707": {
+"t": "European Journal of Personality",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"708": {
+"t": "European Journal of Political Economy",
+"apc": 3760,
+"liste": "Elsevier"
+},
+"710": {
+"t": "European Journal of Population",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"713": {
+"t": "European Journal of Social Psychology",
+"apc": 4040,
+"liste": "Wiley ou Sage"
+},
+"719": {
+"t": "European Law Journal",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"722": {
+"t": "European Management Review",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"730": {
+"t": "European Urban and Regional Studies",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"731": {
+"t": "Evaluation",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"732": {
+"t": "Evaluation Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"737": {
+"t": "Explorations in Economic History",
+"apc": 3360,
+"liste": "Elsevier"
+},
+"741": {
+"t": "Family Business Review",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"745": {
+"t": "FIIB Business Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"747": {
+"t": "Finance and Stochastics",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"749": {
+"t": "Finance Research Letters",
+"apc": 3540,
+"liste": "Elsevier"
+},
+"750": {
+"t": "Financial Accountability and Management",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"753": {
+"t": "Financial Innovation",
+"apc": 1750,
+"liste": "Springer Nature"
+},
+"754": {
+"t": "Financial Management",
+"apc": 2990,
+"liste": "Wiley ou Sage"
+},
+"755": {
+"t": "Financial Markets and Portfolio Management",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"756": {
+"t": "Financial Markets, Institutions and Instruments",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"758": {
+"t": "Financial Planning Review",
+"apc": 3620,
+"liste": "Wiley ou Sage"
+},
+"760": {
+"t": "Financial Review (US)",
+"apc": 3190,
+"liste": "Wiley ou Sage"
+},
+"766": {
+"t": "Fiscal Studies",
+"apc": 4120,
+"liste": "Wiley ou Sage"
+},
+"767": {
+"t": "Flexible Services and Manufacturing Journal",
+"apc": 4090,
+"liste": "Springer Nature"
+},
+"768": {
+"t": "Food Policy",
+"apc": 4550,
+"liste": "Elsevier"
+},
+"769": {
+"t": "Food Quality and Preference",
+"apc": 4070,
+"liste": "Elsevier"
+},
+"773": {
+"t": "Foreign Trade Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"775": {
+"t": "Forest Policy and Economics",
+"apc": 4020,
+"liste": "Elsevier"
+},
+"785": {
+"t": "Futures",
+"apc": 3190,
+"liste": "Elsevier"
+},
+"789": {
+"t": "Games and Economic Behavior",
+"apc": 3040,
+"liste": "Elsevier"
+},
+"790": {
+"t": "Gender and Society",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"792": {
+"t": "Gender, Work and Organization",
+"apc": 5120,
+"liste": "Wiley ou Sage"
+},
+"795": {
+"t": "German Journal of Human Resource Management",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"797": {
+"t": "Global Business and Organizational Excellence",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"798": {
+"t": "Global Business Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"801": {
+"t": "Global Environmental Change",
+"apc": 6210,
+"liste": "Elsevier"
+},
+"803": {
+"t": "Global Finance Journal",
+"apc": 3080,
+"liste": "Elsevier"
+},
+"805": {
+"t": "Global Journal of Flexible Systems Management",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"808": {
+"t": "Global Social Policy",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"809": {
+"t": "Global Strategy Journal",
+"apc": 3650,
+"liste": "Wiley ou Sage"
+},
+"811": {
+"t": "Government Information Quarterly",
+"apc": 5770,
+"liste": "Elsevier"
+},
+"813": {
+"t": "Group & Organization Management",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"814": {
+"t": "Group Decision and Negotiation",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"816": {
+"t": "Group Processes and Intergroup Relations",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"817": {
+"t": "Growth and Change",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"818": {
+"t": "Habitat International",
+"apc": 3900,
+"liste": "Elsevier"
+},
+"827": {
+"t": "Health Care Management Science",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"829": {
+"t": "Health Economics",
+"apc": 4250,
+"liste": "Wiley ou Sage"
+},
+"830": {
+"t": "Health Economics Review",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"832": {
+"t": "Health Informatics Journal",
+"apc": 2250,
+"liste": "Wiley ou Sage"
+},
+"834": {
+"t": "Health Policy",
+"apc": 4040,
+"liste": "Elsevier"
+},
+"836": {
+"t": "Health Services Management Research",
+"apc": 4440,
+"liste": "Wiley ou Sage"
+},
+"837": {
+"t": "Health Services Research",
+"apc": 3940,
+"liste": "Wiley ou Sage"
+},
+"839": {
+"t": "Higher Education Quarterly",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"848": {
+"t": "Homo Oeconomicus",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"855": {
+"t": "Human Relations",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"857": {
+"t": "Human Resource Development Quarterly",
+"apc": 3880,
+"liste": "Wiley ou Sage"
+},
+"858": {
+"t": "Human Resource Development Review",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"859": {
+"t": "Human Resource Management (US)",
+"apc": 4360,
+"liste": "Wiley ou Sage"
+},
+"861": {
+"t": "Human Resource Management Journal (UK)",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"862": {
+"t": "Human Resource Management Review",
+"apc": 5900,
+"liste": "Elsevier"
+},
+"865": {
+"t": "IATSS Research",
+"apc": 1450,
+"liste": "Elsevier"
+},
+"870": {
+"t": "IIC International Review of Intellectual Property and Competition Law",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"871": {
+"t": "IIM Kozhikode Society and Management Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"874": {
+"t": "ILR Review (Industrial and Labor Relations Review)",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"878": {
+"t": "Indian Economic Journal",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"879": {
+"t": "Indian Economic Review",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"881": {
+"t": "Indian Journal of Corporate Governance",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"883": {
+"t": "Indian Journal of Gender Studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"885": {
+"t": "Indian Journal of Labour Economics",
+"apc": 3690,
+"liste": "Springer Nature"
+},
+"893": {
+"t": "Industrial Marketing Management",
+"apc": 4520,
+"liste": "Elsevier"
+},
+"894": {
+"t": "Industrial Relations Journal",
+"apc": 3190,
+"liste": "Wiley ou Sage"
+},
+"895": {
+"t": "Industrial Relations: a journal of economy and society",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"896": {
+"t": "Industry and Higher Education",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"900": {
+"t": "Information & Management",
+"apc": 4310,
+"liste": "Elsevier"
+},
+"902": {
+"t": "Information and Computation",
+"apc": 2980,
+"liste": "Elsevier"
+},
+"906": {
+"t": "Information Economics and Policy",
+"apc": 4210,
+"liste": "Elsevier"
+},
+"909": {
+"t": "Information Systems and e-Business Management",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"910": {
+"t": "Information Systems Frontiers",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"911": {
+"t": "Information Systems Journal",
+"apc": 5250,
+"liste": "Wiley ou Sage"
+},
+"915": {
+"t": "Information Technology & Tourism",
+"apc": 3690,
+"liste": "Springer Nature"
+},
+"916": {
+"t": "Information Technology and Management",
+"apc": 3990,
+"liste": "Springer Nature"
+},
+"922": {
+"t": "Innovation and Green Development",
+"apc": 2100,
+"liste": "Elsevier"
+},
+"930": {
+"t": "Insurance: Mathematics & Economics",
+"apc": 3370,
+"liste": "Elsevier"
+},
+"940": {
+"t": "International Advances in Economic Research",
+"apc": 2890,
+"liste": "Springer Nature"
+},
+"943": {
+"t": "International Business Review",
+"apc": 4290,
+"liste": "Elsevier"
+},
+"948": {
+"t": "International Economic Review",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"949": {
+"t": "International Economics and Economic Policy",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"950": {
+"t": "International Entrepreneurship and Management Journal",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"951": {
+"t": "International Environmental Agreements: Politics, Law and Economics",
+"apc": 4290,
+"liste": "Springer Nature"
+},
+"952": {
+"t": "International Finance",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"956": {
+"t": "International Insolvency Review",
+"apc": 3200,
+"liste": "Wiley ou Sage"
+},
+"961": {
+"t": "International Journal of Accounting Information Systems",
+"apc": 5150,
+"liste": "Elsevier"
+},
+"971": {
+"t": "International Journal of Auditing",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"973": {
+"t": "International Journal of Automotive Technology",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"982": {
+"t": "International Journal of Business Communication",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"991": {
+"t": "International Journal of Consumer Studies",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"995": {
+"t": "International Journal of Cross Cultural Management",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1000": {
+"t": "International Journal of Disaster Risk Reduction",
+"apc": 2760,
+"liste": "Elsevier"
+},
+"1001": {
+"t": "International Journal of Disclosure and Governance",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1005": {
+"t": "International Journal of Economic Theory",
+"apc": 3350,
+"liste": "Wiley ou Sage"
+},
+"1025": {
+"t": "International Journal of Entrepreneurship and Innovation",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1029": {
+"t": "International Journal of Finance & Economics",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"1033": {
+"t": "International Journal of Forecasting",
+"apc": 3500,
+"liste": "Elsevier"
+},
+"1034": {
+"t": "International Journal of Game Theory",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1037": {
+"t": "International Journal of Global Business and Competitiveness",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1048": {
+"t": "International Journal of Hospitality Management",
+"apc": 3950,
+"liste": "Elsevier"
+},
+"1053": {
+"t": "International Journal of Human-Computer Studies",
+"apc": 3000,
+"liste": "Elsevier"
+},
+"1054": {
+"t": "International Journal of Industrial Organization",
+"apc": 3580,
+"liste": "Elsevier"
+},
+"1057": {
+"t": "International Journal of Information Management",
+"apc": 4990,
+"liste": "Elsevier"
+},
+"1067": {
+"t": "International Journal of Intercultural Relations",
+"apc": 3620,
+"liste": "Elsevier"
+},
+"1082": {
+"t": "International Journal of Management Reviews",
+"apc": 4430,
+"liste": "Wiley ou Sage"
+},
+"1088": {
+"t": "International Journal of Market Research",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1098": {
+"t": "International Journal of Production Economics",
+"apc": 4310,
+"liste": "Elsevier"
+},
+"1107": {
+"t": "International Journal of Research in Marketing",
+"apc": 4260,
+"liste": "Elsevier"
+},
+"1111": {
+"t": "International Journal of Selection and Assessment",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1119": {
+"t": "International Journal of Sport Finance",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1142": {
+"t": "International Journal of Tourism Research",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"1144": {
+"t": "International Journal of Training and Development",
+"apc": 3190,
+"liste": "Wiley ou Sage"
+},
+"1155": {
+"t": "International Migration",
+"apc": 3680,
+"liste": "Wiley ou Sage"
+},
+"1156": {
+"t": "International Migration Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1162": {
+"t": "International Regional Science Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1163": {
+"t": "International Review for the Sociology of Sport",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1164": {
+"t": "International Review of Administrative Sciences",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1166": {
+"t": "International Review of Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1167": {
+"t": "International Review of Economics & Finance",
+"apc": 2080,
+"liste": "Elsevier"
+},
+"1168": {
+"t": "International Review of Economics Education",
+"apc": 3720,
+"liste": "Elsevier"
+},
+"1170": {
+"t": "International Review of Finance",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1171": {
+"t": "International Review of Financial Analysis",
+"apc": 3920,
+"liste": "Elsevier"
+},
+"1173": {
+"t": "International Review of Law and Economics",
+"apc": 3460,
+"liste": "Elsevier"
+},
+"1177": {
+"t": "International Review on Public and Nonprofit Marketing",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1178": {
+"t": "International Small Business Journal",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1179": {
+"t": "International Social Science Journal",
+"apc": 2770,
+"liste": "Wiley ou Sage"
+},
+"1180": {
+"t": "International Statistical Review",
+"apc": 5120,
+"liste": "Wiley ou Sage"
+},
+"1183": {
+"t": "International Tax and Public Finance",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1187": {
+"t": "International Transactions in Operational Research",
+"apc": 4230,
+"liste": "Wiley ou Sage"
+},
+"1201": {
+"t": "Italian Economic Journal",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1202": {
+"t": "Italian Journal of Marketing",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1206": {
+"t": "Japan and the World Economy",
+"apc": 3180,
+"liste": "Elsevier"
+},
+"1208": {
+"t": "Japanese Economic Review",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1210": {
+"t": "Jindal Global Law Review",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1219": {
+"t": "Journal of Accounting and Economics",
+"apc": 4780,
+"liste": "Elsevier"
+},
+"1222": {
+"t": "Journal of Accounting and Public Policy",
+"apc": 3250,
+"liste": "Elsevier"
+},
+"1223": {
+"t": "Journal of Accounting Auditing and Finance",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1224": {
+"t": "Journal of Accounting Education",
+"apc": 3520,
+"liste": "Elsevier"
+},
+"1227": {
+"t": "Journal of Accounting Research",
+"apc": 4640,
+"liste": "Wiley ou Sage"
+},
+"1234": {
+"t": "Journal of Advertising Education",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1243": {
+"t": "Journal of Agricultural Economics",
+"apc": 4360,
+"liste": "Wiley ou Sage"
+},
+"1244": {
+"t": "Journal of Agricultural, Biological and Environmental Statistics",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1246": {
+"t": "Journal of Air Transport Management",
+"apc": 2780,
+"liste": "Elsevier"
+},
+"1250": {
+"t": "Journal of Applied Econometrics",
+"apc": 4230,
+"liste": "Wiley ou Sage"
+},
+"1258": {
+"t": "Journal of Applied Social Psychology",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"1268": {
+"t": "Journal of Asian Economics",
+"apc": 3300,
+"liste": "Elsevier"
+},
+"1271": {
+"t": "Journal of Banking & Finance",
+"apc": 3550,
+"liste": "Elsevier"
+},
+"1273": {
+"t": "Journal of Banking Regulation",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1274": {
+"t": "Journal of Behavioral and Experimental Economics",
+"apc": 3200,
+"liste": "Elsevier"
+},
+"1275": {
+"t": "Journal of Behavioral and Experimental Finance",
+"apc": 3670,
+"liste": "Elsevier"
+},
+"1276": {
+"t": "Journal of Behavioral Decision Making",
+"apc": 3770,
+"liste": "Wiley ou Sage"
+},
+"1281": {
+"t": "Journal of Brand Management",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1289": {
+"t": "Journal of Business and Psychology",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1290": {
+"t": "Journal of Business and Technical Communication",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1292": {
+"t": "Journal of Business Cycle Research",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1293": {
+"t": "Journal of Business Economics",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1295": {
+"t": "Journal of Business Ethics",
+"apc": 3990,
+"liste": "Springer Nature"
+},
+"1296": {
+"t": "Journal of Business Finance & Accounting",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"1298": {
+"t": "Journal of Business Logistics",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"1301": {
+"t": "Journal of Business Research",
+"apc": 4290,
+"liste": "Elsevier"
+},
+"1305": {
+"t": "Journal of Business Venturing",
+"apc": 4210,
+"liste": "Elsevier"
+},
+"1306": {
+"t": "Journal of Business Venturing Insights",
+"apc": 3270,
+"liste": "Elsevier"
+},
+"1308": {
+"t": "Journal of Career Assessment",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1309": {
+"t": "Journal of Career Development",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1317": {
+"t": "Journal of Choice Modelling",
+"apc": 3310,
+"liste": "Elsevier"
+},
+"1318": {
+"t": "Journal of Cleaner Production",
+"apc": 4580,
+"liste": "Elsevier"
+},
+"1321": {
+"t": "Journal of Commodity Markets",
+"apc": 3300,
+"liste": "Elsevier"
+},
+"1333": {
+"t": "Journal of Conflict Resolution",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1337": {
+"t": "Journal of Consumer Affairs",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1338": {
+"t": "Journal of Consumer Behaviour",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1340": {
+"t": "Journal of Consumer Policy",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1341": {
+"t": "Journal of Consumer Psychology",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"1344": {
+"t": "Journal of Contemporary Accounting and Economics",
+"apc": 3460,
+"liste": "Elsevier"
+},
+"1348": {
+"t": "Journal of Corporate Accounting and Finance",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"1349": {
+"t": "Journal of Corporate Finance",
+"apc": 4070,
+"liste": "Elsevier"
+},
+"1354": {
+"t": "Journal of Creating Value",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1355": {
+"t": "Journal of Creative Communications",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1357": {
+"t": "Journal of Cross-Cultural Psychology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1359": {
+"t": "Journal of Cultural Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1368": {
+"t": "Journal of Destination Marketing & Management",
+"apc": 3900,
+"liste": "Elsevier"
+},
+"1369": {
+"t": "Journal of Development Economics",
+"apc": 4400,
+"liste": "Elsevier"
+},
+"1378": {
+"t": "Journal of Econometrics",
+"apc": 4970,
+"liste": "Elsevier"
+},
+"1382": {
+"t": "Journal of Economic Behavior and Organization",
+"apc": 3640,
+"liste": "Elsevier"
+},
+"1384": {
+"t": "Journal of Economic Dynamics and Control",
+"apc": 3770,
+"liste": "Elsevier"
+},
+"1386": {
+"t": "Journal of Economic Growth",
+"apc": 4590,
+"liste": "Springer Nature"
+},
+"1389": {
+"t": "Journal of Economic Interaction and Coordination",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1395": {
+"t": "Journal of Economic Psychology",
+"apc": 4160,
+"liste": "Elsevier"
+},
+"1399": {
+"t": "Journal of Economic Surveys",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"1400": {
+"t": "Journal of Economic Theory",
+"apc": 3190,
+"liste": "Elsevier"
+},
+"1401": {
+"t": "Journal of Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1403": {
+"t": "Journal of Economics & Management Strategy",
+"apc": 3400,
+"liste": "Wiley ou Sage"
+},
+"1404": {
+"t": "Journal of Economics and Business",
+"apc": 3110,
+"liste": "Elsevier"
+},
+"1406": {
+"t": "Journal of Economics and Finance",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"1418": {
+"t": "Journal of Emerging Market Finance",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1420": {
+"t": "Journal of Empirical Finance",
+"apc": 3410,
+"liste": "Elsevier"
+},
+"1422": {
+"t": "Journal of Empirical Legal Studies",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1423": {
+"t": "Journal of Employment Counseling",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1425": {
+"t": "Journal of Engineering and Technology Management",
+"apc": 2900,
+"liste": "Elsevier"
+},
+"1429": {
+"t": "Journal of Entrepreneurship",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1431": {
+"t": "Journal of Environment and Development",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1432": {
+"t": "Journal of Environmental Economics and Management",
+"apc": 4160,
+"liste": "Elsevier"
+},
+"1435": {
+"t": "Journal of Environmental Psychology",
+"apc": 4130,
+"liste": "Elsevier"
+},
+"1440": {
+"t": "Journal of Evolutionary Economics",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1444": {
+"t": "Journal of Experimental Social Psychology",
+"apc": 3450,
+"liste": "Elsevier"
+},
+"1446": {
+"t": "Journal of Family and Economic Issues",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1447": {
+"t": "Journal of Family Business Strategy",
+"apc": 4020,
+"liste": "Elsevier"
+},
+"1455": {
+"t": "Journal of Financial Economics",
+"apc": 5210,
+"liste": "Elsevier"
+},
+"1457": {
+"t": "Journal of Financial Intermediation",
+"apc": 3820,
+"liste": "Elsevier"
+},
+"1461": {
+"t": "Journal of Financial Markets",
+"apc": 3230,
+"liste": "Elsevier"
+},
+"1466": {
+"t": "Journal of Financial Research",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1467": {
+"t": "Journal of Financial Services Marketing",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1468": {
+"t": "Journal of Financial Services Research",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1469": {
+"t": "Journal of Financial Stability",
+"apc": 3200,
+"liste": "Elsevier"
+},
+"1473": {
+"t": "Journal of Forecasting",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"1478": {
+"t": "Journal of Gambling Studies",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1479": {
+"t": "Journal of General Management",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1493": {
+"t": "Journal of Health Economics",
+"apc": 4240,
+"liste": "Elsevier"
+},
+"1495": {
+"t": "Journal of Health Services Research and Policy",
+"apc": 4440,
+"liste": "Wiley ou Sage"
+},
+"1505": {
+"t": "Journal of Hospitality and Tourism Research",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1508": {
+"t": "Journal of Hospitality, Leisure, Sport & Tourism Education",
+"apc": 3810,
+"liste": "Elsevier"
+},
+"1509": {
+"t": "Journal of Housing Economics",
+"apc": 3710,
+"liste": "Elsevier"
+},
+"1520": {
+"t": "Journal of Industrial and Business Economics",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1522": {
+"t": "Journal of Industrial Information Integration",
+"apc": 3500,
+"liste": "Elsevier"
+},
+"1523": {
+"t": "Journal of Industrial Relations",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1524": {
+"t": "Journal of Industry, Competition and Trade",
+"apc": 2990,
+"liste": "Springer Nature"
+},
+"1530": {
+"t": "Journal of Information Technology",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1533": {
+"t": "Journal of Innovation & Knowledge",
+"apc": 3510,
+"liste": "Elsevier"
+},
+"1541": {
+"t": "Journal of Intelligent Information Systems",
+"apc": 3590,
+"liste": "Springer Nature"
+},
+"1542": {
+"t": "Journal of Intelligent Manufacturing",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1545": {
+"t": "Journal of Interactive Marketing",
+"apc": 5780,
+"liste": "Wiley ou Sage"
+},
+"1547": {
+"t": "Journal of Interdisciplinary Economics",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1549": {
+"t": "Journal of International Accounting, Auditing and Taxation",
+"apc": 3880,
+"liste": "Elsevier"
+},
+"1554": {
+"t": "Journal of International Business Policy",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1555": {
+"t": "Journal of International Business Studies",
+"apc": 4990,
+"liste": "Springer Nature"
+},
+"1558": {
+"t": "Journal of International Development",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1561": {
+"t": "Journal of International Economics",
+"apc": 3910,
+"liste": "Elsevier"
+},
+"1564": {
+"t": "Journal of International Financial Management and Accounting",
+"apc": 3160,
+"liste": "Wiley ou Sage"
+},
+"1565": {
+"t": "Journal of International Financial Markets, Institutions and Money",
+"apc": 3590,
+"liste": "Elsevier"
+},
+"1567": {
+"t": "Journal of International Management",
+"apc": 4090,
+"liste": "Elsevier"
+},
+"1568": {
+"t": "Journal of International Marketing",
+"apc": 5780,
+"liste": "Wiley ou Sage"
+},
+"1571": {
+"t": "Journal of International Migration and Integration",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1572": {
+"t": "Journal of International Money and Finance",
+"apc": 3210,
+"liste": "Elsevier"
+},
+"1573": {
+"t": "Journal of International Relations and Development",
+"apc": 3690,
+"liste": "Springer Nature"
+},
+"1589": {
+"t": "Journal of Labor Research",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1591": {
+"t": "Journal of Law and Society",
+"apc": 3330,
+"liste": "Wiley ou Sage"
+},
+"1595": {
+"t": "Journal of Leadership and Organizational Studies",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1601": {
+"t": "Journal of Macroeconomics",
+"apc": 3810,
+"liste": "Elsevier"
+},
+"1602": {
+"t": "Journal of Macromarketing",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1604": {
+"t": "Journal of Management",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1608": {
+"t": "Journal of Management and Governance",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1609": {
+"t": "Journal of Management Control",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1611": {
+"t": "Journal of Management Education",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1615": {
+"t": "Journal of Management Inquiry",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1617": {
+"t": "Journal of Management Studies",
+"apc": 4360,
+"liste": "Wiley ou Sage"
+},
+"1620": {
+"t": "Journal of Manufacturing Systems",
+"apc": 4500,
+"liste": "Elsevier"
+},
+"1623": {
+"t": "Journal of Marketing",
+"apc": 5780,
+"liste": "Wiley ou Sage"
+},
+"1624": {
+"t": "Journal of Marketing Analytics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1626": {
+"t": "Journal of Marketing Education",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1629": {
+"t": "Journal of Marketing Research",
+"apc": 5780,
+"liste": "Wiley ou Sage"
+},
+"1632": {
+"t": "Journal of Mathematical Economics",
+"apc": 3040,
+"liste": "Elsevier"
+},
+"1638": {
+"t": "Journal of Monetary Economics",
+"apc": 4410,
+"liste": "Elsevier"
+},
+"1640": {
+"t": "Journal of Money, Credit and Banking",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"1641": {
+"t": "Journal of Multi-Criteria Decision Analysis",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1642": {
+"t": "Journal of Multinational Financial Management",
+"apc": 2880,
+"liste": "Elsevier"
+},
+"1643": {
+"t": "Journal of Multivariate Analysis",
+"apc": 3500,
+"liste": "Elsevier"
+},
+"1647": {
+"t": "Journal of Nursing Management",
+"apc": 3420,
+"liste": "Wiley ou Sage"
+},
+"1648": {
+"t": "Journal of Occupational and Organizational Psychology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1651": {
+"t": "Journal of Operations Management",
+"apc": 3700,
+"liste": "Wiley ou Sage"
+},
+"1652": {
+"t": "Journal of Optimization Theory and Applications",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1654": {
+"t": "Journal of Organizational Behavior",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"1661": {
+"t": "Journal of Outdoor Recreation and Tourism",
+"apc": 3620,
+"liste": "Elsevier"
+},
+"1672": {
+"t": "Journal of Policy Analysis and Management",
+"apc": 4160,
+"liste": "Wiley ou Sage"
+},
+"1680": {
+"t": "Journal of Population Economics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1684": {
+"t": "Journal of Product Innovation Management",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"1685": {
+"t": "Journal of Productivity Analysis",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1693": {
+"t": "Journal of Public Affairs",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1695": {
+"t": "Journal of Public Economic Theory",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1696": {
+"t": "Journal of Public Economics",
+"apc": 4160,
+"liste": "Elsevier"
+},
+"1699": {
+"t": "Journal of Public Policy and Marketing",
+"apc": 5780,
+"liste": "Wiley ou Sage"
+},
+"1702": {
+"t": "Journal of Public Transportation",
+"apc": 2150,
+"liste": "Elsevier"
+},
+"1703": {
+"t": "Journal of Purchasing and Supply Management",
+"apc": 3820,
+"liste": "Elsevier"
+},
+"1707": {
+"t": "Journal of Quantitative Economics",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1708": {
+"t": "Journal of Real Estate Finance and Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1713": {
+"t": "Journal of Regional Science",
+"apc": 3770,
+"liste": "Wiley ou Sage"
+},
+"1714": {
+"t": "Journal of Regulatory Economics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1719": {
+"t": "Journal of Research in Personality",
+"apc": 3590,
+"liste": "Elsevier"
+},
+"1720": {
+"t": "Journal of Retailing",
+"apc": 4130,
+"liste": "Elsevier"
+},
+"1721": {
+"t": "Journal of Retailing and Consumer Services",
+"apc": 4890,
+"liste": "Elsevier"
+},
+"1723": {
+"t": "Journal of Revenue & Pricing Management",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1725": {
+"t": "Journal of Risk and Insurance",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"1726": {
+"t": "Journal of Risk and Uncertainty",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1729": {
+"t": "Journal of Safety Research",
+"apc": 3380,
+"liste": "Elsevier"
+},
+"1730": {
+"t": "Journal of Scheduling",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"1734": {
+"t": "Journal of Service Research",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1743": {
+"t": "Journal of Social and Economic Development",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1745": {
+"t": "Journal of Social Issues",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"1750": {
+"t": "Journal of Sociology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1751": {
+"t": "Journal of South Asian Development",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1754": {
+"t": "Journal of Sport and Social Issues",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1760": {
+"t": "Journal of Sports Economics",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1763": {
+"t": "Journal of Statistical Planning and Inference",
+"apc": 3170,
+"liste": "Elsevier"
+},
+"1766": {
+"t": "Journal of Statistical Theory and Applications",
+"apc": 1590,
+"liste": "Springer Nature"
+},
+"1769": {
+"t": "Journal of Strategic Information Systems",
+"apc": 4600,
+"liste": "Elsevier"
+},
+"1771": {
+"t": "Journal of Strategy & Innovation",
+"apc": 3000,
+"liste": "Elsevier"
+},
+"1773": {
+"t": "Journal of Supply Chain Management",
+"apc": 3880,
+"liste": "Wiley ou Sage"
+},
+"1785": {
+"t": "Journal of Technology Transfer",
+"apc": 3890,
+"liste": "Springer Nature"
+},
+"1786": {
+"t": "Journal of the Academy of Marketing Science",
+"apc": 4990,
+"liste": "Springer Nature"
+},
+"1796": {
+"t": "Journal of the Economics of Ageing",
+"apc": 3390,
+"liste": "Elsevier"
+},
+"1801": {
+"t": "Journal of the Japanese and International Economies",
+"apc": 3980,
+"liste": "Elsevier"
+},
+"1802": {
+"t": "Journal of the Knowledge Economy",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1812": {
+"t": "Journal of Theoretical Probability",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1813": {
+"t": "Journal of Time Series Analysis",
+"apc": 3690,
+"liste": "Wiley ou Sage"
+},
+"1823": {
+"t": "Journal of Transport and Health",
+"apc": 2700,
+"liste": "Elsevier"
+},
+"1825": {
+"t": "Journal of Transport Geography",
+"apc": 3080,
+"liste": "Elsevier"
+},
+"1826": {
+"t": "Journal of Transport History",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1829": {
+"t": "Journal of Transportation Security",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1832": {
+"t": "Journal of Travel Research",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1836": {
+"t": "Journal of Urban Economics",
+"apc": 4500,
+"liste": "Elsevier"
+},
+"1838": {
+"t": "Journal of Vacation Marketing",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1839": {
+"t": "Journal of Vocational Behavior",
+"apc": 4050,
+"liste": "Elsevier"
+},
+"1843": {
+"t": "Journal of World Business",
+"apc": 4850,
+"liste": "Elsevier"
+},
+"1855": {
+"t": "Knowledge and Information Systems",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1856": {
+"t": "Knowledge and Process Management",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1863": {
+"t": "Kyklos",
+"apc": 3980,
+"liste": "Wiley ou Sage"
+},
+"1866": {
+"t": "Labor Studies Journal",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1868": {
+"t": "Labour",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"1871": {
+"t": "Labour Economics",
+"apc": 3610,
+"liste": "Elsevier"
+},
+"1877": {
+"t": "Land Use Policy",
+"apc": 4200,
+"liste": "Elsevier"
+},
+"1878": {
+"t": "Language & Communication",
+"apc": 3190,
+"liste": "Elsevier"
+},
+"1883": {
+"t": "Leadership",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1893": {
+"t": "Letters in Spatial and Resource Science",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1895": {
+"t": "Lifetime Data Analysis: an international journal devoted to the methods and applications of reliability and survival analysis",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1898": {
+"t": "Local Economy",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1901": {
+"t": "Long Range Planning",
+"apc": 3620,
+"liste": "Elsevier"
+},
+"1913": {
+"t": "Management Accounting Research",
+"apc": 3670,
+"liste": "Elsevier"
+},
+"1915": {
+"t": "Management and Labour Studies",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1917": {
+"t": "Management Communication Quarterly",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1920": {
+"t": "Management International Review",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1921": {
+"t": "Management Learning",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1925": {
+"t": "Management Review Quarterly",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1927": {
+"t": "Management Teaching Review",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"1929": {
+"t": "Managerial and Decision Economics",
+"apc": 3280,
+"liste": "Wiley ou Sage"
+},
+"1934": {
+"t": "Manchester School",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1936": {
+"t": "Margin: The journal of applied economic research",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1937": {
+"t": "Marine Policy",
+"apc": 4420,
+"liste": "Elsevier"
+},
+"1940": {
+"t": "Maritime Economics & Logistics",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"1947": {
+"t": "Marketing Letters",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1949": {
+"t": "Marketing Theory",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"1950": {
+"t": "Mathematical Finance",
+"apc": 4030,
+"liste": "Wiley ou Sage"
+},
+"1953": {
+"t": "Mathematical Social Sciences",
+"apc": 2820,
+"liste": "Elsevier"
+},
+"1954": {
+"t": "Mathematics and Financial Economics",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"1958": {
+"t": "Media Culture and Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1963": {
+"t": "Metrika: international journal for theoretical and applied statistics",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"1964": {
+"t": "Metroeconomica: international review of economics",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"1965": {
+"t": "Metron",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1968": {
+"t": "Millenium: journal of international studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1969": {
+"t": "Millennial Asia: An International Journal of Asian Studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"1970": {
+"t": "Mineral Economics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1980": {
+"t": "Motivation and Emotion",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"1987": {
+"t": "Naval Research Logistics",
+"apc": 3880,
+"liste": "Wiley ou Sage"
+},
+"1992": {
+"t": "Networks and Spatial Economics",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"1998": {
+"t": "New Technology, Work & Employment",
+"apc": 4390,
+"liste": "Wiley ou Sage"
+},
+"2013": {
+"t": "Nonprofit and Voluntary Sector Quarterly",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2014": {
+"t": "Nonprofit Management and Leadership",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"2026": {
+"t": "Omega",
+"apc": 3960,
+"liste": "Elsevier"
+},
+"2028": {
+"t": "OPEC Energy Review",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2029": {
+"t": "Open Economies Review",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2030": {
+"t": "Operational Research",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2032": {
+"t": "Operations Management Research",
+"apc": 3990,
+"liste": "Springer Nature"
+},
+"2035": {
+"t": "Opsearch",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2038": {
+"t": "OR Spectrum",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2040": {
+"t": "Organization",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2041": {
+"t": "Organization & Environment",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2045": {
+"t": "Organization Studies",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2046": {
+"t": "Organization Theory",
+"apc": 0,
+"liste": "Wiley ou Sage",
+"note": "liste : 750 ; valeur corrigée ensuite et gardée"
+},
+"2047": {
+"t": "Organizational Behavior and Human Decision Processes",
+"apc": 3060,
+"liste": "Elsevier"
+},
+"2048": {
+"t": "Organizational Dynamics",
+"apc": 3380,
+"liste": "Elsevier"
+},
+"2049": {
+"t": "Organizational Psychology Review",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2050": {
+"t": "Organizational Research Methods",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2053": {
+"t": "Oxford Bulletin of Economics and Statistics",
+"apc": 4030,
+"liste": "Wiley ou Sage"
+},
+"2064": {
+"t": "Pacific Economic Review",
+"apc": 2900,
+"liste": "Wiley ou Sage"
+},
+"2066": {
+"t": "Pacific-Basin Finance Journal",
+"apc": 3200,
+"liste": "Elsevier"
+},
+"2078": {
+"t": "Personality and Individual Differences",
+"apc": 3780,
+"liste": "Elsevier"
+},
+"2079": {
+"t": "Personality and Social Psychology Bulletin",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2080": {
+"t": "Personnel Psychology",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"2084": {
+"t": "PharmacoEconomics",
+"apc": 5190,
+"liste": "Springer Nature"
+},
+"2087": {
+"t": "Philosophy & Public Affairs",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"2088": {
+"t": "Philosophy of Management",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2089": {
+"t": "Philosophy of the Social Sciences",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2091": {
+"t": "Place Branding and Public Diplomacy",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2094": {
+"t": "Policy Science",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2096": {
+"t": "Policy Studies Journal",
+"apc": 4250,
+"liste": "Wiley ou Sage"
+},
+"2098": {
+"t": "Political Quarterly",
+"apc": 3700,
+"liste": "Wiley ou Sage"
+},
+"2100": {
+"t": "Political Studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2103": {
+"t": "Politics and Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2104": {
+"t": "Politics, Philosophy & Economics",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2107": {
+"t": "Population and Environment",
+"apc": 2990,
+"liste": "Springer Nature"
+},
+"2109": {
+"t": "Population Research and Policy Review",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2111": {
+"t": "Population, Space and Place",
+"apc": 3730,
+"liste": "Wiley ou Sage"
+},
+"2112": {
+"t": "Portuguese Economic Journal",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2117": {
+"t": "Probability Theory and Related Fields",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"2122": {
+"t": "Progress in Development Studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2123": {
+"t": "Project Leadership & Society",
+"apc": 3640,
+"liste": "Elsevier"
+},
+"2124": {
+"t": "Project Management Journal",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2129": {
+"t": "Psychological Research",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2131": {
+"t": "Psychological Science",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2132": {
+"t": "Psychology & Marketing",
+"apc": 3990,
+"liste": "Wiley ou Sage"
+},
+"2133": {
+"t": "Psychology of Women Quarterly",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2134": {
+"t": "Public Administration and Development",
+"apc": 3160,
+"liste": "Wiley ou Sage"
+},
+"2136": {
+"t": "Public Administration Review",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"2137": {
+"t": "Public Administration: an international journal",
+"apc": 4150,
+"liste": "Wiley ou Sage"
+},
+"2138": {
+"t": "Public Budgeting & Finance",
+"apc": 3820,
+"liste": "Wiley ou Sage"
+},
+"2139": {
+"t": "Public Choice",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2141": {
+"t": "Public Finance and Management",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2142": {
+"t": "Public Finance Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2148": {
+"t": "Public Personnel Management",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2149": {
+"t": "Public Policy and Administration",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2151": {
+"t": "Public Relations Inquiry",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2152": {
+"t": "Public Relations Review",
+"apc": 4330,
+"liste": "Elsevier"
+},
+"2153": {
+"t": "Publishing Research Quarterly",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2159": {
+"t": "Quality & Quantity",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"2161": {
+"t": "Quality of Life Research",
+"apc": 3990,
+"liste": "Springer Nature"
+},
+"2165": {
+"t": "Quantitative Marketing and Economics",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2166": {
+"t": "Quarterly Journal of Experimental Psychology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2170": {
+"t": "Quarterly Review of Economics and Finance",
+"apc": 2930,
+"liste": "Elsevier"
+},
+"2174": {
+"t": "R&D Management",
+"apc": 3800,
+"liste": "Wiley ou Sage"
+},
+"2176": {
+"t": "RAND Journal of Economics",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"2177": {
+"t": "Rationality and Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2179": {
+"t": "Real Estate Economics",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"2186": {
+"t": "Regional Science and Urban Economics",
+"apc": 3460,
+"liste": "Elsevier"
+},
+"2189": {
+"t": "Regulation and Governance",
+"apc": 4700,
+"liste": "Wiley ou Sage"
+},
+"2191": {
+"t": "Reliability Engineering & System Safety",
+"apc": 4750,
+"liste": "Elsevier"
+},
+"2192": {
+"t": "Renewable and Sustainable Energy Reviews",
+"apc": 5070,
+"liste": "Elsevier"
+},
+"2195": {
+"t": "Research in Economics",
+"apc": 3120,
+"liste": "Elsevier"
+},
+"2200": {
+"t": "Research in International Business and Finance",
+"apc": 3000,
+"liste": "Elsevier"
+},
+"2201": {
+"t": "Research in Organizational Behavior",
+"apc": 2840,
+"liste": "Elsevier"
+},
+"2204": {
+"t": "Research in Transportation Business & Management",
+"apc": 2800,
+"liste": "Elsevier"
+},
+"2205": {
+"t": "Research in Transportation Economics",
+"apc": 2490,
+"liste": "Elsevier"
+},
+"2207": {
+"t": "Research Policy",
+"apc": 4500,
+"liste": "Elsevier"
+},
+"2209": {
+"t": "Resource and Energy Economics",
+"apc": 3470,
+"liste": "Elsevier"
+},
+"2210": {
+"t": "Resources Policy",
+"apc": 3990,
+"liste": "Elsevier"
+},
+"2215": {
+"t": "Review of Accounting Studies",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2222": {
+"t": "Review of Derivatives Research",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2223": {
+"t": "Review of Development Economics",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"2226": {
+"t": "Review of Economic Design",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2227": {
+"t": "Review of Economic Dynamics",
+"apc": 3950,
+"liste": "Elsevier"
+},
+"2233": {
+"t": "Review of Financial Economics",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2235": {
+"t": "Review of Income and Wealth",
+"apc": 3460,
+"liste": "Wiley ou Sage"
+},
+"2236": {
+"t": "Review of Industrial Organization",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2238": {
+"t": "Review of International Economics",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"2239": {
+"t": "Review of International Organizations",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2245": {
+"t": "Review of Managerial Science",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2251": {
+"t": "Review of Public Personnel Administration",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2252": {
+"t": "Review of Quantitative Finance and Accounting",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2253": {
+"t": "Review of Radical Political Economics",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2258": {
+"t": "Review of World Economics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2266": {
+"t": "Risk Management",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2267": {
+"t": "Risk Management and Insurance Review",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"2274": {
+"t": "Safety Science",
+"apc": 4150,
+"liste": "Elsevier"
+},
+"2277": {
+"t": "Scandinavian Journal of Economics",
+"apc": 3820,
+"liste": "Wiley ou Sage"
+},
+"2281": {
+"t": "Scandinavian Journal of Statistics",
+"apc": 3670,
+"liste": "Wiley ou Sage"
+},
+"2284": {
+"t": "Science Communication",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2285": {
+"t": "Science, Technology and Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2286": {
+"t": "Science, Technology, & Human Values",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2287": {
+"t": "Scientometrics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2288": {
+"t": "Scottish Journal of Political Economy",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2293": {
+"t": "SERIEs: Journal of the Spanish Economic Association",
+"apc": 2790,
+"liste": "Springer Nature"
+},
+"2294": {
+"t": "Service Business",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2298": {
+"t": "Sex Roles",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2304": {
+"t": "Small Business Economics",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"2306": {
+"t": "Small Group Research",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2311": {
+"t": "Social Choice and Welfare",
+"apc": 2990,
+"liste": "Springer Nature"
+},
+"2314": {
+"t": "Social Indicators Research",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2315": {
+"t": "Social Justice Research",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2316": {
+"t": "Social Marketing Quarterly",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2319": {
+"t": "Social Psychological and Personality Science",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2321": {
+"t": "Social Science & Medicine",
+"apc": 4060,
+"liste": "Elsevier"
+},
+"2322": {
+"t": "Social Science Information",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2324": {
+"t": "Social Science Quarterly",
+"apc": 3160,
+"liste": "Wiley ou Sage"
+},
+"2328": {
+"t": "Socio-Economic Planning Sciences",
+"apc": 3840,
+"liste": "Elsevier"
+},
+"2331": {
+"t": "Sociological Inquiry",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2332": {
+"t": "Sociological Methodology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2333": {
+"t": "Sociological Theory",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2335": {
+"t": "Sociology",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2340": {
+"t": "South African Journal of Economics",
+"apc": 2990,
+"liste": "Wiley ou Sage"
+},
+"2342": {
+"t": "South Asia Economic Journal",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2343": {
+"t": "South Asian Journal of Business and Management Cases",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2345": {
+"t": "South Asian Journal of Human Resources Management",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2346": {
+"t": "South Asian Journal of Macroeconomics and Public Finance",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2350": {
+"t": "Southern Economic Journal",
+"apc": 3160,
+"liste": "Wiley ou Sage"
+},
+"2360": {
+"t": "Sport Marketing Quarterly",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2376": {
+"t": "Statistical Methods In Medical Research",
+"apc": 4710,
+"liste": "Wiley ou Sage"
+},
+"2377": {
+"t": "Statistical Modelling",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2378": {
+"t": "Statistical Papers",
+"apc": 2990,
+"liste": "Springer Nature"
+},
+"2381": {
+"t": "Statistics & Probability Letters",
+"apc": 3140,
+"liste": "Elsevier"
+},
+"2383": {
+"t": "Statistics and Computing",
+"apc": 2990,
+"liste": "Springer Nature"
+},
+"2385": {
+"t": "Statistics in Medicine",
+"apc": 5720,
+"liste": "Wiley ou Sage"
+},
+"2388": {
+"t": "Stochastic Environmental Research and Risk Assessment",
+"apc": 4290,
+"liste": "Springer Nature"
+},
+"2390": {
+"t": "Stochastic Processes and their Applications",
+"apc": 3570,
+"liste": "Elsevier"
+},
+"2392": {
+"t": "Strategic Change: Briefings in Entrepreurial Finance",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"2393": {
+"t": "Strategic Entrepreneurship Journal",
+"apc": 4300,
+"liste": "Wiley ou Sage"
+},
+"2394": {
+"t": "Strategic Management Journal",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"2395": {
+"t": "Strategic Organization",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2399": {
+"t": "Structural Change and Economic Dynamics",
+"apc": 3770,
+"liste": "Elsevier"
+},
+"2404": {
+"t": "Studies in Comparative International Development",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2407": {
+"t": "Studies in Microeconomics",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2416": {
+"t": "Sustainable Development",
+"apc": 4460,
+"liste": "Wiley ou Sage"
+},
+"2417": {
+"t": "Sustainable Futures",
+"apc": 2390,
+"liste": "Elsevier"
+},
+"2420": {
+"t": "System Dynamics Review",
+"apc": 3430,
+"liste": "Wiley ou Sage"
+},
+"2421": {
+"t": "Systemic Practice and Action Research",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2422": {
+"t": "Systems Research and Behavioral Science",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"2431": {
+"t": "Technological Forecasting and Social Change",
+"apc": 4750,
+"liste": "Elsevier"
+},
+"2434": {
+"t": "Technology in Society",
+"apc": 4210,
+"liste": "Elsevier"
+},
+"2436": {
+"t": "Technovation",
+"apc": 4590,
+"liste": "Elsevier"
+},
+"2437": {
+"t": "Telematics and Informatics",
+"apc": 4510,
+"liste": "Elsevier"
+},
+"2443": {
+"t": "The American Sociologist",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2445": {
+"t": "The Annals of Regional Science: international journal of urban, regional and environmental research and policy",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"2446": {
+"t": "The Australian Economic Review",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2447": {
+"t": "The Australian Journal of Agricultural and Resource Economics",
+"apc": 2850,
+"liste": "Wiley ou Sage"
+},
+"2461": {
+"t": "The Economic History Review: a journal of economic and social history",
+"apc": 4090,
+"liste": "Wiley ou Sage"
+},
+"2463": {
+"t": "The Economic Record",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2468": {
+"t": "The Geneva Papers on Risk and Insurance - Issues and Practice",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2469": {
+"t": "The Geneva Risk and Insurance Review",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2478": {
+"t": "The International Journal of Management Education",
+"apc": 5100,
+"liste": "Elsevier"
+},
+"2487": {
+"t": "The Journal of Applied Behavioral Science",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2488": {
+"t": "The Journal of Asset Management",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2492": {
+"t": "The Journal of Economic Asymmetries",
+"apc": 3270,
+"liste": "Elsevier"
+},
+"2495": {
+"t": "The Journal of Economic Inequality",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2496": {
+"t": "The Journal of Finance",
+"apc": 4650,
+"liste": "Wiley ou Sage"
+},
+"2499": {
+"t": "The Journal of Futures Markets",
+"apc": 3400,
+"liste": "Wiley ou Sage"
+},
+"2501": {
+"t": "Journal of Hospitality & Tourism Cases",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2502": {
+"t": "The Journal of Industrial Economics",
+"apc": 3520,
+"liste": "Wiley ou Sage"
+},
+"2516": {
+"t": "The Journal of World Intellectual Property",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2517": {
+"t": "The Leadership Quarterly",
+"apc": 4550,
+"liste": "Elsevier"
+},
+"2519": {
+"t": "The Milbank Quarterly",
+"apc": 4650,
+"liste": "Wiley ou Sage"
+},
+"2520": {
+"t": "The Modern Law Review",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"2521": {
+"t": "The North American Journal of Economics and Finance",
+"apc": 2680,
+"liste": "Elsevier"
+},
+"2525": {
+"t": "The Review of Austrian Economics",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2526": {
+"t": "The Review of Black Political Economy",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2532": {
+"t": "The Sociological Review",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2538": {
+"t": "The World Economy",
+"apc": 3750,
+"liste": "Wiley ou Sage"
+},
+"2542": {
+"t": "Theory and Decision: an international journal for multidisciplinary advances in decision sciences",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2546": {
+"t": "Thunderbird International Business Review",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"2548": {
+"t": "Time and Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2557": {
+"t": "Tourism and Hospitality Research",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2558": {
+"t": "Tourism Economics",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2561": {
+"t": "Tourism Management",
+"apc": 4860,
+"liste": "Elsevier"
+},
+"2562": {
+"t": "Tourism Management Perspectives",
+"apc": 4000,
+"liste": "Elsevier"
+},
+"2569": {
+"t": "Tourist Studies",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2570": {
+"t": "Transfer: European review of labour and research",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2574": {
+"t": "Transport Policy",
+"apc": 3190,
+"liste": "Elsevier"
+},
+"2576": {
+"t": "Transportation",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2580": {
+"t": "Transportation Research Part A: Policy and Practice",
+"apc": 3530,
+"liste": "Elsevier"
+},
+"2581": {
+"t": "Transportation Research Part B: Methodological",
+"apc": 3460,
+"liste": "Elsevier"
+},
+"2582": {
+"t": "Transportation Research Part C: Emerging Technologies",
+"apc": 3900,
+"liste": "Elsevier"
+},
+"2583": {
+"t": "Transportation Research Part D: Transport and Environment",
+"apc": 3600,
+"liste": "Elsevier"
+},
+"2584": {
+"t": "Transportation Research Part E: Logistics and Transportation Review",
+"apc": 3930,
+"liste": "Elsevier"
+},
+"2585": {
+"t": "Transportation Research Part F: Traffic Psychology and Behaviour",
+"apc": 3250,
+"liste": "Elsevier"
+},
+"2586": {
+"t": "Transportation Research Record",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2605": {
+"t": "Urban Affairs Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2606": {
+"t": "Urban Studies: an international journal for research in urban studies",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2608": {
+"t": "Value in Health",
+"apc": 4500,
+"liste": "Elsevier"
+},
+"2618": {
+"t": "Vision: The Journal of Business Perspectives",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2624": {
+"t": "Water Resources Research",
+"apc": 3240,
+"liste": "Wiley ou Sage"
+},
+"2630": {
+"t": "Work and Occupations",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2632": {
+"t": "Work, Employment and Society",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2635": {
+"t": "World Development",
+"apc": 4910,
+"liste": "Elsevier"
+},
+"2645": {
+"t": "Written Communication",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2652": {
+"t": "Action Research",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2660": {
+"t": "BMC Health Services Research",
+"apc": 3450,
+"liste": "Springer Nature"
+},
+"2665": {
+"t": "The Career Development Quarterly",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2666": {
+"t": "Cities",
+"apc": 3200,
+"liste": "Elsevier"
+},
+"2669": {
+"t": "Computational and Mathematical Organization Theory",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2671": {
+"t": "Current Sociology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2673": {
+"t": "Energy Research & Social Science",
+"apc": 3710,
+"liste": "Elsevier"
+},
+"2679": {
+"t": "Expert Systems with Applications",
+"apc": 3630,
+"liste": "Elsevier"
+},
+"2680": {
+"t": "Feminist Review",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2682": {
+"t": "Gender Issues",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2685": {
+"t": "Governance",
+"apc": 3820,
+"liste": "Wiley ou Sage"
+},
+"2690": {
+"t": "Higher Education",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"2691": {
+"t": "Higher Education Policy",
+"apc": 3790,
+"liste": "Springer Nature"
+},
+"2699": {
+"t": "Implementation Science",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2700": {
+"t": "Information Processing & Management",
+"apc": 3350,
+"liste": "Elsevier"
+},
+"2711": {
+"t": "International Journal of Health Economics and Management",
+"apc": 3990,
+"liste": "Springer Nature"
+},
+"2712": {
+"t": "The International Journal of Health Planning and Management",
+"apc": 4230,
+"liste": "Wiley ou Sage"
+},
+"2729": {
+"t": "Journal of Consumer Culture",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2730": {
+"t": "Journal of Co-operative Organization and Management",
+"apc": 3980,
+"liste": "Elsevier"
+},
+"2734": {
+"t": "Journal of Environmental Management",
+"apc": 3850,
+"liste": "Elsevier"
+},
+"2736": {
+"t": "Journal of Happiness Studies",
+"apc": 3590,
+"liste": "Springer Nature"
+},
+"2740": {
+"t": "Journal of Information Science",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2743": {
+"t": "Journal of Informetrics",
+"apc": 2880,
+"liste": "Elsevier"
+},
+"2744": {
+"t": "Journal of International Entrepreneurship",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"2748": {
+"t": "Journal of Philanthropy and Marketing",
+"apc": 3040,
+"liste": "Wiley ou Sage"
+},
+"2751": {
+"t": "Journal of Systems and Software",
+"apc": 3850,
+"liste": "Elsevier"
+},
+"2752": {
+"t": "Journal of the Association for Information Science and Technology",
+"apc": 3480,
+"liste": "Wiley ou Sage"
+},
+"2753": {
+"t": "Knowledge-Based Systems",
+"apc": 3240,
+"liste": "Elsevier"
+},
+"2764": {
+"t": "Medical Care Research and Review",
+"apc": 4710,
+"liste": "Wiley ou Sage"
+},
+"2765": {
+"t": "Medical Decision Making",
+"apc": 4710,
+"liste": "Wiley ou Sage"
+},
+"2772": {
+"t": "Public Health",
+"apc": 3310,
+"liste": "Elsevier"
+},
+"2773": {
+"t": "Public Organization Review",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2774": {
+"t": "Qualitative Research",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2776": {
+"t": "Recherche et Applications en Marketing (French Edition)",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2779": {
+"t": "Requirements Engineering",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2796": {
+"t": "Social Networks",
+"apc": 3960,
+"liste": "Elsevier"
+},
+"2797": {
+"t": "Social Studies of Science",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2798": {
+"t": "Sociological Methods & Research",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"2802": {
+"t": "Telecommunications Policy",
+"apc": 4260,
+"liste": "Elsevier"
+},
+"2803": {
+"t": "Television & New Media",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2804": {
+"t": "Theory Culture & Society",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2805": {
+"t": "Utilities Policy",
+"apc": 3210,
+"liste": "Elsevier"
+},
+"2810": {
+"t": "Irish Economic and Social History",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2815": {
+"t": "Computational Statistics",
+"apc": 3630,
+"liste": "Wiley ou Sage"
+},
+"2829": {
+"t": "Global Journal of Emerging Market Economies",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2849": {
+"t": "Journal of Entrepreneurship and Innovation in Emerging Economies",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2869": {
+"t": "Journal of Human Values",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"2933": {
+"t": "Journal of Information Technology Teaching Cases",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"2937": {
+"t": "Software Impacts",
+"apc": 960,
+"liste": "Elsevier"
+},
+"2955": {
+"t": "Education and Training",
+"apc": 3460,
+"liste": "Wiley ou Sage"
+},
+"2966": {
+"t": "Tertiary Education and Management",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"2968": {
+"t": "Computers in Industry",
+"apc": 4190,
+"liste": "Elsevier"
+},
+"2975": {
+"t": "International Journal of Engineering Business Management",
+"apc": 2250,
+"liste": "Wiley ou Sage"
+},
+"2988": {
+"t": "Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture",
+"apc": 4440,
+"liste": "Wiley ou Sage"
+},
+"2990": {
+"t": "Quality and Reliability Engineering International",
+"apc": 4780,
+"liste": "Wiley ou Sage"
+},
+"2994": {
+"t": "Mathematical Programming",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"2995": {
+"t": "Computational Optimization and Applications",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"2997": {
+"t": "Fuzzy Optimization and Decision Making",
+"apc": 3990,
+"liste": "Springer Nature"
+},
+"2998": {
+"t": "Journal of Heuristics",
+"apc": 3290,
+"liste": "Springer Nature"
+},
+"3000": {
+"t": "Discrete Applied Mathematics",
+"apc": 3460,
+"liste": "Elsevier"
+},
+"3001": {
+"t": "Discrete Optimization",
+"apc": 3160,
+"liste": "Elsevier"
+},
+"3005": {
+"t": "Journal of Combinatorial Optimization",
+"apc": 3390,
+"liste": "Springer Nature"
+},
+"3006": {
+"t": "Journal of Global Optimization",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"3008": {
+"t": "Simulation Modelling Practice and Theory",
+"apc": 2970,
+"liste": "Elsevier"
+},
+"3015": {
+"t": "Mathematical Methods of Operations Research",
+"apc": 3090,
+"liste": "Springer Nature"
+},
+"3019": {
+"t": "SIMULATION: Transactions of The Society for Modeling and Simulation International",
+"apc": 4440,
+"liste": "Wiley ou Sage"
+},
+"3020": {
+"t": "Symbolic Interaction",
+"apc": 3570,
+"liste": "Wiley ou Sage"
+},
+"3027": {
+"t": "Cognition",
+"apc": 3750,
+"liste": "Elsevier"
+},
+"3028": {
+"t": "Current Directions in Psychological Science",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"3029": {
+"t": "Nature Human Behaviour",
+"apc": 12850,
+"liste": "Springer Nature"
+},
+"3030": {
+"t": "British Journal of Psychology",
+"apc": 3920,
+"liste": "Wiley ou Sage"
+},
+"3031": {
+"t": "Cognitive Science",
+"apc": 4200,
+"liste": "Wiley ou Sage"
+},
+"3032": {
+"t": "Journal of Mathematical Psychology",
+"apc": 3330,
+"liste": "Elsevier"
+},
+"3037": {
+"t": "Journal of Cognitive Engineering and Decision Making",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"3039": {
+"t": "Journal of Language and Social Psychology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3040": {
+"t": "Journal of Nonverbal Behavior",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"3047": {
+"t": "Current Psychology",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"3050": {
+"t": "International Journal of Psychology",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"3052": {
+"t": "Journal of Pacific Rim Psychology",
+"apc": 0,
+"liste": "Wiley ou Sage"
+},
+"3057": {
+"t": "Psychological Reports",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3059": {
+"t": "South African Journal of Psychology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3066": {
+"t": "Journal of School Psychology",
+"apc": 4030,
+"liste": "Elsevier"
+},
+"3070": {
+"t": "Cognition, Technology and Work",
+"apc": 3490,
+"liste": "Springer Nature"
+},
+"3071": {
+"t": "International Archives of Occupational and Environmental Health",
+"apc": 4490,
+"liste": "Springer Nature"
+},
+"3072": {
+"t": "International Journal of Industrial Ergonomics",
+"apc": 3510,
+"liste": "Elsevier"
+},
+"3074": {
+"t": "Journal of Occupational Rehabilitation",
+"apc": 4990,
+"liste": "Springer Nature"
+},
+"3081": {
+"t": "International Journal for Educational and Vocational Guidance",
+"apc": 3190,
+"liste": "Springer Nature"
+},
+"3089": {
+"t": "Rehabilitation Counseling Bulletin",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3100": {
+"t": "Health and Social Care in the Community",
+"apc": 3500,
+"liste": "Wiley ou Sage"
+},
+"3104": {
+"t": "Review of Policy Research",
+"apc": 3460,
+"liste": "Wiley ou Sage"
+},
+"3106": {
+"t": "Asia and the Pacific Policy Studies",
+"apc": 2190,
+"liste": "Wiley ou Sage"
+},
+"3109": {
+"t": "Canadian Public Administration",
+"apc": 3200,
+"liste": "Wiley ou Sage"
+},
+"3116": {
+"t": "Public Works Management and Policy",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3117": {
+"t": "State and Local Government Review",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"3118": {
+"t": "Teaching Public Administration",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3120": {
+"t": "Journal of Rural Studies",
+"apc": 4010,
+"liste": "Elsevier"
+},
+"3124": {
+"t": "Journal of Geographical Systems",
+"apc": 3690,
+"liste": "Springer Nature"
+},
+"3134": {
+"t": "Risk Analysis",
+"apc": 5120,
+"liste": "Wiley ou Sage"
+},
+"3135": {
+"t": "Antipode",
+"apc": 3700,
+"liste": "Wiley ou Sage"
+},
+"3136": {
+"t": "Electoral Studies",
+"apc": 3350,
+"liste": "Elsevier"
+},
+"3137": {
+"t": "Environmental Science and Policy",
+"apc": 4070,
+"liste": "Elsevier"
+},
+"3139": {
+"t": "Journal of European Social Policy",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3140": {
+"t": "Progress in Human Geography",
+"apc": 4170,
+"liste": "Wiley ou Sage"
+},
+"3141": {
+"t": "Research in Social Stratification and Mobility",
+"apc": 3480,
+"liste": "Elsevier"
+},
+"3142": {
+"t": "Social Science Research",
+"apc": 3980,
+"liste": "Elsevier"
+},
+"3144": {
+"t": "Critical Social Policy",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3145": {
+"t": "Geoforum",
+"apc": 3470,
+"liste": "Elsevier"
+},
+"3148": {
+"t": "International Sociology",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3151": {
+"t": "China Report",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3152": {
+"t": "Contemporary Education Dialogue",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+},
+"3158": {
+"t": "International Journal of Law, Crime and Justice",
+"apc": 3750,
+"liste": "Elsevier"
+},
+"3159": {
+"t": "Journal of Asian Security and International Affairs",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3162": {
+"t": "Journal of Leadership Studies",
+"apc": 3310,
+"liste": "Wiley ou Sage"
+},
+"3163": {
+"t": "Journal of Studies in International Education",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3167": {
+"t": "Studies in Indian Politics",
+"apc": 3910,
+"liste": "Wiley ou Sage"
+},
+"3168": {
+"t": "The International Journal of Community and Social Development",
+"apc": 3640,
+"liste": "Wiley ou Sage"
+}
+}
+}

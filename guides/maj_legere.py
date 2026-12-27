@@ -6,7 +6,7 @@ OpenAlex (champ oaid), les indicateurs qui bougent au fil des semaines, avec les
   wy (articles de la dernière année complète), gr (croissance sur 3 ans), oly (dernière année avec des articles).
 Une revue dont la réponse manque garde ses anciennes valeurs. Aucune adresse e-mail n'est envoyée à OpenAlex.
 """
-import json, os, sys, time, datetime, urllib.request
+import json, os, sys, time, datetime, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
 BASE = os.environ.get("AJ_BASE", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -14,12 +14,21 @@ PJ = os.path.join(BASE, "site", "data", "journaux.json")
 UA = {"User-Agent": "AtlasJournaux/1.0 (mise a jour hebdomadaire)"}
 
 
+REFUS = []                                                        # refus nets du serveur (403) : on n'insiste pas
+
+
 def get(url, essais=5):
-    """Lit une URL JSON ; réessaie avec une attente croissante (OpenAlex limite le débit)."""
+    """Lit une URL JSON ; réessaie avec une attente croissante (OpenAlex limite le débit). Un refus net (403) arrête tout."""
     for k in range(essais):
+        if REFUS:
+            return None                                          # le serveur a dit non : plus aucune requête
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 403:
+                REFUS.append(url); return None                   # accès refusé : on respecte, la mise à jour sera annulée
+            time.sleep(3 + 5 * k)                                # 429 (trop de requêtes) ou erreur passagère : attendre davantage
         except Exception:
             time.sleep(3 + 5 * k)
     return None
@@ -31,12 +40,26 @@ def sources(ids):
     return {s["id"].rsplit("/", 1)[-1]: s for s in (r or {}).get("results", [])}
 
 
-def annees(sid):
-    """Articles par année (même requête que years.py)."""
-    r = get(f"https://api.openalex.org/works?filter=primary_location.source.id:{sid},from_publication_date:2018-01-01&group_by=publication_year")
-    if not r:
-        return sid, None
-    return sid, {int(g["key"]): g["count"] for g in r.get("group_by", []) if str(g.get("key", "")).isdigit()}
+AN0 = 2018                                                        # première année comptée (comme years.py)
+
+
+def annees_lot(lot):
+    """Articles par année pour 50 revues à la fois : une requête par année au lieu d'une requête par revue.
+
+    Même définition que years.py (articles dont la revue est la source principale, depuis 2018) : les comptes sont identiques,
+    avec 5 fois moins de requêtes. Si une seule année manque, tout le lot est abandonné (ses revues gardent leurs anciennes
+    valeurs) : un compte incomplet ferait croire qu'une revue n'a rien publié.
+    """
+    out = {sid: {} for sid in lot}
+    for y in range(AN0, datetime.date.today().year + 1):
+        r = get("https://api.openalex.org/works?per-page=200&group_by=primary_location.source.id&filter=publication_year:"
+                + str(y) + ",primary_location.source.id:" + "|".join(lot))
+        if not r or "group_by" not in r:
+            return {}
+        for g in r["group_by"]:
+            sid = str(g.get("key", "")).rsplit("/", 1)[-1]
+            if sid in out: out[sid][y] = g["count"]
+    return out
 
 
 def main(limite=None):
@@ -50,10 +73,9 @@ def main(limite=None):
         S.update(sources(ids[k:k + 50]))
         time.sleep(0.3)
     Y = {}
-    with ThreadPoolExecutor(3) as ex:                            # 2) articles par année, une requête par revue
-        for sid, v in ex.map(annees, ids):
-            if v is not None:
-                Y[sid] = v
+    with ThreadPoolExecutor(3) as ex:                            # 2) articles par année, par paquets de 50 revues
+        for v in ex.map(annees_lot, [ids[k:k + 50] for k in range(0, len(ids), 50)]):
+            Y.update(v)
     LY = datetime.date.today().year - 1                          # dernière année complète
     maj = 0
     for j in J:
@@ -75,12 +97,19 @@ def main(limite=None):
             if last is None or last < LY - 1: j["oly"] = last or 0
             else: j.pop("oly", None)
         maj += j != avant
-    if not limite:
-        D["meta"].setdefault("sources", {})["OpenAlex (mise à jour hebdomadaire)"] = datetime.date.today().isoformat()
-        json.dump(D, open(PJ, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     print(f"revues reliées à OpenAlex : {len(ids)} | fiches lues : {len(S)} | années lues : {len(Y)} | revues modifiées : {maj}")
+    if REFUS:
+        sys.exit("OpenAlex a refusé l'accès (403) : mise à jour annulée, rien n'est écrit")
     if len(S) < 0.9 * len(ids) or len(Y) < 0.9 * len(ids):
-        sys.exit("Trop de réponses OpenAlex manquantes : mise à jour refusée")
+        sys.exit("Trop de réponses OpenAlex manquantes : mise à jour refusée, rien n'est écrit")
+    if not limite:
+        auj = datetime.date.today().isoformat()
+        D["meta"].setdefault("sources", {})["OpenAlex (mise à jour hebdomadaire)"] = auj
+        D["meta"]["maj"] = auj                                   # date des indicateurs, affichée dans l'en-tête du site (meta.built reste la date des classements et du corpus)
+        tmp = PJ + ".tmp"                                        # écriture en deux temps : jamais de fichier à moitié écrit
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(D, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+        os.replace(tmp, PJ)
 
 
 if __name__ == "__main__":

@@ -43,7 +43,15 @@ Règles de l'interface :
 - `site/` → la page publiée (`index.html`, `i18n.js`, `data/`).
 
 ## Mise à jour
-`bash update.sh` (30 à 60 minutes, surtout les appels OpenAlex). Les fichiers intermédiaires vont dans `work/`, les sources externes dans `ext/` (non versionnés).
+Deux rythmes :
+- **Chaque semaine (automatique, ≈ 2 min)** : `guides/maj_legere.py` rafraîchit les indicateurs OpenAlex (citations, indice h, articles par an, accès ouvert), puis les corrections, le nettoyage et les frais sont rejoués. Lancé par GitHub Actions (dépôt googGPT/atlas-journaux, `.github/workflows/mise-a-jour.yml`), qui ne publie que si `validation/controle_donnees.py --hebdo` et le contrôle du ciblage passent. Ne touche ni aux classements ni au corpus du ciblage.
+- **Tous les six mois (complète, plus de 5 h)** : `bash update.sh` (classements, OpenAlex, corpus du ciblage). Les fichiers intermédiaires vont dans `work/`, les sources externes dans `ext/` (non versionnés).
+
+Garde-fous de la mise à jour complète (27 déc. 2026) :
+- `guides/ancrage.py` : chaque revue garde son **numéro** (`i`) d'une édition à l'autre (référence : `guides/ancrage.json`). Fiches, appels, corrections, frais et pages `revue/<numéro>-…` sont rangés par numéro : sans cela, une revue ajoutée dans un classement décalerait toutes les suivantes. Le script s'arrête si une revue connue a disparu (décision humaine).
+- `guides/apc_officiels.py` : remet les 897 APC relevés dans les listes de prix des éditeurs (`guides/apc_officiels.json`), que la reconstruction depuis OpenAlex effacerait.
+- `validation/controle_donnees.py <ancien> site/data` : rapport « avant / après » champ par champ ; à lire après chaque mise à jour complète pour repérer une donnée saisie à la main qui aurait disparu.
+- Règle : **ne plus modifier `site/data/journaux.json` à la main** ; toute correction passe par un fichier rejouable (`guides/corrections_acces.json`, `guides/regles_nettoyage.json`, `guides/apc_officiels.json`, `guides/frais_soumission_corrections.json`).
 
 Contrôles après la mise à jour : nombre de revues proche du précédent (±3 %), 889 FNEGE, ~1 821 AJG, ~2 649 ABDC, 50 FT50, aucune valeur NaN.
 

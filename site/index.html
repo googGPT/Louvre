@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TW6NNCwyDuWU7/t1D5XHSEyQrpyiWPxpczsjGpAo86c=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-csbP9GkHAsk85eeSlWqCg5cS/V3IqC56rXq/hsfBPQA=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -735,7 +735,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
   <div class="panel prose noi18n">
 <div data-lang="fr">
   <h2>Sources et mentions</h2>
-  <p>Atlas Journaux rassemble, pour plus de 3 100 revues, des classements, des indicateurs et des consignes aux auteurs publiés par d'autres organisations. Chaque donnée reste la propriété de sa source. Dernière mise à jour : <span class="aj-built"></span> pour les classements et les indicateurs, <span class="aj-guides"></span> pour les consignes aux auteurs.</p>
+  <p>Atlas Journaux rassemble, pour plus de 3 100 revues, des classements, des indicateurs et des consignes aux auteurs publiés par d'autres organisations. Chaque donnée reste la propriété de sa source. Dernière mise à jour : <span class="aj-built"></span> pour les classements, <span class="aj-maj"></span> pour les indicateurs (citations, indice h, articles par an, accès ouvert), <span class="aj-guides"></span> pour les consignes aux auteurs.</p>
   <h3>Classements</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Classement des revues scientifiques en sciences de gestion, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), éditions 2019, 2022 et 2025. Reproduit avec l'accord de la FNEGE.</p></div>
@@ -768,7 +768,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
 </div>
 <div data-lang="en" hidden>
   <h2>Sources and credits</h2>
-  <p>Atlas Journaux brings together, for more than 3,100 journals, rankings, indicators and author guidelines published by other organisations. Each piece of data remains the property of its source. Last updated: <span class="aj-built"></span> for rankings and indicators, <span class="aj-guides"></span> for author guidelines.</p>
+  <p>Atlas Journaux brings together, for more than 3,100 journals, rankings, indicators and author guidelines published by other organisations. Each piece of data remains the property of its source. Last updated: <span class="aj-built"></span> for rankings, <span class="aj-maj"></span> for indicators (citations, h-index, articles per year, open access), <span class="aj-guides"></span> for author guidelines.</p>
   <h3>Rankings</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Ranking of scientific journals in management, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), 2019, 2022 and 2025 editions. Reproduced with FNEGE's agreement.</p></div>
@@ -801,7 +801,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
 </div>
 <div data-lang="es" hidden>
   <h2>Fuentes y créditos</h2>
-  <p>Atlas Journaux reúne, para más de 3 100 revistas, clasificaciones, indicadores y normas para autores publicados por otras organizaciones. Cada dato sigue siendo propiedad de su fuente. Última actualización: <span class="aj-built"></span> para las clasificaciones y los indicadores, <span class="aj-guides"></span> para las normas para autores.</p>
+  <p>Atlas Journaux reúne, para más de 3 100 revistas, clasificaciones, indicadores y normas para autores publicados por otras organizaciones. Cada dato sigue siendo propiedad de su fuente. Última actualización: <span class="aj-built"></span> para las clasificaciones, <span class="aj-maj"></span> para los indicadores (citas, índice h, artículos por año, acceso abierto), <span class="aj-guides"></span> para las normas para autores.</p>
   <h3>Clasificaciones</h3>
   <div class="srcgrid">
     <div class="src"><h4>FNEGE 2025</h4><p>Clasificación de revistas científicas en ciencias de gestión, Fondation nationale pour l'enseignement de la gestion des entreprises (FNEGE), ediciones 2019, 2022 y 2025. Reproducida con el acuerdo de la FNEGE.</p></div>
@@ -1972,7 +1972,8 @@ function stamp(){
   const n = J.length.toLocaleString(L === 1 ? "en-GB" : "fr-FR"), d = fmt(META.built, LOC[L], "short"), dg = fmt(gd, LOC[L], "short");   /* es-ES n'espace pas les nombres de 4 chiffres : 3 178 comme en français */
   $("#stamp").textContent = [`${n} revues · classements du ${d}${dg?` · consignes du ${dg}`:""}`, `${n} journals · rankings as of ${d}${dg?` · guidelines as of ${dg}`:""}`, `${n} revistas · clasificaciones del ${d}${dg?` · normas del ${dg}`:""}`][L];
   /* dates écrites dans « Sources et mentions », dans la langue de chaque bloc */
-  document.querySelectorAll(".aj-built,.aj-guides").forEach(e => { const k = ["fr","en","es"].indexOf((e.closest("[data-lang]")||{dataset:{}}).dataset.lang); e.textContent = fmt(e.classList.contains("aj-built") ? META.built : gd, LOC[k < 0 ? 0 : k]); });
+  /* aj-maj : date de la mise à jour hebdomadaire des indicateurs (meta.maj, écrite par guides/maj_legere.py) ; à défaut, date de construction */
+  document.querySelectorAll(".aj-built,.aj-guides,.aj-maj").forEach(e => { const k = ["fr","en","es"].indexOf((e.closest("[data-lang]")||{dataset:{}}).dataset.lang); e.textContent = fmt(e.classList.contains("aj-built") ? META.built : e.classList.contains("aj-maj") ? (META.maj || META.built) : gd, LOC[k < 0 ? 0 : k]); });
 }
 
 /* ---------------- routage ---------------- */
