@@ -457,15 +457,15 @@
 {
 "i": 714,
 "journal": "European Journal of the History of Economic Thought",
-"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rejh20",
-"lu_le": "2026-12-27",
-"statut": "bloque",
-"soumission": null,
+"statut": "lu",
+"soumission": "aucun",
 "apres_acceptation_obligatoire": null,
-"optionnels": null,
+"optionnels": "APC si l'auteur choisit l'accès ouvert; figures en couleur à l'impression",
 "apc_obligatoire": null,
-"aucun_frais_obligatoire": null,
-"citation": null
+"aucun_frais_obligatoire": true,
+"citation": "Publication Charges There are no submission fees, publication fees or page charges for this journal.",
+"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rejh20",
+"lu_le": "2026-12-27"
 },
 {
 "i": 718,
@@ -964,15 +964,15 @@
 {
 "i": 1438,
 "journal": "Journal of European Public Policy",
-"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjpp20",
-"lu_le": "2026-12-27",
-"statut": "bloque",
-"soumission": null,
+"statut": "lu",
+"soumission": "aucun",
 "apres_acceptation_obligatoire": null,
-"optionnels": null,
+"optionnels": "APC si l'auteur choisit l'accès ouvert; figures en couleur à l'impression",
 "apc_obligatoire": null,
-"aucun_frais_obligatoire": null,
-"citation": null
+"aucun_frais_obligatoire": true,
+"citation": "Publication Charges There are no submission fees, publication fees or page charges for this journal.",
+"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjpp20",
+"lu_le": "2026-12-27"
 },
 {
 "i": 1484,
@@ -1094,15 +1094,15 @@
 {
 "i": 1682,
 "journal": "Journal of Post Keynesian Economics",
-"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=mpke20",
-"lu_le": "2026-12-27",
-"statut": "bloque",
-"soumission": null,
+"statut": "lu",
+"soumission": "aucun",
 "apres_acceptation_obligatoire": null,
-"optionnels": null,
+"optionnels": "APC si l'auteur choisit l'accès ouvert; figures en couleur à l'impression",
 "apc_obligatoire": null,
-"aucun_frais_obligatoire": null,
-"citation": null
+"aucun_frais_obligatoire": true,
+"citation": "Publication Charges There are no submission fees, publication fees or page charges for this journal.",
+"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=mpke20",
+"lu_le": "2026-12-27"
 },
 {
 "i": 1706,
@@ -1627,15 +1627,15 @@
 {
 "i": 2359,
 "journal": "Sport Management Review",
-"statut": "bloque",
-"soumission": null,
+"statut": "lu",
+"soumission": "aucun",
 "apres_acceptation_obligatoire": null,
-"optionnels": null,
+"optionnels": "APC si l'auteur choisit l'accès ouvert; figures en couleur à l'impression",
 "apc_obligatoire": null,
-"aucun_frais_obligatoire": null,
-"citation": null,
-"source": "https://www.tandfonline.com/toc/rsmr20/current",
-"lu_le": "2026-12-26"
+"aucun_frais_obligatoire": true,
+"citation": "Publication Charges There are no submission fees, publication fees or page charges for this journal.",
+"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rsmr20",
+"lu_le": "2026-12-27"
 },
 {
 "i": 2400,
@@ -1705,15 +1705,15 @@
 {
 "i": 2472,
 "journal": "The Information Society",
-"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=utis20",
-"lu_le": "2026-12-27",
-"statut": "bloque",
-"soumission": null,
+"statut": "lu",
+"soumission": "aucun",
 "apres_acceptation_obligatoire": null,
-"optionnels": null,
+"optionnels": "APC si l'auteur choisit l'accès ouvert; figures en couleur à l'impression",
 "apc_obligatoire": null,
-"aucun_frais_obligatoire": null,
-"citation": null
+"aucun_frais_obligatoire": true,
+"citation": "Publication Charges There are no submission fees, publication fees or page charges for this journal.",
+"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=utis20",
+"lu_le": "2026-12-27"
 },
 {
 "i": 2522,
@@ -2043,15 +2043,15 @@
 {
 "i": 3076,
 "journal": "Disability and Rehabilitation",
-"statut": "bloque",
-"soumission": null,
+"statut": "lu",
+"soumission": "aucun",
 "apres_acceptation_obligatoire": null,
-"optionnels": null,
+"optionnels": "APC si l'auteur choisit l'accès ouvert; figures en couleur à l'impression",
 "apc_obligatoire": null,
-"aucun_frais_obligatoire": null,
-"citation": null,
-"source": "https://www.tandfonline.com/idre",
-"lu_le": "2026-12-26"
+"aucun_frais_obligatoire": true,
+"citation": "Publication Charges There are no submission fees, publication fees or page charges for this journal.",
+"source": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=idre20",
+"lu_le": "2026-12-27"
 },
 {
 "i": 3102,
@@ -2062,7 +2062,7 @@
 "soumission": "aucun",
 "apres_acceptation_obligatoire": null,
 "optionnels": null,
-"apc_obligatoire": "USD $1",
+"apc_obligatoire": "USD $1,680.00 / £ 1,344.00 / EUR 1,615.00 / AUD 2,340.00",
 "aucun_frais_obligatoire": null,
 "citation": "There is no submission charge. / The standard article publishing charge (APC) for this journal is USD $1,680.00 / £ 1,344.00 / EUR 1,615.00 / AUD 2,340.00, plus VAT or other local taxes where applicable in your country."
 },
