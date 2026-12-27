@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-PiGW4hPkV/l1dF/Dl0EA7X2vS1ZL0CmECubkd2zJ3jc=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TW6NNCwyDuWU7/t1D5XHSEyQrpyiWPxpczsjGpAo86c=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -567,6 +567,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
   #ocm_out td[style]{background:#f1f1f1 !important}
   .skel,.navmore{display:none !important}
 }
+.diam{font-size:1.05em;line-height:1}
 </style>
 </head>
 <body>
@@ -599,7 +600,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
     <div class="searchbig"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input type="search" id="q" placeholder="Titre, ISSN, éditeur, thème…" aria-label="Recherche"></div>
     <a class="skipr" href="#list" id="skipres">Aller aux résultats</a>
-    <div class="quick"><button type="button" data-quick="ft">FT50</button><button type="button" data-quick="fn1">FNEGE 1* et 1</button><button type="button" data-quick="ajg4">AJG 4* et 4</button><button type="button" data-quick="diam">Accès ouvert sans frais</button><button type="button" data-quick="fr">Revues francophones</button></div>
+    <div class="quick"><button type="button" data-quick="ft">FT50</button><button type="button" data-quick="fn1">FNEGE 1* et 1</button><button type="button" data-quick="ajg4">AJG 4* et 4</button><button type="button" data-quick="diam">💎 Accès ouvert sans frais</button><button type="button" data-quick="fr">Revues francophones</button></div>
     <div class="hero-cta"><a class="btn" href="#ciblage">Trouver mon journal à partir de mon résumé →</a><a class="btn ghost" href="#outils">Outils de soumission →</a></div>
     <div class="summary" id="tiles"><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div><div class="tile" aria-hidden="true"><b>&nbsp;</b><span>&nbsp;</span></div></div>
   </div>
@@ -844,6 +845,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
       <li><b>Classements</b> : FNEGE 2025 (avec évolution depuis 2019 et 2022, mention francophone), AJG/ABS 2024 (et 2021, 2018), ABDC 2025 (et 2022), FT50 (liste révisée en avril 2026 ; les trois titres retirés sont signalés).</li>
       <li><b>Scopus</b> : un journal est marqué « Scopus » s'il a un SJR dans la dernière année SCImago. Le quartile affiché est recalculé par catégorie à partir des valeurs SJR (meilleur quartile du journal), il peut différer de quelques rangs du quartile officiel de SCImago.</li>
       <li><b>Accès et coût</b> (OpenAlex) : abonnement/hybride, accès ouvert avec frais de publication (APC) ou accès ouvert sans frais (« diamant »), présence dans le DOAJ, montant de l'APC en dollars.</li>
+      <li><b>💎 Diamant</b> : revue en accès ouvert <b>sans aucun frais</b>, ni pour l'auteur ni pour le lecteur ; une université, une société savante ou une fondation paie les coûts. À ne pas confondre avec l'accès ouvert « gold », où l'auteur paie un APC (souvent 2 000 à 4 000 $) pour que l'article soit gratuit pour les lecteurs. L'étiquette vient d'OpenAlex et du DOAJ : si la page de la revue affiche malgré tout des frais, la fiche le signale.</li>
       <li><b>Activité et influence</b> : citations moyennes à 2 ans (proche d'un facteur d'impact), h-index, nombre d'articles par an, année de création.</li>
       <li><b>Frais de soumission</b> : montant connu pour environ 90 revues (surtout finance, économie, comptabilité), complété par ce que disent les consignes aux auteurs. « Aucun mentionné » veut dire que la page de la revue n'en parle pas : ce n'est pas une gratuité confirmée. Source : pages officielles pour le Journal of Finance et la Review of Financial Studies ; pour les autres, une compilation publique (« submission-fees-public », consultée en avril 2026) qui renvoie à chaque page éditeur. Vérifiez toujours avant de soumettre : les montants changent, et beaucoup de revues remboursent en cas de rejet rapide.</li>
       <li><b>Auteurs et activité</b> (OpenAlex, articles depuis 2021) : pays des auteurs, part d'articles avec un auteur en France, croissance du volume publié sur 3 ans, part en accès ouvert, articles rétractés.</li>
@@ -901,6 +903,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
 <li><b>Rankings</b>: FNEGE 2025 (with changes since 2019 and 2022, French-language flag), AJG/ABS 2024 (and 2021, 2018), ABDC 2025 (and 2022), FT50 (list revised in April 2026; the three removed titles are flagged).</li>
 <li><b>Scopus</b>: a journal is marked "Scopus" if it has an SJR in the latest SCImago year. The quartile shown is recomputed by category from SJR values (the journal's best quartile) and may differ slightly from SCImago's official quartile.</li>
 <li><b>Access and cost</b> (OpenAlex): subscription/hybrid, open access with article processing charges (APC) or fee-free open access ("diamond"), DOAJ listing, APC amount in dollars.</li>
+<li><b>💎 Diamond</b>: open access journal with <b>no fees at all</b>, for authors or readers; a university, learned society or foundation covers the costs. Not to be confused with "gold" open access, where the author pays an APC (often USD 2,000 to 4,000) so that readers get the article free. The label comes from OpenAlex and the DOAJ: if the journal's page still shows fees, the summary flags it.</li>
 <li><b>Activity and influence</b>: 2-year mean citations (close to an impact factor), h-index, articles per year, founding year.</li>
 <li><b>Submission fees</b>: amount known for about 90 journals (mainly finance, economics, accounting), supplemented by what the author guidelines say. "None mentioned" means the journal's page is silent: it is not a confirmed absence of fees. Source: official pages for the Journal of Finance and the Review of Financial Studies; for the others, a public compilation ("submission-fees-public", checked in April 2026) linking to each publisher page. Always check before submitting.</li>
 <li><b>Authors and output</b> (OpenAlex, articles since 2021): authors' countries, share of articles with an author in France, 3-year growth in output, open access share, retracted articles.</li>
@@ -957,6 +960,7 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
 <li><b>Clasificaciones</b>: FNEGE 2025 (con su evolución desde 2019 y 2022, mención francófona), AJG/ABS 2024 (y 2021, 2018), ABDC 2025 (y 2022), FT50 (lista revisada en abril de 2026; se señalan los tres títulos retirados).</li>
 <li><b>Scopus</b>: una revista aparece como «Scopus» si tiene SJR en el último año de SCImago. El cuartil mostrado se recalcula por categoría a partir de los valores SJR (mejor cuartil de la revista) y puede diferir ligeramente del cuartil oficial de SCImago.</li>
 <li><b>Acceso y coste</b> (OpenAlex): suscripción/híbrida, acceso abierto con tasas de publicación (APC) o acceso abierto sin tasas («diamante»), presencia en DOAJ, importe del APC en dólares.</li>
+<li><b>💎 Diamante</b>: revista de acceso abierto <b>sin ninguna tasa</b>, ni para el autor ni para el lector; una universidad, una sociedad científica o una fundación cubre los costes. No confundir con el acceso abierto «oro», en el que el autor paga un APC (a menudo de 2 000 a 4 000 USD) para que el artículo sea gratuito para los lectores. La etiqueta procede de OpenAlex y del DOAJ: si la página de la revista muestra aun así tasas, la ficha lo indica.</li>
 <li><b>Actividad e influencia</b>: citas medias a 2 años (cercanas a un factor de impacto), índice h, artículos por año, año de fundación.</li>
 <li><b>Tasas de envío</b>: importe conocido para unas 90 revistas (sobre todo finanzas, economía, contabilidad), completado con lo que dicen las normas para autores. «Ninguna mencionada» significa que la página de la revista no dice nada: no es una gratuidad confirmada. Fuente: páginas oficiales del Journal of Finance y de la Review of Financial Studies; para las demás, una recopilación pública («submission-fees-public», consultada en abril de 2026) que enlaza con cada página editorial. Verifique siempre antes de enviar.</li>
 <li><b>Autores y volumen</b> (OpenAlex, artículos desde 2021): países de los autores, proporción de artículos con un autor en Francia, crecimiento del volumen en 3 años, proporción en acceso abierto, artículos retractados.</li>
@@ -1067,6 +1071,8 @@ const nsp = t => String(t).replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u202f").replace(
 /* ---------------- libellés ---------------- */
 const FOR = {"3501":"Comptabilité, audit","3502":"Banque, finance, investissement","3503":"Systèmes d'information de gestion","3504":"Services commerciaux","3505":"RH et relations sociales","3506":"Marketing","3507":"Stratégie, management, comportement organisationnel","3508":"Tourisme","3509":"Transport, logistique, supply chain","3599":"Autres (commerce, management)","3801":"Économie appliquée","3802":"Économétrie","3803":"Théorie économique","3899":"Autres (économie)"};
 const RANKS = { fn:["1*","1","2","3","4"], ajg:["4*","4","3","2","1"], abdc:["A*","A","B","C"], q:["Q1","Q2","Q3","Q4"] };
+const DIAM = `<span class="diam" role="img" title="Diamant : accès ouvert sans frais pour les auteurs et les lecteurs (voir le Mode d’emploi)" aria-label="Diamant : accès ouvert sans frais pour les auteurs et les lecteurs (voir le Mode d’emploi)">💎</span>`;
+const oaLbl = v => v === "Diamant (OA sans frais)" ? DIAM : esc(v);
 const OAS = ["Abonnement / hybride","Accès ouvert (APC)","Accès ouvert (frais inconnus)","Diamant (OA sans frais)"];
 const LISTS = [["ft","FT50"],["sc","Scopus"],["doaj","DOAJ"],["fr","Francophone FNEGE"]];
 const PTS = { fn:{"1*":5,"1":4,"2":3,"3":2,"4":1}, ajg:{"4*":5,"4":4,"3":3,"2":2,"1":1}, abdc:{"A*":4,"A":3,"B":2,"C":1} };
@@ -1088,7 +1094,7 @@ function badges(j){
   for (const x of (j.extra||[])) out.push(`<span class="b acc">${esc(x[0])} ${esc(x[1])}</span>`);
   if (j.q) out.push(`<span class="b ${j.q==="Q1"?"good":""}">Scopus ${esc(j.q)}</span>`);
   else if (j.sc) out.push(`<span class="b">Scopus</span>`);
-  if (j.oa) out.push(`<span class="b ${j.oa.startsWith("Diamant")?"good":j.oa.startsWith("Accès")?"warn":""}">${esc(j.oa)}${j.apc?` · ${nf(j.apc)} $`:""}</span>`);
+  if (j.oa) out.push(`<span class="b ${j.oa.startsWith("Diamant")?"good":j.oa.startsWith("Accès")?"warn":""}">${oaLbl(j.oa)}${j.apc?` · ${nf(j.apc)} $`:""}</span>`);
   if (j.fee===0) out.push(`<span class="b good">Soumission gratuite</span>`);
   else if (j.fee) out.push(`<span class="b warn">Soumission ${nf(j.fee)} $</span>`);
   const t1 = d1Of(j); if (t1 != null) out.push(`<span class="b">1re décision ~${esc(t1)} j</span>`);
@@ -1116,7 +1122,7 @@ function buildFilters(){
   $(`[data-f="lists"]`).innerHTML = LISTS.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-k="lists" data-v="${k}">${l}</button>`).join("");
   $("#nofeenote").textContent = nofeeNote();
   $(`[data-f="fee"]`).innerHTML = FEEF.map(([k,l])=>`<button type="button" class="chip" aria-pressed="false" data-k="fee" data-v="${k}">${l}</button>`).join("");
-  $(`[data-f="oa"]`).innerHTML = OAS.map(v=>`<button type="button" class="chip" aria-pressed="false" data-k="oa" data-v="${v}">${v}</button>`).join("");
+  $(`[data-f="oa"]`).innerHTML = OAS.map(v=>`<button type="button" class="chip" aria-pressed="false" data-k="oa" data-v="${v}">${oaLbl(v)}</button>`).join("");
   const dom = [...new Set(J.map(j=>j.fnd).filter(Boolean))].sort(), fld = [...new Set(J.map(j=>j.ajgf).filter(Boolean))].sort();
   $("#fnd").insertAdjacentHTML("beforeend", dom.map(d=>`<option value="${esc(d)}">${esc(d)}</option>`).join(""));
   $("#ajgf").insertAdjacentHTML("beforeend", fld.map(d=>`<option value="${esc(d)}">${esc(d)}</option>`).join(""));
@@ -1357,7 +1363,7 @@ function openCard(i){
       ${kv("FT50", j.ft ? "Oui (liste 2026)" : j.ftx ? "Retiré en avril 2026" : "")}
       ${kv("Scopus (SCImago)", j.sc ? `Oui${j.q?` · ${esc(j.q)}`:""}${j.sjr!=null?` · SJR <span class="num">${nf(j.sjr)}</span>`:""}${j.sjry?` (${esc(j.sjry)})`:""}` : "Non trouvé")}`)}
     ${sec("Accès et coûts", `
-      ${kv("Accès et frais", j.oa ? esc(j.oa) + (j.apc?` · APC ${nf(j.apc)} $`:"") + (j.doaj?" · DOAJ":"") : "", j.av ? esc("Recoupé : " + j.av) : "")}
+      ${kv("Accès et frais", j.oa ? oaLbl(j.oa) + (j.apc?` · APC ${nf(j.apc)} $`:"") + (j.doaj?" · DOAJ":"") : "", j.av ? esc("Recoupé : " + j.av) : "")}
       ${kv("Frais de soumission", fs === "unknown" ? (g.frais_soumission === "aucun mentionné" ? "Aucun mentionné sur la page de la revue (à confirmer)" : "Inconnus (voir les instructions aux auteurs)") : (j.fee === 0 ? "Aucun" : j.fee ? `${nf(j.fee)} $` : esc(nsp(g.frais_soumission||""))) + (j.feeg ? " (guide aux auteurs)" : ""))}
       ${kv("Articles en accès ouvert", j.oap!=null ? pct(j.oap) : "")}`)}
     ${sec("Activité et influence", `
@@ -1787,7 +1793,7 @@ const lowBadge = (r, k) => k < 10 && r.rel < LOW_REL ? ` <span class="b low">per
 function renderMatch(){
   const { res, arts } = LAST, maxP = Math.max(...J.map(j=>j._p), 1);
   const top5 = res.slice(0,5).map(r => { const j = J[r.i];
-    return `<tr><td>${esc(j.t)}${r.fragile ? ` <span class="b warn">fragile</span>` : ""}${lowBadge(r, 0)}</td><td><b>${pc(r.score)}</b></td><td>${pc(r.rel)}</td><td>${pc(J[r.i]._p/maxP)}</td><td>${cell(j.fn)}</td><td>${cell(j.ajg)}</td><td>${cell(j.abdc)}</td><td>${cell(j.q)}</td><td>${j.oa==="Accès ouvert (APC)" && j.apc ? `APC ${Number(j.apc).toLocaleString("fr-FR")} $` : cell(j.oa)}</td></tr>`; }).join("");
+    return `<tr><td>${esc(j.t)}${r.fragile ? ` <span class="b warn">fragile</span>` : ""}${lowBadge(r, 0)}</td><td><b>${pc(r.score)}</b></td><td>${pc(r.rel)}</td><td>${pc(J[r.i]._p/maxP)}</td><td>${cell(j.fn)}</td><td>${cell(j.ajg)}</td><td>${cell(j.abdc)}</td><td>${cell(j.q)}</td><td>${j.oa==="Accès ouvert (APC)" && j.apc ? `APC ${Number(j.apc).toLocaleString("fr-FR")} $` : j.oa==="Diamant (OA sans frais)" && typeof DIAM !== "undefined" ? DIAM : cell(j.oa)}</td></tr>`; }).join("");
   const jr = res.slice(0,25).map((r,k) => {
     const j = J[r.i];
     const extra = `<div style="display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap"><b>#${k+1}</b><span class="meter" title="Score global"><i style="width:${pc(r.score)}%"></i></span><span class="note">score global ${pc(r.score)}/100</span><span class="note">· pertinence ${pc(r.rel)}/100</span>${lowBadge(r, k)}${r.shared.length?`<span class="note">· termes communs : ${esc(r.shared.join(", "))}</span>`:""}</div>

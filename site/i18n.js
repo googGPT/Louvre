@@ -473,6 +473,8 @@ Object.assign(I18N_DICT, {
 "Relevé le":["Checked on","Consultado el"],
 "Frais après acceptation : non vérifiés":["Fees after acceptance: not checked","Tasas tras la aceptación: no verificadas"],
 "La page de la revue indique qu'il n'y a ni frais de soumission ni frais de publication obligatoires.":["The journal's page states that there is no submission fee and no mandatory publication fee.","La página de la revista indica que no hay tasa de envío ni tasa de publicación obligatoria."],
+"Diamant : accès ouvert sans frais pour les auteurs et les lecteurs (voir le Mode d’emploi)":["Diamond: open access with no fees for authors or readers (see the User guide)","Diamante: acceso abierto sin tasas para autores ni lectores (ver la Guía de uso)"],
+"💎 Accès ouvert sans frais":["💎 Fee-free open access","💎 Acceso abierto sin tasas"],
 "Frais seulement après acceptation (rien à la soumission)":["Fees only after acceptance (nothing at submission)","Tasas solo después de la aceptación (nada en el envío)"],
 "Aucun frais obligatoire connu (ni avant ni après acceptation)":["No known mandatory fee (neither before nor after acceptance)","Ninguna tasa obligatoria conocida (ni antes ni después de la aceptación)"],
 "aucun frais obligatoire connu":["no known mandatory fee","ninguna tasa obligatoria conocida"],
