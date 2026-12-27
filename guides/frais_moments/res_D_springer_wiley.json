@@ -460,12 +460,13 @@
 "source": "https://onlinelibrary.wiley.com/page/journal/19113846/homepage/forauthors.html",
 "lu_le": "2026-12-27",
 "statut": "lu",
-"soumission": null,
+"soumission": "700 CAD non-membres ; 300 CAD membres CAAA",
 "apres_acceptation_obligatoire": null,
 "optionnels": null,
 "apc_obligatoire": null,
 "aucun_frais_obligatoire": null,
-"citation": null
+"citation": "['Non Member (CA $700) | Member (CA $300)']",
+"note": "Montant repris du relevé précédent : https://caaa.ca/journals-and-research/contemporary-accounting-research-car"
 },
 {
 "i": 459,
@@ -778,12 +779,13 @@
 "source": "https://onlinelibrary.wiley.com/page/journal/1468036X/homepage/forauthors.html",
 "lu_le": "2026-12-27",
 "statut": "lu",
-"soumission": null,
+"soumission": "500 USD abonnés ; 600 USD non-abonnés (PDF non daté)",
 "apres_acceptation_obligatoire": null,
 "optionnels": null,
 "apc_obligatoire": null,
 "aucun_frais_obligatoire": null,
-"citation": null
+"citation": "['Each paper must be accompanied by a submission fee of $500', 'The $600 fee includes a one-year complimentary European Financial Management Association membership.']",
+"note": "Montant repris du relevé précédent : https://efmaefm.org/0EFMJOURNAL/submissions/EFM%20Author%20Guidlines.pdf"
 },
 {
 "i": 695,
@@ -1942,12 +1944,13 @@
 "source": "https://onlinelibrary.wiley.com/page/journal/15384616/homepage/forauthors.html",
 "lu_le": "2026-12-27",
 "statut": "lu",
-"soumission": null,
+"soumission": "150 USD abonnés ; 200 USD non-abonnés",
 "apres_acceptation_obligatoire": null,
 "optionnels": null,
 "apc_obligatoire": null,
 "aucun_frais_obligatoire": null,
-"citation": null
+"citation": "['The current submission fees are $150 for subscribers and $200 for non-subscribers.']",
+"note": "Montant repris du relevé précédent : https://economics.osu.edu/about-us/journal-money-credit-banking/submission-instructions"
 },
 {
 "i": 1648,
@@ -2906,12 +2909,13 @@
 "source": "https://onlinelibrary.wiley.com/page/journal/14679442/homepage/forauthors.html",
 "lu_le": "2026-12-27",
 "statut": "lu",
-"soumission": null,
+"soumission": "135 USD non remboursables",
 "apres_acceptation_obligatoire": null,
 "optionnels": null,
 "apc_obligatoire": null,
 "aucun_frais_obligatoire": null,
-"citation": null
+"citation": "['non-refundable submission fee of USD 135, payable by credit card during the submission process.']",
+"note": "Montant repris du relevé précédent : https://sje.scholasticahq.com/for-authors"
 },
 {
 "i": 2281,
@@ -3244,12 +3248,13 @@
 "source": "https://onlinelibrary.wiley.com/page/journal/15406261/homepage/forauthors.html",
 "lu_le": "2026-12-27",
 "statut": "lu",
-"soumission": null,
+"soumission": "400/525 USD (membres/non-membres, pays à haut revenu) ; 100/150 (revenu intermédiaire) ; 0 (faible revenu)",
 "apres_acceptation_obligatoire": null,
 "optionnels": null,
 "apc_obligatoire": null,
 "aucun_frais_obligatoire": null,
-"citation": null
+"citation": "['High-Income Economies – AFA Members: $400, Non-Members: $525', 'Middle-Income Economies – AFA Members: $100, Non-Members: $150']",
+"note": "Montant repris du relevé précédent : https://afajof.org/wp-content/uploads/JF_Submission_Guidelines.pdf"
 },
 {
 "i": 2499,

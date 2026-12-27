@@ -87,7 +87,7 @@ for k, r in sorted(releves.items(), key=lambda x: int(x[0])):
     eg = etat_guide(fs)
     if ms is None or eg == "silent": continue               # rien à comparer
     pb = None
-    if eg == "free" and ms != "aucun": pb = "fiche : aucun frais ; relevé : frais à la soumission"
+    if eg == "free" and not str(ms).startswith("aucun"): pb = "fiche : aucun frais ; relevé : frais à la soumission"
     elif eg == "paid" and ms == "aucun": pb = "fiche : frais à la soumission ; relevé : aucun"
     elif eg == "paid":
         a, b = nombres(fs), nombres(ms)

@@ -1,14 +1,14 @@
 {
  "note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
- "n": 4,
+ "n": 5,
  "contradictions": [
   {
-   "id": 676,
-   "journal": "EURO Journal on Transportation and Logistics",
-   "probleme": "fiche : aucun frais ; relevé : frais à la soumission",
-   "frais_soumission": "aucun (non mentionné dans le guide ; Elsevier indique toujours les frais de soumission dans le guide de la revue)",
-   "frais_moments_soumission": "aucun (non mentionné dans le guide ; Elsevier indique toujours les frais de soumission dans le guide de la revue)",
-   "source": "https://www.sciencedirect.com/journal/euro-journal-on-transportation-and-logistics/publish/guide-for-authors",
+   "id": 458,
+   "journal": "Contemporary Accounting Research",
+   "probleme": "montants différents",
+   "frais_soumission": "250 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "700 CAD non-membres ; 300 CAD membres CAAA",
+   "source": "https://onlinelibrary.wiley.com/page/journal/19113846/homepage/forauthors.html",
    "lu_le": "2026-12-27"
   },
   {
@@ -28,6 +28,15 @@
    "frais_moments_soumission": "aucun",
    "source": "https://pubsonline.informs.org/page/ited/submission-guidelines",
    "lu_le": "2026-12-26"
+  },
+  {
+   "id": 2277,
+   "journal": "Scandinavian Journal of Economics",
+   "probleme": "montants différents",
+   "frais_soumission": "100 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "135 USD non remboursables",
+   "source": "https://onlinelibrary.wiley.com/page/journal/14679442/homepage/forauthors.html",
+   "lu_le": "2026-12-27"
   },
   {
    "id": 2970,
