@@ -1,6 +1,6 @@
 {
  "note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
- "n": 5,
+ "n": 7,
  "contradictions": [
   {
    "id": 458,
@@ -10,6 +10,24 @@
    "frais_moments_soumission": "700 CAD non-membres ; 300 CAD membres CAAA",
    "source": "https://caaa.ca/journals-and-research/contemporary-accounting-research-car",
    "lu_le": "2026-12-26"
+  },
+  {
+   "id": 628,
+   "journal": "Energy Economics",
+   "probleme": "montants différents",
+   "frais_soumission": "100 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "Full-time students are offered a reduced submission fee (USD 50).",
+   "source": "https://www.sciencedirect.com/journal/energy-economics/publish/guide-for-authors",
+   "lu_le": "2026-12-27"
+  },
+  {
+   "id": 708,
+   "journal": "European Journal of Political Economy",
+   "probleme": "montants différents",
+   "frais_soumission": "60 USD (montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
+   "frais_moments_soumission": "Authors from Group A are eligible for a submission fee waiver through research4Life.",
+   "source": "https://www.sciencedirect.com/journal/european-journal-of-political-economy/publish/guide-for-authors",
+   "lu_le": "2026-12-27"
   },
   {
    "id": 921,
