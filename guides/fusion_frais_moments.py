@@ -99,11 +99,27 @@ for k, r in sorted(releves.items(), key=lambda x: int(x[0])):
         if a and b and not (a & b): pb = "montants différents"
     if pb: contra.append({"id": int(k), "journal": r.get("journal"), "probleme": pb, "frais_soumission": fs,
                           "frais_moments_soumission": ms, "source": fm["source"], "lu_le": fm["lu_le"]})
+    elif eg == "paid" and nombres(ms) and str(fs).startswith("oui"):
+        # la fiche disait « payant, montant à vérifier » : la page de l'éditeur donne maintenant le montant
+        g["frais_soumission"] = f"{ms} (page des consignes de l'éditeur, lue le {fm['lu_le']})"
     elif eg == "paid" and nombres(ms) and "la page des consignes ne le précise pas" in fs:
         # montant concordant et désormais lu sur la page de l'éditeur : on met à jour la mention de source
         g["frais_soumission"] = fs.replace("(montant de la source citée sous la fiche ; la page des consignes ne le précise pas)",
                                            f"(confirmé par la page des consignes de l'éditeur, lue le {fm['lu_le']})")
 
+# Montant affiché sur les cartes (journaux.json, champ fee en $) aligné sur les corrections validées
+if os.path.exists(_PC):
+    _JD = json.load(open(PJ, encoding="utf-8")); _JI = {str(j["i"]): j for j in _JD["J"]}
+    for _k, _v in json.load(open(_PC, encoding="utf-8"))["corrections"].items():
+        j = _JI.get(_k)
+        if not j: continue
+        _m = re.match(r"(\d+) USD", _v)
+        if _m: j["fee"] = int(_m.group(1))
+        else: j["fee"] = None                     # montant dans une autre monnaie : affiché seulement dans la fiche
+        j["feeg"] = 1; j["fees"] = "officiel"
+        _fm = G.get(_k, {}).get("frais_moments") or {}
+        if _fm.get("source"): j["feeu"] = _fm["source"]
+    json.dump(_JD, open(PJ, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(G, open(PG, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump({"note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
            "n": len(contra), "contradictions": contra}, open(OUT_C, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
