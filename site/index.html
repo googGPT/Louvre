@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-csbP9GkHAsk85eeSlWqCg5cS/V3IqC56rXq/hsfBPQA=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Ck+ihnaK3ISZTylcIT+DK5Ld4lRC/rsCCJyaiCsPa60=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -1306,6 +1306,16 @@ function fraisMomentsHTML(g){
     ${cit ? `<p class="note" style="margin:0">${cit}</p>` : ""}
     <p class="note" style="margin:0">${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a> · ` : ""}<span>Relevé le</span> <span>${esc(fm.lu_le || "")}</span></p></div>`;
 }
+/* Chiffres du Wiley Journal Finder (délai jusqu'à la 1re décision, taux d'acceptation, APC), attribués à Wiley avec date et lien. */
+function wileyJF(g){
+  const w = g && g.wiley_jf; if (!w || !(w.delai || w.acc || w.apc)) return "";
+  const it = [w.delai && w.delai !== "N/A" ? `<span>1re décision :</span> <b>${esc(w.delai.replace(/days?/, "j"))}</b>` : "",
+              w.acc && w.acc !== "N/A" ? `<span>Taux d'acceptation :</span> <b>${esc(w.acc)}</b>` : "",
+              w.apc && w.apc !== "N/A" ? `<span>APC :</span> <b>${esc(w.apc)}</b>` : ""].filter(Boolean).join(" · ");
+  if (!it) return "";
+  return `<div class="sec"><h3>Selon Wiley</h3><p style="margin:0">${it}</p>
+    <p class="note" style="margin:0"><span>Source :</span> ${w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>` : "Wiley Journal Finder"} · <span>Relevé le</span> <span>${esc(w.releve_le || "")}</span></p></div>`;
+}
 function guideHTML(i){
   const g = GUIDES[i]; if (!g) return "";
   const jj = J[i] || {}, dj = g.delais_jours || {}, DK = {d1:"premiere_decision_j", d2:"decision_apres_revue_j", d3:"acceptation_j", d4:"publication_en_ligne_j"};
@@ -1335,6 +1345,7 @@ function guideHTML(i){
     <p class="note" style="margin:0">Faits relevés automatiquement sur la page officielle le ${esc(g.verifie_le||"")}. Une case absente veut dire « non trouvé », pas « non exigé ». Vérifiez toujours sur le guide officiel.</p>
     ${warn.length?`<div class="warn-box"><b>À vérifier</b><ul style="margin:4px 0 0;padding-left:18px">${warn.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
     ${groups}
+    ${wileyJF(g)}
     ${real && !hasSel?`<p class="cover" style="margin:0">Cette revue ne publie pas ses délais ni son taux d'acceptation sur sa page. Ces chiffres sont connus pour ${COVER.taux} revues seulement, presque toutes chez Taylor &amp; Francis.</p>`:""}
     ${g.page && PAGES_N.get(g.page) >= 4?`<p class="cover" style="margin:0">Ces consignes viennent d'une page commune à ${PAGES_N.get(g.page)} revues du même éditeur, pas d'une page propre à cette revue.</p>`:""}
     ${anyTpl?`<p class="note" style="margin:0">Cadre en pointillés : règle identique pour presque toutes les revues de cet éditeur dans l'atlas. Elle vient du modèle de l'éditeur ; la revue peut ajouter ses propres exigences.</p>`:""}

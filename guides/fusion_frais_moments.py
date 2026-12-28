@@ -120,6 +120,14 @@ if os.path.exists(_PC):
         _fm = G.get(_k, {}).get("frais_moments") or {}
         if _fm.get("source"): j["feeu"] = _fm["source"]
     json.dump(_JD, open(PJ, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# Délais, taux d'acceptation et APC du Wiley Journal Finder (ne complète que les cases vides)
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import wiley_journal_finder as _wjf
+    _b = _wjf.appliquer(G, json.load(open(PJ, encoding="utf-8"))["J"])
+    if _b: print("Wiley Journal Finder :", _b)
+except Exception as _e:
+    print("Wiley Journal Finder non appliqué :", _e)
 json.dump(G, open(PG, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump({"note": "Contradictions signalées, non appliquées : frais_soumission (fiche) contre frais_moments.soumission (relevé par moment de paiement).",
            "n": len(contra), "contradictions": contra}, open(OUT_C, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
