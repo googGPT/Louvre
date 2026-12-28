@@ -10,6 +10,7 @@ import json, os, re, unicodedata
 
 D = os.path.dirname(os.path.abspath(__file__))
 PW = os.path.join(D, "wiley_journal_finder.json")
+PD = os.path.join(D, "wiley_journal_finder_details.json")   # fiches détaillées : rédaction, classement CAS, vues, liens
 
 
 def norm(t):
@@ -29,7 +30,8 @@ def appliquer(G, J):
         if m:
             par_issn[m.group(1).replace("-", "").upper()] = r
         par_titre[norm(r.get("titre"))] = r
-    bilan = {"apparies": 0, "delai": 0, "taux": 0}
+    DET = json.load(open(PD, encoding="utf-8")) if os.path.exists(PD) else {}
+    bilan = {"apparies": 0, "delai": 0, "taux": 0, "details": 0}
     for j in J:
         r = None
         for s in j.get("is") or []:
@@ -53,6 +55,9 @@ def appliquer(G, J):
             g["taux_acceptation"] = f"{mt.group(1)}%"; ajout.append("taux d'acceptation"); bilan["taux"] += 1
         g["wiley_jf"] = {k: r.get(k) for k in ("delai", "acc", "apc", "url")}
         g["wiley_jf"]["releve_le"] = date
+        det = DET.get(r.get("url", "").rsplit("/", 1)[-1])
+        if det:
+            g["wiley_jf"].update({k: v for k, v in det.items() if v}); bilan["details"] += 1
         if ajout:
             note = f"Chiffres complétés depuis le Wiley Journal Finder ({', '.join(ajout).replace('taux d' + chr(39) + 'acceptation', 'taux de sélection')}), relevé le {date}"
             old = g.get("delais_note")

@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Ck+ihnaK3ISZTylcIT+DK5Ld4lRC/rsCCJyaiCsPa60=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-uR3Crgg1tmGFVhn9KI5d7mQjK9SmcyxkYQTiyhsVOXI=' 'sha256-eLtv1QEVFGbjikB3n7UucB2Xunw4dj17F5ETWwVQBuM=' https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas Journaux</title>
@@ -1312,9 +1312,12 @@ function wileyJF(g){
   const it = [w.delai && w.delai !== "N/A" ? `<span>1re décision :</span> <b>${esc(w.delai.replace(/days?/, "j"))}</b>` : "",
               w.acc && w.acc !== "N/A" ? `<span>Taux d'acceptation :</span> <b>${esc(w.acc)}</b>` : "",
               w.apc && w.apc !== "N/A" ? `<span>APC :</span> <b>${esc(w.apc)}</b>` : ""].filter(Boolean).join(" · ");
-  if (!it) return "";
-  return `<div class="sec"><h3>Selon Wiley</h3><p style="margin:0">${it}</p>
-    <p class="note" style="margin:0"><span>Source :</span> ${w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>` : "Wiley Journal Finder"} · <span>Relevé le</span> <span>${esc(w.releve_le || "")}</span></p></div>`;
+  const ex = [w.redac ? `<span>Rédaction en chef :</span> ${esc(w.redac)}` : "",
+              w.cas ? `<span>Classement CAS :</span> ${esc(w.cas)}` : "",
+              w.vues ? `<span>Vues du texte intégral (2024) :</span> ${esc(w.vues.replace(/,/g, "\u202f"))}` : ""].filter(Boolean).map(x => `<p style="margin:0">${x}</p>`).join("");
+  if (!it && !ex) return "";
+  return `<div class="sec"><h3>Selon Wiley</h3>${it ? `<p style="margin:0">${it}</p>` : ""}${ex}
+    <p class="note" style="margin:0"><span>Source :</span> ${w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">Wiley Journal Finder</a>` : "Wiley Journal Finder"}${w.consignes ? ` · <a href="${esc(w.consignes)}" target="_blank" rel="noopener noreferrer">Consignes aux auteurs</a>` : ""} · <span>Relevé le</span> <span>${esc(w.releve_le || "")}</span></p></div>`;
 }
 function guideHTML(i){
   const g = GUIDES[i]; if (!g) return "";
