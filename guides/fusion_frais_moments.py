@@ -120,6 +120,14 @@ if os.path.exists(_PC):
         _fm = G.get(_k, {}).get("frais_moments") or {}
         if _fm.get("source"): j["feeu"] = _fm["source"]
     json.dump(_JD, open(PJ, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# Délais et taux d'acceptation des pages « Insights » de ScienceDirect (ne complète que les cases vides)
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import elsevier_insights as _ei
+    _b = _ei.appliquer(G)
+    if _b: print("Elsevier Insights :", _b)
+except Exception as _e:
+    print("Elsevier Insights non appliqué :", _e)
 # Délais, taux d'acceptation et APC du Wiley Journal Finder (ne complète que les cases vides)
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
