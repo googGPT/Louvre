@@ -120,6 +120,14 @@ if os.path.exists(_PC):
         _fm = G.get(_k, {}).get("frais_moments") or {}
         if _fm.get("source"): j["feeu"] = _fm["source"]
     json.dump(_JD, open(PJ, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# Délais et taux d'acceptation publiés par Sage et Emerald (ne complète que les cases vides)
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import metriques_editeurs as _me
+    _b = _me.appliquer(G)
+    if _b: print("Sage / Emerald :", _b)
+except Exception as _e:
+    print("Sage / Emerald non appliqué :", _e)
 # Délais et taux d'acceptation des pages « Insights » de ScienceDirect (ne complète que les cases vides)
 try:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
