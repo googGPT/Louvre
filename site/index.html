@@ -652,13 +652,13 @@ html{scroll-padding-top:calc(var(--hdrh, 0px) + 12px)}
       <div class="fgroup"><label for="ct">Titre de mon article</label><input type="text" id="ct" placeholder="Titre de votre article (en anglais)"></div>
       <div class="fgroup"><label for="ca">Résumé</label><textarea id="ca" placeholder="Collez le résumé de votre article (en anglais)"></textarea></div>
       <div class="fgroup"><label for="ck">Mots-clés</label><input type="text" id="ck" placeholder="mot-clé 1; mot-clé 2; …"></div>
+      <div class="fgroup"><span>Ma discipline (recommandé)</span><div class="chips" data-c="disc"></div><p class="note">Choisir sa discipline améliore nettement les propositions. Aucune sélection : toutes les disciplines.</p></div>
       <div class="fgroup"><label for="cm">Méthode (facultatif)</label><input type="text" id="cm" placeholder="ex. large language models; text analysis; difference-in-differences"><p class="note">Ces mots comptent 4 fois moins : ils décrivent votre méthode, pas votre sujet.</p></div>
       <button type="button" class="btn" id="go">Trouver les journaux</button>
       <button class="btn ghost" id="demo" type="button">Essayer avec un exemple</button>
       <p class="note" style="margin:0">Le texte est analysé dans votre navigateur ; il n'est ni enregistré ni envoyé, sauf si vous cliquez sur « Affiner avec Claude ».</p>
       <div class="fgroup"><label for="cw">Poids du prestige dans le score : <b id="cwv">30 %</b></label><input type="range" id="cw" min="0" max="80" value="30"></div>
       <details class="opts" id="copts"><summary>Filtres et contraintes (facultatif)</summary><div class="in">
-      <div class="fgroup"><span>Disciplines</span><div class="chips" data-c="disc"></div><p class="note">Aucune sélection : toutes les disciplines.</p></div>
       <div class="fgroup"><span>Garder seulement</span><div class="chips" data-c="keep"></div></div>
       <div class="fgroup"><label for="capc">APC maximum (USD)</label><input type="number" id="capc" min="0" step="500" placeholder="sans limite" aria-describedby="capcnote"><small class="note" id="capcnote">Les revues en accès ouvert dont l'APC est inconnu sont écartées.</small></div>
       <div class="fgroup"><span>Contraintes de soumission (consignes des revues)</span>
