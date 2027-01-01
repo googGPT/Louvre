@@ -1,0 +1,206 @@
+[
+{
+"id": "287",
+"titre": "Behavioral Research in Accounting",
+"editeur": "American Accounting Association",
+"page": "https://aaahq.org/Research/Journals/Behavioral-Research-in-Accounting",
+"frais_soumission": "100 USD (tarif membre AAA)"
+},
+{
+"id": "1182",
+"titre": "International Studies Quarterly",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/isq/pages/General_Instructions",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4320 USD"
+},
+{
+"id": "1323",
+"titre": "Journal of Communication",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/joc/pages/General_Instructions",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4235 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "3115",
+"titre": "Policing: A journal of policy and practice",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/policing/pages/author-guidelines",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4533 USD"
+},
+{
+"id": "1806",
+"titre": "Journal of the Royal Statistical Society, Series A (Statistics in Society)",
+"editeur": "Royal Statistical Society",
+"page": "https://academic.oup.com/jrsssa/pages/general-instructions",
+"evaluation": "simple anonyme",
+"apc": "2621 GBP"
+},
+{
+"id": "122",
+"titre": "American Law and Economics Review",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/aler",
+"apc": "4029 USD"
+},
+{
+"id": "2146",
+"titre": "Public Opinion Quarterly",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/poq/pages/general_instructions",
+"mots_max": 6500,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3969 USD"
+},
+{
+"id": "2537",
+"titre": "The World Bank Economic Review",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/wber/pages/Author_Guidelines",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3986 USD"
+},
+{
+"id": "1613",
+"titre": "Journal of Management in Engineering",
+"editeur": "American Society of Civil Engineers",
+"page": "https://ascelibrary.com/submit/lmeeaz",
+"evaluation": "simple anonyme",
+"apc": "2500 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "3153",
+"titre": "Environmental Economics",
+"editeur": "Business Perspectives",
+"page": "https://businessperspectives.org/index.php/journals/environmental-economics",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "1395 EUR",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "3056",
+"titre": "Psihologija",
+"editeur": "Drustvo Psihologa Srbije",
+"page": "https://dps.org.rs/wp-content/uploads/2025/11/Instructions-for-authors.pdf",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "aucun (indiqué par la revue)",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1119",
+"titre": "International Journal of Sport Finance",
+"editeur": "Sage Publications",
+"page": "https://fitpublishing.com/journals/ijsf/international-journal-sport-finance-submission-guidelines",
+"evaluation": "double anonyme",
+"apc": "3640 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2830",
+"titre": "Hacienda Pública Española / Review of Public Economics",
+"editeur": "Instituto de Estudios Fiscales",
+"page": "https://hpe-rpe.org"
+},
+{
+"id": "2866",
+"titre": "Iranian Journal of Management Studies",
+"editeur": "University of Tehran",
+"page": "https://ijms.ut.ac.ir/journal/authors.note",
+"mots_max": 9000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "aucun (indiqué par la revue)",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1145",
+"titre": "International Journal of Transport Economics",
+"editeur": "Fabrizio Serra Editore",
+"page": "https://ijte.scholasticahq.com/for-authors",
+"evaluation": "double anonyme"
+},
+{
+"id": "134",
+"titre": "Annals of Applied Probability",
+"editeur": "Institute of Mathematical Statistics",
+"page": "http://imstat.org/aap/"
+},
+{
+"id": "2958",
+"titre": "International Journal of Innovation and Learning",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2916",
+"titre": "International Journal of Indian Culture and Business Management",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2717",
+"titre": "International Journal of Management and Enterprise Development",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2723",
+"titre": "International Journal of Technology Intelligence and Planning",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "796",
+"titre": "Global Business and Economics Review",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "1123",
+"titre": "International Journal of Sports Management and Marketing",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2709",
+"titre": "International Journal of Entrepreneurship and Innovation Management",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2715",
+"titre": "International Journal of Integrated Supply Management",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "823",
+"titre": "Harvard Journal of Law and Technology",
+"editeur": "The MIT Press",
+"page": "http://jolt.law.harvard.edu/"
+}
+]

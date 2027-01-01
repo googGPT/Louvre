@@ -1,0 +1,400 @@
+[
+{
+"id": "2176",
+"titre": "RAND Journal of Economics",
+"editeur": "Wiley",
+"issn": [
+"0741-6261",
+"1756-2171"
+],
+"site": "https://onlinelibrary.wiley.com/journal/17562171",
+"appels_connus": []
+},
+{
+"id": "2581",
+"titre": "Transportation Research Part B: Methodological",
+"editeur": "Elsevier BV",
+"issn": [
+"0191-2615",
+"1879-2367"
+],
+"site": "https://www.sciencedirect.com/journal/transportation-research-part-b-methodological",
+"appels_connus": []
+},
+{
+"id": "1342",
+"titre": "Journal of Consumer Research",
+"editeur": "Oxford University Press",
+"issn": [
+"0093-5301",
+"1537-5277"
+],
+"site": "http://www.ejcr.org/",
+"appels_connus": []
+},
+{
+"id": "1584",
+"titre": "Journal of Knowledge Management",
+"editeur": "Emerald Publishing Limited",
+"issn": [
+"1367-3270",
+"1758-7484"
+],
+"site": "https://www.emerald.com/insight/publication/issn/1367-3270",
+"appels_connus": []
+},
+{
+"id": "1699",
+"titre": "Journal of Public Policy and Marketing",
+"editeur": "SAGE Publishing",
+"issn": [
+"0743-9156",
+"1547-7207"
+],
+"site": "https://journals.sagepub.com/home/ppoa",
+"appels_connus": [
+"Advancing Wiser Consumption and Innovation: Consumer Wisdom, Wiser Innovation, and Public Policy for Flourishing"
+]
+},
+{
+"id": "861",
+"titre": "Human Resource Management Journal (UK)",
+"editeur": "Wiley",
+"issn": [
+"0954-5395",
+"1748-8583"
+],
+"site": "https://onlinelibrary.wiley.com/journal/17488583",
+"appels_connus": []
+},
+{
+"id": "2050",
+"titre": "Organizational Research Methods",
+"editeur": "SAGE Publishing",
+"issn": [
+"1094-4281",
+"1552-7425"
+],
+"site": "https://journals.sagepub.com/home/orm",
+"appels_connus": []
+},
+{
+"id": "1901",
+"titre": "Long Range Planning",
+"editeur": "Elsevier BV",
+"issn": [
+"0024-6301",
+"1873-1872"
+],
+"site": "https://www.sciencedirect.com/journal/long-range-planning",
+"appels_connus": []
+},
+{
+"id": "2635",
+"titre": "World Development",
+"editeur": "Elsevier BV",
+"issn": [
+"0305-750X",
+"1873-5991"
+],
+"site": "https://www.sciencedirect.com/journal/world-development",
+"appels_connus": []
+},
+{
+"id": "311",
+"titre": "British Journal of Industrial Relations",
+"editeur": "Wiley",
+"issn": [
+"0007-1080",
+"1467-8543"
+],
+"site": "https://onlinelibrary.wiley.com/journal/14678543",
+"appels_connus": []
+},
+{
+"id": "652",
+"titre": "Environment and Planning D: society and space",
+"editeur": "SAGE Publishing",
+"issn": [
+"0263-7758",
+"1472-3433"
+],
+"site": "https://us.sagepub.com/en-us/nam/environment-and-planning-d-society-and-space/journal202439",
+"appels_connus": []
+},
+{
+"id": "1617",
+"titre": "Journal of Management Studies",
+"editeur": "Wiley",
+"issn": [
+"0022-2380",
+"1467-6486"
+],
+"site": "https://onlinelibrary.wiley.com/journal/14676486",
+"appels_connus": [
+"Board Dynamics in Complex Times",
+"Organizational Practices for Equality, Diversity, and Inclusion in Institutionally Contested Times",
+"Organizing Truth in an Age of Polarization and Artificial Intelligence",
+"Corporate Transactions in the Age of AI: Digital Infrastructures, Strategic Processes, and Market Dynamics"
+]
+},
+{
+"id": "3133",
+"titre": "Journal of Politics",
+"editeur": "University of Chicago Press",
+"issn": [
+"0022-3816",
+"1468-2508"
+],
+"site": "http://www.thejournalofpolitics.org/",
+"appels_connus": []
+},
+{
+"id": "1227",
+"titre": "Journal of Accounting Research",
+"editeur": "Wiley",
+"issn": [
+"0021-8456",
+"1475-679X"
+],
+"site": "https://onlinelibrary.wiley.com/journal/1475679X",
+"appels_connus": []
+},
+{
+"id": "747",
+"titre": "Finance and Stochastics",
+"editeur": "Springer Science+Business Media",
+"issn": [
+"0949-2984",
+"1432-1122"
+],
+"site": "https://www.springer.com/journal/780",
+"appels_connus": []
+},
+{
+"id": "2120",
+"titre": "Production and Operations Management",
+"editeur": "SAGE Publishing",
+"issn": [
+"1059-1478",
+"1937-5956"
+],
+"site": "https://onlinelibrary.wiley.com/journal/19375956",
+"appels_connus": []
+},
+{
+"id": "943",
+"titre": "International Business Review",
+"editeur": "Elsevier BV",
+"issn": [
+"0969-5931",
+"1873-6149"
+],
+"site": "https://www.sciencedirect.com/journal/international-business-review",
+"appels_connus": []
+},
+{
+"id": "1947",
+"titre": "Marketing Letters",
+"editeur": "Springer Science+Business Media",
+"issn": [
+"0923-0645",
+"1573-059X"
+],
+"site": "https://link.springer.com/journal/11002",
+"appels_connus": []
+},
+{
+"id": "1567",
+"titre": "Journal of International Management",
+"editeur": "Elsevier BV",
+"issn": [
+"1075-4253",
+"1873-0620"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-international-management",
+"appels_connus": []
+},
+{
+"id": "3134",
+"titre": "Risk Analysis",
+"editeur": "Wiley",
+"issn": [
+"0272-4332",
+"1539-6924"
+],
+"site": "https://onlinelibrary.wiley.com/journal/15396924",
+"appels_connus": [
+"Risk Communication, Uncertainty, and Decision-Making in Flood Risk Management"
+]
+},
+{
+"id": "2033",
+"titre": "Operations Research",
+"editeur": "Institute for Operations Research and the Management Sciences",
+"issn": [
+"0030-364X",
+"1526-5463"
+],
+"site": "https://or.journal.informs.org/",
+"appels_connus": []
+},
+{
+"id": "1696",
+"titre": "Journal of Public Economics",
+"editeur": "Elsevier BV",
+"issn": [
+"0047-2727",
+"1879-2316"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-public-economics",
+"appels_connus": []
+},
+{
+"id": "1384",
+"titre": "Journal of Economic Dynamics and Control",
+"editeur": "Elsevier BV",
+"issn": [
+"0165-1889",
+"1879-1743"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-economic-dynamics-and-control",
+"appels_connus": []
+},
+{
+"id": "3029",
+"titre": "Nature Human Behaviour",
+"editeur": "Nature Portfolio",
+"issn": [
+"2397-3374"
+],
+"site": "https://www.nature.com/nathumbehav/",
+"appels_connus": []
+},
+{
+"id": "1797",
+"titre": "Journal of the European Economic Association",
+"editeur": "Oxford University Press",
+"issn": [
+"1542-4766",
+"1542-4774"
+],
+"site": "https://academic.oup.com/jeea",
+"appels_connus": []
+},
+{
+"id": "2221",
+"titre": "Review of Corporate Finance Studies",
+"editeur": "Oxford University Press",
+"issn": [
+"2046-9128",
+"2046-9136"
+],
+"site": "https://academic.oup.com/rcfs",
+"appels_connus": []
+},
+{
+"id": "1614",
+"titre": "Journal of Management Information Systems",
+"editeur": "Taylor & Francis",
+"issn": [
+"0742-1222",
+"1557-928X"
+],
+"site": "http://www.jmis-web.org/",
+"appels_connus": [
+"Agentic Organizations: Designing, Governing, and Managing AI Agents"
+]
+},
+{
+"id": "1438",
+"titre": "Journal of European Public Policy",
+"editeur": "Routledge",
+"issn": [
+"1350-1763",
+"1466-4429"
+],
+"site": "https://www.tandfonline.com/toc/rjpp20/current",
+"appels_connus": []
+},
+{
+"id": "1871",
+"titre": "Labour Economics",
+"editeur": "Elsevier BV",
+"issn": [
+"0927-5371",
+"1879-1034"
+],
+"site": "https://www.sciencedirect.com/journal/labour-economics",
+"appels_connus": []
+},
+{
+"id": "1271",
+"titre": "Journal of Banking & Finance",
+"editeur": "Elsevier BV",
+"issn": [
+"0378-4266",
+"1872-6372"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-banking-and-finance",
+"appels_connus": []
+},
+{
+"id": "2783",
+"titre": "Revue de l’organisation responsable",
+"editeur": "Editions ESKA",
+"issn": [
+"1951-0187",
+"2105-3022"
+],
+"site": "https://www.cairn.info/revue-de-l-organisation-responsable.htm",
+"appels_connus": []
+},
+{
+"id": "1305",
+"titre": "Journal of Business Venturing",
+"editeur": "Elsevier BV",
+"issn": [
+"0883-9026",
+"1873-2003"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-business-venturing",
+"appels_connus": []
+},
+{
+"id": "123",
+"titre": "American Political Science Review",
+"editeur": "Cambridge University Press",
+"issn": [
+"0003-0554",
+"1537-5943"
+],
+"site": "http://www.apsanet.org/apsr",
+"appels_connus": []
+},
+{
+"id": "2026",
+"titre": "Omega",
+"editeur": "Elsevier BV",
+"issn": [
+"0305-0483",
+"1873-5274"
+],
+"site": "https://www.sciencedirect.com/journal/omega",
+"appels_connus": [
+"Omega 55th-Anniversary Special Issue: Data-Driven Optimization for Smart Cit…",
+"Omega 55th Anniversary Special Issue - Data Envelopment Analysis at Fifty: From efficiency measurement to intelligent data-enabled analytics and decision making"
+]
+},
+{
+"id": "2580",
+"titre": "Transportation Research Part A: Policy and Practice",
+"editeur": "Elsevier BV",
+"issn": [
+"0965-8564",
+"1879-2375"
+],
+"site": "https://www.sciencedirect.com/journal/transportation-research-part-a-policy-and-practice",
+"appels_connus": []
+}
+]

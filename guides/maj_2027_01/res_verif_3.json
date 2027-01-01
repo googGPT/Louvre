@@ -1,0 +1,112 @@
+{
+ "1005": {
+  "etat": "bloque",
+  "note": "onlinelibrary.wiley.com : erreur client (refus), page non lue"
+ },
+ "1640": {
+  "etat": "bloque",
+  "note": "onlinelibrary.wiley.com : erreur client (refus), page non lue"
+ },
+ "1693": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "911": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "2064": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "1029": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "2446": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "2137": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "2331": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "2235": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "971": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "948": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "1856": {
+  "etat": "bloque",
+  "note": "domaine Wiley refusé deux fois dans ce lot : non tenté"
+ },
+ "2393": {
+  "etat": "bloque",
+  "note": "sms.onlinelibrary.wiley.com traité comme domaine Wiley (refusé deux fois) : non tenté"
+ },
+ "2824": {
+  "etat": "lu",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "aucun (indiqué par la revue)",
+  "mots_max": 8000,
+  "note": "lu sur https://polipapers.upv.es/index.php/EARN/Guidelines (about/submissions non récupérée) ; « approximately 8,000 words » ; type d'évaluation non indiqué"
+ },
+ "622": {
+  "etat": "lu",
+  "apc": "3690 USD",
+  "note": "lu sur /journal/181/how-to-publish-with-us (submission-guidelines : erreur serveur) ; APC 3690 USD / 2690 GBP / 2990 EUR"
+ },
+ "2469": {
+  "etat": "lu",
+  "note": "page d'accueil /journal/10713 seulement (submission-guidelines non récupérée) ; aucun des champs indiqué"
+ },
+ "3015": {
+  "etat": "lu",
+  "note": "page d'accueil /journal/186 seulement (submission-guidelines : redirection vers connexion) ; aucun des champs indiqué"
+ },
+ "1972": {
+  "etat": "bloque",
+  "note": "pages consignes non lues (submission_guidelines non récupérée, publication_policies : erreur client) ; page accepted-papers lue, sans les champs"
+ },
+ "1955": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "lu sur pubsonline.informs.org/journal/moor (submission-guidelines non récupérée) : « soft double-anonymous » depuis janvier 2026 ; APC non indiqué"
+ },
+ "2677": {
+  "etat": "lu",
+  "mots_max": 7000,
+  "note": "Research Articles 7000 mots ; APC renvoyé à une page de tarifs séparée ; évaluation non précisée"
+ },
+ "2211": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "page": "https://restitutionlawreview.co.uk/index.php/rlr/about/submissions",
+  "note": "articles 6000–10000 mots notes comprises ; libre accès, aucun frais indiqué"
+ },
+ "550": {
+  "etat": "lu",
+  "note": "normas_autores : aucun des champs indiqué"
+ },
+ "3170": {
+  "etat": "lu",
+  "page": "https://valuationstudies.liu.se/about/submissions",
+  "note": "aucun des champs indiqué ; soumissions uniquement liées à un Theme Call ouvert (depuis 2020)"
+ },
+ "155": {
+  "etat": "introuvable",
+  "note": "www.americanbar.org/groups/antitrust_law/resources/journal/ affiche un avis de panne du site ABA (28/12/2026)"
+ }
+}

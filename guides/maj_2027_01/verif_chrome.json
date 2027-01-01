@@ -1,0 +1,1266 @@
+[
+{
+"id": "287",
+"titre": "Behavioral Research in Accounting",
+"editeur": "American Accounting Association",
+"page": "https://aaahq.org/Research/Journals/Behavioral-Research-in-Accounting",
+"frais_soumission": "100 USD (tarif membre AAA)"
+},
+{
+"id": "1182",
+"titre": "International Studies Quarterly",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/isq/pages/General_Instructions",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4320 USD"
+},
+{
+"id": "1323",
+"titre": "Journal of Communication",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/joc/pages/General_Instructions",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4235 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "3115",
+"titre": "Policing: A journal of policy and practice",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/policing/pages/author-guidelines",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4533 USD"
+},
+{
+"id": "1806",
+"titre": "Journal of the Royal Statistical Society, Series A (Statistics in Society)",
+"editeur": "Royal Statistical Society",
+"page": "https://academic.oup.com/jrsssa/pages/general-instructions",
+"evaluation": "simple anonyme",
+"apc": "2621 GBP"
+},
+{
+"id": "122",
+"titre": "American Law and Economics Review",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/aler",
+"apc": "4029 USD"
+},
+{
+"id": "2146",
+"titre": "Public Opinion Quarterly",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/poq/pages/general_instructions",
+"mots_max": 6500,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3969 USD"
+},
+{
+"id": "2537",
+"titre": "The World Bank Economic Review",
+"editeur": "Oxford University Press",
+"page": "https://academic.oup.com/wber/pages/Author_Guidelines",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3986 USD"
+},
+{
+"id": "1613",
+"titre": "Journal of Management in Engineering",
+"editeur": "American Society of Civil Engineers",
+"page": "https://ascelibrary.com/submit/lmeeaz",
+"evaluation": "simple anonyme",
+"apc": "2500 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "3153",
+"titre": "Environmental Economics",
+"editeur": "Business Perspectives",
+"page": "https://businessperspectives.org/index.php/journals/environmental-economics",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "1395 EUR",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "3056",
+"titre": "Psihologija",
+"editeur": "Drustvo Psihologa Srbije",
+"page": "https://dps.org.rs/wp-content/uploads/2025/11/Instructions-for-authors.pdf",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "aucun (indiqué par la revue)",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1119",
+"titre": "International Journal of Sport Finance",
+"editeur": "Sage Publications",
+"page": "https://fitpublishing.com/journals/ijsf/international-journal-sport-finance-submission-guidelines",
+"evaluation": "double anonyme",
+"apc": "3640 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2830",
+"titre": "Hacienda Pública Española / Review of Public Economics",
+"editeur": "Instituto de Estudios Fiscales",
+"page": "https://hpe-rpe.org"
+},
+{
+"id": "2866",
+"titre": "Iranian Journal of Management Studies",
+"editeur": "University of Tehran",
+"page": "https://ijms.ut.ac.ir/journal/authors.note",
+"mots_max": 9000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "aucun (indiqué par la revue)",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1145",
+"titre": "International Journal of Transport Economics",
+"editeur": "Fabrizio Serra Editore",
+"page": "https://ijte.scholasticahq.com/for-authors",
+"evaluation": "double anonyme"
+},
+{
+"id": "134",
+"titre": "Annals of Applied Probability",
+"editeur": "Institute of Mathematical Statistics",
+"page": "http://imstat.org/aap/"
+},
+{
+"id": "2958",
+"titre": "International Journal of Innovation and Learning",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2916",
+"titre": "International Journal of Indian Culture and Business Management",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2717",
+"titre": "International Journal of Management and Enterprise Development",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2723",
+"titre": "International Journal of Technology Intelligence and Planning",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "796",
+"titre": "Global Business and Economics Review",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "1123",
+"titre": "International Journal of Sports Management and Marketing",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2709",
+"titre": "International Journal of Entrepreneurship and Innovation Management",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "2715",
+"titre": "International Journal of Integrated Supply Management",
+"editeur": "Inderscience Publishers",
+"page": "https://inderscience.com/info/inauthors/author_mp.php",
+"evaluation": "double anonyme"
+},
+{
+"id": "823",
+"titre": "Harvard Journal of Law and Technology",
+"editeur": "The MIT Press",
+"page": "http://jolt.law.harvard.edu/"
+},
+{
+"id": "171",
+"titre": "Applied Psychological Measurement",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/APM",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3910 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "896",
+"titre": "Industry and Higher Education",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/IHE",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3910 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "46",
+"titre": "Administrative Science Quarterly",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/ASQ",
+"frais_soumission": "aucun mentionné",
+"apc": "4170 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "3039",
+"titre": "Journal of Language and Social Psychology",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/JLS",
+"mots_max": 4000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3910 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1479",
+"titre": "Journal of General Management",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/GEM",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3910 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "269",
+"titre": "Australian Journal of Management",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/AUM",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4170 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1949",
+"titre": "Marketing Theory",
+"editeur": "SAGE Publishing",
+"page": "https://journals.sagepub.com/author-instructions/MTQ",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4170 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1294",
+"titre": "Journal of Business Economics and Management",
+"editeur": "Vilnius Gediminas Technical University",
+"page": "https://journals.vilniustech.lt/index.php/JBEM/guidelinesforauthors",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "600 EUR",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "2970",
+"titre": "Benchmarking",
+"editeur": "State Islamic University of North Sumatra",
+"page": "https://jurnal.uinsu.ac.id/index.php/benchmarking/about/submissions",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1542",
+"titre": "Journal of Intelligent Manufacturing",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/10845/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3490 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "144",
+"titre": "Annals of the Institute of Statistical Mathematics",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/10463/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3290 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "670",
+"titre": "Ethics and Information Technology",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/10676/submission-guidelines",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3290 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2669",
+"titre": "Computational and Mathematical Organization Theory",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/10588/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3090 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1001",
+"titre": "International Journal of Disclosure and Governance",
+"editeur": "Palgrave Macmillan",
+"page": "https://link.springer.com/journal/41310/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3190 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "169",
+"titre": "Applied Health Economics and Health Policy",
+"editeur": "Adis, Springer Healthcare",
+"page": "https://link.springer.com/journal/40258/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "5190 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1467",
+"titre": "Journal of Financial Services Marketing",
+"editeur": "Palgrave Macmillan",
+"page": "https://link.springer.com/journal/41264/submission-guidelines",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3490 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "660",
+"titre": "Environmental Management",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/267/submission-guidelines",
+"mots_max": 6000,
+"frais_soumission": "aucun mentionné",
+"apc": "4290 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "236",
+"titre": "Atlantic Economic Journal",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/11293/submission-guidelines",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3290 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2035",
+"titre": "Opsearch",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/12597/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3490 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2550",
+"titre": "TOP - Transactions in Operations Research",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/11750/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "2990 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2421",
+"titre": "Systemic Practice and Action Research",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/11213/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3390 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "580",
+"titre": "Economic Theory Bulletin",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/40505/submission-guidelines",
+"frais_soumission": "aucun mentionné",
+"apc": "3190 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2088",
+"titre": "Philosophy of Management",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/40926/submission-guidelines",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3490 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2682",
+"titre": "Gender Issues",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/12147/submission-guidelines",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3390 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2165",
+"titre": "Quantitative Marketing and Economics",
+"editeur": "Springer Science+Business Media",
+"page": "https://link.springer.com/journal/11129/submission-guidelines",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3090 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1972",
+"titre": "MIS Quarterly",
+"editeur": "MIS Quarterly",
+"page": "https://misq.umn.edu/pages/submission_guidelines",
+"frais_soumission": "aucun mentionné"
+},
+{
+"id": "1005",
+"titre": "International Journal of Economic Theory",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/17427363/homepage/forauthors.html",
+"frais_soumission": "aucun mentionné",
+"apc": "3350 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1693",
+"titre": "Journal of Public Affairs",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/14791854/homepage/forauthors.html",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "3040 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "911",
+"titre": "Information Systems Journal",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/13652575/homepage/forauthors.html",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "5250 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2064",
+"titre": "Pacific Economic Review",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/14680106/homepage/forauthors.html",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "2900 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1029",
+"titre": "International Journal of Finance & Economics",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/journal/10991158",
+"apc": "3570 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2446",
+"titre": "The Australian Economic Review",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/14678462/homepage/forauthors.html",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3040 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2137",
+"titre": "Public Administration: an international journal",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/14679299/homepage/forauthors.html",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4150 USD",
+"modele_acces": "abonnement"
+},
+{
+"id": "2331",
+"titre": "Sociological Inquiry",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/1475682X/homepage/forauthors.html",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3040 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2235",
+"titre": "Review of Income and Wealth",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/14754991/homepage/forauthors.html",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "3460 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1640",
+"titre": "Journal of Money, Credit and Banking",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/15384616/homepage/forauthors.html",
+"frais_soumission": "200 USD (confirmé par la page des consignes de l'éditeur, lue le 2026-12-27)",
+"apc": "3990 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "971",
+"titre": "International Journal of Auditing",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/10991123/homepage/forauthors.html",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "3040 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "948",
+"titre": "International Economic Review",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/14682354/homepage/forauthors.html",
+"frais_soumission": "150 USD",
+"apc": "3750 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1856",
+"titre": "Knowledge and Process Management",
+"editeur": "Wiley",
+"page": "https://onlinelibrary.wiley.com/page/journal/10991441/homepage/forauthors.html",
+"mots_max": 10000,
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "3040 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2393",
+"titre": "Strategic Entrepreneurship Journal",
+"editeur": "Wiley",
+"page": "https://sms.onlinelibrary.wiley.com/hub/journal/1932443x/homepage/forauthors.html",
+"frais_soumission": "aucun mentionné",
+"apc": "4300 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "155",
+"titre": "Anti Trust Law Journal",
+"editeur": "American Bar Association",
+"page": "http://www.americanbar.org/groups/antitrust_law/publications/antitrust_law_journal.html"
+},
+{
+"id": "152",
+"titre": "Annual Review of Psychology",
+"editeur": "Annual Reviews",
+"page": "https://www.annualreviews.org/page/authors/editorial-policies"
+},
+{
+"id": "4",
+"titre": "Academy of Management Annals",
+"editeur": "Routledge",
+"page": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "3075",
+"titre": "Rehabilitation Psychology",
+"editeur": "American Psychological Association",
+"page": "https://www.apa.org/pubs/journals/rep/submit",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "2662",
+"titre": "British Educational Research Journal",
+"editeur": "Wiley",
+"page": "https://www.bera.ac.uk/?p=326",
+"apc": "4120 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2102",
+"titre": "Politics and Gender",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/politics-and-gender/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "752",
+"titre": "Financial History Review",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/financial-history-review/information/author-instructions/preparing-your-materials",
+"mots_max": 8000,
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "2460",
+"titre": "The Economic and Labour Relations Review",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/information/author-instructions/preparing-your-materials",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "1241",
+"titre": "Journal of Agricultural and Applied Economics",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/journal-of-agricultural-and-applied-economics/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "2660 USD",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1537",
+"titre": "Journal of Institutional Economics",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/journal-of-institutional-economics/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "2823",
+"titre": "Behavioural Public Policy",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/behavioural-public-policy/information/author-instructions/preparing-your-materials",
+"mots_max": 3000,
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "2811",
+"titre": "Revista de Historia Economica - Journal of Iberian and Latin American Economic History",
+"editeur": "Centro de Estudios Constitucionales",
+"page": "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"apc": "3550 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "646",
+"titre": "Entrepreneurship Research Journal",
+"editeur": "De Gruyter",
+"page": "https://www.degruyterbrill.com/publication/journal_key/ERJ/downloadAsset/ERJ_Author%20Guidelines.pdf",
+"apc": "2400 EUR"
+},
+{
+"id": "602",
+"titre": "Economists' Voice",
+"editeur": "De Gruyter",
+"page": "https://www.degruyterbrill.com/journal/key/ev/html",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"apc": "2400 EUR"
+},
+{
+"id": "1496",
+"titre": "Journal of Health, Organization and Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jhom",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "637",
+"titre": "Engineering, Construction and Architectural Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/ecam",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "703",
+"titre": "European Journal of Management and Business Economics",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/ejmbe",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "aucun (indiqué par la revue)",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1584",
+"titre": "Journal of Knowledge Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jkm/",
+"mots_max": 10000,
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1610",
+"titre": "Journal of Management Development",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jmd",
+"mots_max": 5000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1718",
+"titre": "Journal of Research in Marketing and Entrepreneurship",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jrme",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2941",
+"titre": "Annals of Science and Technology Policy",
+"editeur": "Now Publishers",
+"page": "https://www.emerald.com/astp/pages/author-guidelines"
+},
+{
+"id": "2644",
+"titre": "Worldwide Hospitality and Tourism Themes",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/whatt",
+"mots_max": 5000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1746",
+"titre": "Journal of Social Marketing",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jsocm",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1154",
+"titre": "International Marketing Review",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/imr/",
+"mots_max": 7000,
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "375",
+"titre": "Career Development International",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/cdi",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1439",
+"titre": "Journal of European Real Estate Research",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jerer",
+"mots_max": 9000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1731",
+"titre": "Journal of Science and Technology Policy Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jstpm",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1284",
+"titre": "Journal of Business & Industrial Marketing",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jbim",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1922",
+"titre": "Management of Environmental Quality",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/meq",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2060",
+"titre": "Pacific Accounting Review",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/par",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2237",
+"titre": "Review of International Business and Strategy",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/ribs",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1379",
+"titre": "Journal of Economic and Administrative Sciences",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jeas",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1218",
+"titre": "Journal of Accounting & Organizational Change",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jaoc",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1374",
+"titre": "Journal of East European Management Studies",
+"editeur": "Rainer Hampp Verlag",
+"page": "https://www.imrpress.com/journal/jeems/page/instructions",
+"mots_max": 10000,
+"modele_acces": "libre accès complet"
+},
+{
+"id": "135",
+"titre": "Annals of Applied Statistics",
+"editeur": "Institute of Mathematical Statistics",
+"page": "http://www.imstat.org/aoas/"
+},
+{
+"id": "2867",
+"titre": "Journal for Global Business Advancement",
+"editeur": null,
+"page": "https://www.inderscience.com/info/inauthors/author_mp.php"
+},
+{
+"id": "1677",
+"titre": "Journal of Political Economy: Microeconomics",
+"editeur": "University of Chicago Press",
+"page": "https://www.journals.uchicago.edu/journals/jpemi/instruct",
+"evaluation": "simple anonyme",
+"frais_soumission": "100 USD"
+},
+{
+"id": "2813",
+"titre": "Journal of Legal Studies",
+"editeur": "University of Chicago Press",
+"page": "https://www.journals.uchicago.edu/journals/jls/instruct",
+"evaluation": "simple anonyme",
+"frais_soumission": "100 USD"
+},
+{
+"id": "2836",
+"titre": "Journal of Developing Areas",
+"editeur": "Western Illinois University",
+"page": "https://www.jstor.org/journals/0022037X.html"
+},
+{
+"id": "547",
+"titre": "Econometrics",
+"editeur": "Multidisciplinary Digital Publishing Institute",
+"page": "https://www.mdpi.com/journal/econometrics/instructions",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "1689 USD",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1536",
+"titre": "Journal of Institutional and Theoretical Economics",
+"editeur": "Mohr Siebeck Verlag",
+"page": "https://www.mohrsiebeck.com/en/journal/journal-of-institutional-and-theoretical-economics-jite/manuscripts",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1871",
+"titre": "Labour Economics",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/labour-economics/publish/guide-for-authors",
+"evaluation": "simple anonyme",
+"frais_soumission": "You will be asked for a USD 100/EUR 75 submission fee, but members of EALE can submit for free. (page des consignes de l'éditeur, lue le 2026-12-27)",
+"apc": "3610 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1522",
+"titre": "Journal of Industrial Information Integration",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-industrial-information-integration/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3500 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2205",
+"titre": "Research in Transportation Economics",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/research-in-transportation-economics/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "2490 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2734",
+"titre": "Journal of Environmental Management",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-environmental-management/publish/guide-for-authors",
+"frais_soumission": "aucun mentionné",
+"apc": "3850 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "961",
+"titre": "International Journal of Accounting Information Systems",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/international-journal-of-accounting-information-systems/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "5150 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "520",
+"titre": "Design Studies",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "5020 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1763",
+"titre": "Journal of Statistical Planning and Inference",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-statistical-planning-and-inference/publish/guide-for-authors",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3170 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "447",
+"titre": "Computers in Human Behavior",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4840 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2751",
+"titre": "Journal of Systems and Software",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-systems-and-software/publish/guide-for-authors",
+"frais_soumission": "aucun mentionné",
+"apc": "3850 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "785",
+"titre": "Futures",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/futures/publish/guide-for-authors",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3190 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "37",
+"titre": "Acta Psychologica",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/acta-psychologica/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "2650 USD",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1455",
+"titre": "Journal of Financial Economics",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-financial-economics/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "850 USD (confirmé par la page des consignes de l'éditeur, lue le 2026-12-27)",
+"apc": "5210 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2561",
+"titre": "Tourism Management",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/tourism-management/publish/guide-for-authors",
+"mots_max": "≈10 000 (note de recherche 3 000-5 000)",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4860 USD",
+"modele_acces": "optionnel (APC, voir page Elsevier)"
+},
+{
+"id": "1330",
+"titre": "Journal of Computational and Graphical Statistics",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ucgs20",
+"mots_max": 8000,
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1770",
+"titre": "Journal of Strategic Marketing",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjsm20",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "2110",
+"titre": "Population Studies: a journal of demography",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rpst20",
+"mots_max": 3500,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1438",
+"titre": "Journal of European Public Policy",
+"editeur": "Routledge",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjpp20",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1350",
+"titre": "Journal of Corporate Law Studies",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rcls20",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "2278",
+"titre": "Scandinavian Journal of Hospitality and Tourism",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=sjht20",
+"mots_max": 7000,
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "799",
+"titre": "Global Economic Review",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rger20",
+"mots_max": "pas de limite stricte",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1628",
+"titre": "Journal of Marketing Management",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjmm20",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1738",
+"titre": "Journal of Simulation",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tjsm20",
+"mots_max": 10000,
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "2164",
+"titre": "Quantitative Finance",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rquf20",
+"evaluation": "simple anonyme",
+"frais_soumission": "162 USD"
+},
+{
+"id": "1485",
+"titre": "Journal of Global Marketing",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=wglo20",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1392",
+"titre": "Journal of Economic Methodology",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rjec20",
+"mots_max": 8000,
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "2466",
+"titre": "The European Journal of Finance",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rejf20",
+"evaluation": "double anonyme",
+"frais_soumission": "137.55 GBP, non remboursables"
+},
+{
+"id": "1627",
+"titre": "Journal of Marketing for Higher Education",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=wmhe20",
+"mots_max": 8000,
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "3149",
+"titre": "Journal of Ethnic and Migration Studies",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=cjms20",
+"mots_max": 9500,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "168",
+"titre": "Applied Financial Economics",
+"editeur": "Chapman and Hall London",
+"page": "https://www.tandfonline.com/toc/rafe20/current"
+},
+{
+"id": "2310",
+"titre": "Social and Environmental Accountability Journal",
+"editeur": "Routledge",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=reaj20",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "751",
+"titre": "Financial Analysts Journal",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ufaj20",
+"mots_max": 15000,
+"evaluation": "double anonyme",
+"frais_soumission": "50 USD"
+},
+{
+"id": "619",
+"titre": "Emerging Markets Finance and Trade",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=mree20",
+"mots_max": "pas de limite stricte",
+"frais_soumission": "162 USD, non remboursables"
+},
+{
+"id": "25",
+"titre": "Accounting History Review",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=rabf21",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "3175 USD"
+},
+{
+"id": "2611",
+"titre": "Venture Capital",
+"editeur": "Taylor & Francis",
+"page": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tvec20",
+"mots_max": "pas de limite stricte",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1422",
+"titre": "Journal of Empirical Legal Studies",
+"editeur": "Wiley",
+"page": "https://www.wiley.com/bw/journal.asp?ref=1740-1453",
+"apc": "3520 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+}
+]

@@ -1,0 +1,400 @@
+[
+{
+"id": "1974",
+"titre": "MIT Sloan Management Review",
+"editeur": "Massachusetts Institute of Technology",
+"issn": [
+"1532-9194",
+"1532-8937"
+],
+"site": "https://sloanreview.mit.edu/",
+"appels_connus": []
+},
+{
+"id": "1935",
+"titre": "Manufacturing and Service Operations Management",
+"editeur": "Institute for Operations Research and the Management Sciences",
+"issn": [
+"1523-4614",
+"1526-5498"
+],
+"site": "https://pubsonline.informs.org/journal/msom",
+"appels_connus": []
+},
+{
+"id": "2734",
+"titre": "Journal of Environmental Management",
+"editeur": "Elsevier BV",
+"issn": [
+"0301-4797",
+"1095-8630"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-environmental-management",
+"appels_connus": []
+},
+{
+"id": "1182",
+"titre": "International Studies Quarterly",
+"editeur": "Oxford University Press",
+"issn": [
+"0020-8833",
+"1468-2478"
+],
+"site": "https://academic.oup.com/isq",
+"appels_connus": []
+},
+{
+"id": "341",
+"titre": "Business Ethics Quarterly",
+"editeur": "Cambridge University Press",
+"issn": [
+"1052-150X",
+"2153-3326"
+],
+"site": "https://www.cambridge.org/core/journals/business-ethics-quarterly",
+"appels_connus": []
+},
+{
+"id": "2629",
+"titre": "Work & Stress: An international Journal of Work, Health and Organisations",
+"editeur": "Taylor & Francis",
+"issn": [
+"0267-8373",
+"1464-5335"
+],
+"site": "https://www.tandfonline.com/toc/twst20/current",
+"appels_connus": []
+},
+{
+"id": "2781",
+"titre": "Revue de gestion des ressources humaines",
+"editeur": "Editions ESKA",
+"issn": [
+"1163-913X",
+"2271-2186"
+],
+"site": "https://www.cairn.info/revue-de-gestion-des-ressources-humaines.htm",
+"appels_connus": []
+},
+{
+"id": "859",
+"titre": "Human Resource Management (US)",
+"editeur": "Wiley",
+"issn": [
+"0090-4848",
+"1099-050X"
+],
+"site": "https://onlinelibrary.wiley.com/journal/1099050X",
+"appels_connus": []
+},
+{
+"id": "2304",
+"titre": "Small Business Economics",
+"editeur": "Springer Science+Business Media",
+"issn": [
+"0921-898X",
+"1573-0913"
+],
+"site": "https://www.springer.com/business+%26+management/business+for+professionals/journal/11187",
+"appels_connus": []
+},
+{
+"id": "893",
+"titre": "Industrial Marketing Management",
+"editeur": "Elsevier BV",
+"issn": [
+"0019-8501",
+"1873-2062"
+],
+"site": "https://www.sciencedirect.com/journal/industrial-marketing-management",
+"appels_connus": []
+},
+{
+"id": "2649",
+"titre": "GRH",
+"editeur": "De Boeck",
+"issn": [
+"2034-9130",
+"2295-9149"
+],
+"site": "https://www.agrh.fr/revue-agrh",
+"appels_connus": []
+},
+{
+"id": "1948",
+"titre": "Marketing Science",
+"editeur": "Institute for Operations Research and the Management Sciences",
+"issn": [
+"0732-2399",
+"1526-548X"
+],
+"site": "https://pubsonline.informs.org/journal/mksc",
+"appels_connus": []
+},
+{
+"id": "913",
+"titre": "Information Systems Research",
+"editeur": "Institute for Operations Research and the Management Sciences",
+"issn": [
+"1047-7047",
+"1526-5536"
+],
+"site": "https://isr.journal.informs.org/",
+"appels_connus": []
+},
+{
+"id": "2436",
+"titre": "Technovation",
+"editeur": "Elsevier BV",
+"issn": [
+"0166-4972",
+"1879-2383"
+],
+"site": "https://www.sciencedirect.com/journal/technovation",
+"appels_connus": []
+},
+{
+"id": "344",
+"titre": "Business History Review",
+"editeur": "Cambridge University Press",
+"issn": [
+"0007-6805",
+"2044-768X"
+],
+"site": "https://www.cambridge.org/core/journals/business-history-review",
+"appels_connus": []
+},
+{
+"id": "46",
+"titre": "Administrative Science Quarterly",
+"editeur": "SAGE Publishing",
+"issn": [
+"0001-8392",
+"1930-3815"
+],
+"site": "https://asq.sagepub.com/",
+"appels_connus": []
+},
+{
+"id": "645",
+"titre": "Entrepreneurship and Regional Development",
+"editeur": "Taylor & Francis",
+"issn": [
+"0898-5626",
+"1464-5114"
+],
+"site": "https://www.tandfonline.com/toc/tepn20/current",
+"appels_connus": [
+"Entrepreneurial Ecosystem Leadership: Processes, Practices, and Contexts"
+]
+},
+{
+"id": "2048",
+"titre": "Organizational Dynamics",
+"editeur": "Elsevier BV",
+"issn": [
+"0090-2616",
+"1873-3530"
+],
+"site": "https://www.sciencedirect.com/journal/organizational-dynamics",
+"appels_connus": []
+},
+{
+"id": "2040",
+"titre": "Organization",
+"editeur": "SAGE Publishing",
+"issn": [
+"1350-5084",
+"1461-7323"
+],
+"site": "https://journals.sagepub.com/home/org",
+"appels_connus": []
+},
+{
+"id": "2395",
+"titre": "Strategic Organization",
+"editeur": "SAGE Publishing",
+"issn": [
+"1476-1270",
+"1741-315X"
+],
+"site": "https://journals.sagepub.com/home/soq",
+"appels_connus": []
+},
+{
+"id": "1588",
+"titre": "Journal of Labor Economics",
+"editeur": "University of Chicago Press",
+"issn": [
+"0734-306X",
+"1537-5307"
+],
+"site": "https://www.journals.uchicago.edu/JOLE/home.html",
+"appels_connus": []
+},
+{
+"id": "7",
+"titre": "Academy of Management Learning and Education",
+"editeur": "Academy of Management",
+"issn": [
+"1537-260X",
+"1944-9585"
+],
+"site": "https://aom.org/amle/",
+"appels_connus": []
+},
+{
+"id": "1615",
+"titre": "Journal of Management Inquiry",
+"editeur": "SAGE Publishing",
+"issn": [
+"1056-4926",
+"1552-6542"
+],
+"site": "https://www.sagepub.com/journalsProdDesc.nav?prodId=Journal200922",
+"appels_connus": []
+},
+{
+"id": "1101",
+"titre": "International Journal of Project Management",
+"editeur": "Elsevier BV",
+"issn": [
+"0263-7863",
+"1873-4634"
+],
+"site": "https://www.sciencedirect.com/journal/international-journal-of-project-management",
+"appels_connus": []
+},
+{
+"id": "172",
+"titre": "Applied Psychology: An International Review",
+"editeur": "Wiley",
+"issn": [
+"0269-994X",
+"1464-0597"
+],
+"site": "https://onlinelibrary.wiley.com/journal/14640597",
+"appels_connus": []
+},
+{
+"id": "629",
+"titre": "Energy Journal",
+"editeur": "SAGE Publishing",
+"issn": [
+"0195-6574",
+"1944-9089"
+],
+"site": "https://journals.sagepub.com/home/enja",
+"appels_connus": []
+},
+{
+"id": "26",
+"titre": "Accounting Horizons",
+"editeur": "American Accounting Association",
+"issn": [
+"0888-7993",
+"1558-7975"
+],
+"site": "https://aaahq.org/ic/browse.htm",
+"appels_connus": []
+},
+{
+"id": "2787",
+"titre": "Revue française de gestion",
+"editeur": "Lavoisier publishing",
+"issn": [
+"0338-4551",
+"1777-5663"
+],
+"site": "http://www.rfg.revuesonline.com",
+"appels_connus": []
+},
+{
+"id": "948",
+"titre": "International Economic Review",
+"editeur": "Wiley",
+"issn": [
+"0020-6598",
+"1468-2354"
+],
+"site": "https://onlinelibrary.wiley.com/journal/14682354",
+"appels_connus": []
+},
+{
+"id": "306",
+"titre": "British Accounting Review",
+"editeur": "Elsevier BV",
+"issn": [
+"0890-8389",
+"1095-8347"
+],
+"site": "https://www.sciencedirect.com/journal/the-british-accounting-review",
+"appels_connus": []
+},
+{
+"id": "874",
+"titre": "ILR Review (Industrial and Labor Relations Review)",
+"editeur": "SAGE Publishing",
+"issn": [
+"0019-7939",
+"2162-271X"
+],
+"site": "http://www.ilr.cornell.edu/ilrreview/",
+"appels_connus": []
+},
+{
+"id": "1555",
+"titre": "Journal of International Business Studies",
+"editeur": "Palgrave Macmillan",
+"issn": [
+"0047-2506",
+"1478-6990"
+],
+"site": "http://www.jibs.net/",
+"appels_connus": []
+},
+{
+"id": "1296",
+"titre": "Journal of Business Finance & Accounting",
+"editeur": "Wiley",
+"issn": [
+"0306-686X",
+"1468-5957"
+],
+"site": "https://onlinelibrary.wiley.com/journal/14685957",
+"appels_connus": []
+},
+{
+"id": "1349",
+"titre": "Journal of Corporate Finance",
+"editeur": "Elsevier BV",
+"issn": [
+"0929-1199",
+"1872-6313"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-corporate-finance",
+"appels_connus": []
+},
+{
+"id": "649",
+"titre": "Environment and Planning A: Economy and Space",
+"editeur": "SAGE Publishing",
+"issn": [
+"0308-518X",
+"1472-3409"
+],
+"site": "https://us.sagepub.com/en-us/nam/environment-and-planning-a-economy-and-space/journal202436#editorial-board",
+"appels_connus": []
+},
+{
+"id": "354",
+"titre": "California Management Review",
+"editeur": "SAGE Publishing",
+"issn": [
+"0008-1256",
+"2162-8564"
+],
+"site": "https://us.sagepub.com/en-us/nam/california-management-review/journal202706",
+"appels_connus": []
+}
+]

@@ -1,0 +1,405 @@
+[
+{
+"id": "2496",
+"titre": "The Journal of Finance",
+"editeur": "Wiley",
+"issn": [
+"0022-1082",
+"1540-6261"
+],
+"site": "https://onlinelibrary.wiley.com/journal/15406261",
+"appels_connus": []
+},
+{
+"id": "1333",
+"titre": "Journal of Conflict Resolution",
+"editeur": "SAGE Publishing",
+"issn": [
+"0022-0027",
+"1552-8766"
+],
+"site": "https://journals.sagepub.com/home/jcr",
+"appels_connus": []
+},
+{
+"id": "2505",
+"titre": "The Journal of Law and Economics",
+"editeur": "University of Chicago Press",
+"issn": [
+"0022-2186",
+"1537-5285"
+],
+"site": "https://www.journals.uchicago.edu/jle",
+"appels_connus": []
+},
+{
+"id": "1222",
+"titre": "Journal of Accounting and Public Policy",
+"editeur": "Elsevier BV",
+"issn": [
+"0278-4254",
+"1873-2070"
+],
+"site": "https://www.sciencedirect.com/journal/journal-of-accounting-and-public-policy",
+"appels_connus": []
+},
+{
+"id": "911",
+"titre": "Information Systems Journal",
+"editeur": "Wiley",
+"issn": [
+"1350-1917",
+"1365-2575"
+],
+"site": "https://onlinelibrary.wiley.com/journal/13652575",
+"appels_connus": []
+},
+{
+"id": "127",
+"titre": "American Sociological Review",
+"editeur": "SAGE Publishing",
+"issn": [
+"0003-1224",
+"1939-8271"
+],
+"site": "https://us.sagepub.com/en-us/nam/journal/american-sociological-review",
+"appels_connus": []
+},
+{
+"id": "2121",
+"titre": "Production Planning and Control",
+"editeur": "Taylor & Francis",
+"issn": [
+"0953-7287",
+"1366-5871"
+],
+"site": "https://www.tandfonline.com/toc/tppc20/current",
+"appels_connus": [
+"Hybrid Human-AI Collaborative Networks",
+"Artificial Intelligence–Enabled Production Systems: Empirical Evidence, Implementation Pipelines, and Industrial Applications"
+]
+},
+{
+"id": "545",
+"titre": "Econometric Theory",
+"editeur": "Cambridge University Press",
+"issn": [
+"0266-4666",
+"1469-4360"
+],
+"site": "https://www.cambridge.org/core/journals/econometric-theory",
+"appels_connus": []
+},
+{
+"id": "829",
+"titre": "Health Economics",
+"editeur": "Wiley",
+"issn": [
+"1057-9230",
+"1099-1050"
+],
+"site": "https://onlinelibrary.wiley.com/journal/10991050",
+"appels_connus": []
+},
+{
+"id": "142",
+"titre": "Annals of Statistics",
+"editeur": "Institute of Mathematical Statistics",
+"issn": [
+"0090-5364"
+],
+"site": "http://www.imstat.org/aos/",
+"appels_connus": []
+},
+{
+"id": "1998",
+"titre": "New Technology, Work & Employment",
+"editeur": "Wiley",
+"issn": [
+"0268-1072",
+"1468-005X"
+],
+"site": "https://onlinelibrary.wiley.com/journal/1468005X",
+"appels_connus": []
+},
+{
+"id": "541",
+"titre": "Ecological Economics",
+"editeur": "Elsevier BV",
+"issn": [
+"0921-8009",
+"1873-6106"
+],
+"site": "https://www.sciencedirect.com/journal/ecological-economics",
+"appels_connus": [
+"Reframing Sufficiency: North, South, and the Politics of Enoughness",
+"From Growth Addiction to Sustainable Wellbeing: Understanding Societal Traps, Lock-ins, and Barriers to Progress"
+]
+},
+{
+"id": "2541",
+"titre": "Theoretical Economics",
+"editeur": "Econometric Society",
+"issn": [
+"1933-6837",
+"1555-7561"
+],
+"site": "http://econtheory.org/",
+"appels_connus": []
+},
+{
+"id": "152",
+"titre": "Annual Review of Psychology",
+"editeur": "Annual Reviews",
+"issn": [
+"0066-4308",
+"1545-2085"
+],
+"site": "https://www.annualreviews.org/journal/psych",
+"appels_connus": []
+},
+{
+"id": "1787",
+"titre": "Journal of the American Statistical Association",
+"editeur": "Taylor & Francis",
+"issn": [
+"0162-1459",
+"1537-274X"
+],
+"site": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=uasa20",
+"appels_connus": []
+},
+{
+"id": "6",
+"titre": "Academy of Management Journal",
+"editeur": "Academy of Management",
+"issn": [
+"0001-4273",
+"1948-0989"
+],
+"site": "https://aom.org/amj/",
+"appels_connus": []
+},
+{
+"id": "819",
+"titre": "Harvard Business Review",
+"editeur": "Harvard Business Publishing",
+"issn": [
+"0017-8012"
+],
+"site": "https://hbrarabic.com",
+"appels_connus": []
+},
+{
+"id": "2",
+"titre": "Abacus",
+"editeur": "Wiley",
+"issn": [
+"0001-3072",
+"1467-6281"
+],
+"site": "https://onlinelibrary.wiley.com/journal/14676281",
+"appels_connus": []
+},
+{
+"id": "2529",
+"titre": "The Review of Financial Studies",
+"editeur": "Oxford University Press",
+"issn": [
+"0893-9454",
+"1465-7368"
+],
+"site": "https://academic.oup.com/rfs",
+"appels_connus": []
+},
+{
+"id": "1450",
+"titre": "Journal of Financial and Quantitative Analysis",
+"editeur": "Cambridge University Press",
+"issn": [
+"0022-1090",
+"1756-6916"
+],
+"site": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis",
+"appels_connus": []
+},
+{
+"id": "2465",
+"titre": "The European Accounting Review",
+"editeur": "Routledge",
+"issn": [
+"0963-8180",
+"1468-4497"
+],
+"site": "https://www.tandfonline.com/toc/rear20/current",
+"appels_connus": []
+},
+{
+"id": "1513",
+"titre": "Journal of Human Resources",
+"editeur": "University of Wisconsin Press",
+"issn": [
+"0022-166X",
+"1548-8004"
+],
+"site": "http://jhr.uwpress.org",
+"appels_connus": []
+},
+{
+"id": "1908",
+"titre": "M@n@gement",
+"editeur": "International Strategic Management Association",
+"issn": [
+"1286-4692"
+],
+"site": "https://management-aims.com/index.php/mgmt",
+"appels_connus": [
+"Is progress taken for granted? Social change, backlash, and resistance in organizations"
+]
+},
+{
+"id": "19",
+"titre": "Accounting Auditing and Accountability Journal",
+"editeur": "Emerald Publishing Limited",
+"issn": [
+"0951-3574",
+"1758-4205"
+],
+"site": "https://www.emerald.com/aaaj/#author-guidelines",
+"appels_connus": []
+},
+{
+"id": "1725",
+"titre": "Journal of Risk and Insurance",
+"editeur": "Wiley",
+"issn": [
+"0022-4367",
+"1539-6975"
+],
+"site": "https://onlinelibrary.wiley.com/journal/15396975",
+"appels_connus": []
+},
+{
+"id": "1545",
+"titre": "Journal of Interactive Marketing",
+"editeur": "SAGE Publishing",
+"issn": [
+"1094-9968",
+"1520-6653"
+],
+"site": "https://journals.sagepub.com/home/jnma",
+"appels_connus": []
+},
+{
+"id": "801",
+"titre": "Global Environmental Change",
+"editeur": "Elsevier BV",
+"issn": [
+"0959-3780",
+"1872-9495"
+],
+"site": "https://www.sciencedirect.com/journal/global-environmental-change",
+"appels_connus": []
+},
+{
+"id": "862",
+"titre": "Human Resource Management Review",
+"editeur": "Elsevier BV",
+"issn": [
+"1053-4822",
+"1873-7889"
+],
+"site": "https://www.sciencedirect.com/journal/human-resource-management-review",
+"appels_connus": []
+},
+{
+"id": "1832",
+"titre": "Journal of Travel Research",
+"editeur": "SAGE Publishing",
+"issn": [
+"0047-2875",
+"1552-6763"
+],
+"site": "https://journals.sagepub.com/home/jtr",
+"appels_connus": []
+},
+{
+"id": "1668",
+"titre": "Journal of Personality and Social Psychology",
+"editeur": "American Psychological Association",
+"issn": [
+"0022-3514",
+"1939-1315"
+],
+"site": "https://www.apa.org/pubs/journals/psp/",
+"appels_connus": [
+"Close relationships in an interdependent social world"
+]
+},
+{
+"id": "9",
+"titre": "Academy of Management Review",
+"editeur": "Academy of Management",
+"issn": [
+"0363-7425",
+"1930-3807"
+],
+"site": "https://aom.org/amr/",
+"appels_connus": []
+},
+{
+"id": "1057",
+"titre": "International Journal of Information Management",
+"editeur": "Elsevier BV",
+"issn": [
+"0268-4012",
+"1873-4707"
+],
+"site": "https://www.sciencedirect.com/journal/international-journal-of-information-management",
+"appels_connus": []
+},
+{
+"id": "2782",
+"titre": "Revue de l’Entrepreneuriat",
+"editeur": null,
+"issn": [
+"1766-2524",
+"1630-7542"
+],
+"site": "http://www.entrepreneuriat.com/pole-recherche/revue",
+"appels_connus": []
+},
+{
+"id": "1675",
+"titre": "Journal of Political Economy",
+"editeur": "University of Chicago Press",
+"issn": [
+"0022-3808",
+"1537-534X"
+],
+"site": "https://www.journals.uchicago.edu/toc/jpe/current",
+"appels_connus": []
+},
+{
+"id": "121",
+"titre": "American Journal of Sociology",
+"editeur": "University of Chicago Press",
+"issn": [
+"0002-9602",
+"1537-5390"
+],
+"site": "https://www.journals.uchicago.edu/ajs",
+"appels_connus": []
+},
+{
+"id": "790",
+"titre": "Gender and Society",
+"editeur": "SAGE Publishing",
+"issn": [
+"0891-2432",
+"1552-3977"
+],
+"site": "https://gas.sagepub.com/",
+"appels_connus": []
+}
+]

@@ -1,0 +1,228 @@
+[
+{
+"id": "1731",
+"titre": "Journal of Science and Technology Policy Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jstpm",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1284",
+"titre": "Journal of Business & Industrial Marketing",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jbim",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1922",
+"titre": "Management of Environmental Quality",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/meq",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2060",
+"titre": "Pacific Accounting Review",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/par",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2237",
+"titre": "Review of International Business and Strategy",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/ribs",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1379",
+"titre": "Journal of Economic and Administrative Sciences",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jeas",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1218",
+"titre": "Journal of Accounting & Organizational Change",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jaoc",
+"mots_max": 6000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1374",
+"titre": "Journal of East European Management Studies",
+"editeur": "Rainer Hampp Verlag",
+"page": "https://www.imrpress.com/journal/jeems/page/instructions",
+"mots_max": 10000,
+"modele_acces": "libre accès complet"
+},
+{
+"id": "135",
+"titre": "Annals of Applied Statistics",
+"editeur": "Institute of Mathematical Statistics",
+"page": "http://www.imstat.org/aoas/"
+},
+{
+"id": "2867",
+"titre": "Journal for Global Business Advancement",
+"editeur": null,
+"page": "https://www.inderscience.com/info/inauthors/author_mp.php"
+},
+{
+"id": "1677",
+"titre": "Journal of Political Economy: Microeconomics",
+"editeur": "University of Chicago Press",
+"page": "https://www.journals.uchicago.edu/journals/jpemi/instruct",
+"evaluation": "simple anonyme",
+"frais_soumission": "100 USD"
+},
+{
+"id": "2813",
+"titre": "Journal of Legal Studies",
+"editeur": "University of Chicago Press",
+"page": "https://www.journals.uchicago.edu/journals/jls/instruct",
+"evaluation": "simple anonyme",
+"frais_soumission": "100 USD"
+},
+{
+"id": "2836",
+"titre": "Journal of Developing Areas",
+"editeur": "Western Illinois University",
+"page": "https://www.jstor.org/journals/0022037X.html"
+},
+{
+"id": "547",
+"titre": "Econometrics",
+"editeur": "Multidisciplinary Digital Publishing Institute",
+"page": "https://www.mdpi.com/journal/econometrics/instructions",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun (indiqué par la revue)",
+"apc": "1689 USD",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1536",
+"titre": "Journal of Institutional and Theoretical Economics",
+"editeur": "Mohr Siebeck Verlag",
+"page": "https://www.mohrsiebeck.com/en/journal/journal-of-institutional-and-theoretical-economics-jite/manuscripts",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "1871",
+"titre": "Labour Economics",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/labour-economics/publish/guide-for-authors",
+"evaluation": "simple anonyme",
+"frais_soumission": "You will be asked for a USD 100/EUR 75 submission fee, but members of EALE can submit for free. (page des consignes de l'éditeur, lue le 2026-12-27)",
+"apc": "3610 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1522",
+"titre": "Journal of Industrial Information Integration",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-industrial-information-integration/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3500 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2205",
+"titre": "Research in Transportation Economics",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/research-in-transportation-economics/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "2490 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2734",
+"titre": "Journal of Environmental Management",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-environmental-management/publish/guide-for-authors",
+"frais_soumission": "aucun mentionné",
+"apc": "3850 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "961",
+"titre": "International Journal of Accounting Information Systems",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/international-journal-of-accounting-information-systems/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "5150 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "520",
+"titre": "Design Studies",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/design-studies/publish/guide-for-authors",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "5020 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1763",
+"titre": "Journal of Statistical Planning and Inference",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-statistical-planning-and-inference/publish/guide-for-authors",
+"evaluation": "simple anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3170 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "447",
+"titre": "Computers in Human Behavior",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/computers-in-human-behavior/publish/guide-for-authors",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "4840 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2751",
+"titre": "Journal of Systems and Software",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/journal-of-systems-and-software/publish/guide-for-authors",
+"frais_soumission": "aucun mentionné",
+"apc": "3850 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "785",
+"titre": "Futures",
+"editeur": "Elsevier BV",
+"page": "https://www.sciencedirect.com/journal/futures/publish/guide-for-authors",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3190 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+}
+]

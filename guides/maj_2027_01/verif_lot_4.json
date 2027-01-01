@@ -1,0 +1,231 @@
+[
+{
+"id": "152",
+"titre": "Annual Review of Psychology",
+"editeur": "Annual Reviews",
+"page": "https://www.annualreviews.org/page/authors/editorial-policies"
+},
+{
+"id": "4",
+"titre": "Academy of Management Annals",
+"editeur": "Routledge",
+"page": "https://www.aom.org/publications/journals/publishing-with-aom/author-and-reviewer-resources/author-resources/",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "3075",
+"titre": "Rehabilitation Psychology",
+"editeur": "American Psychological Association",
+"page": "https://www.apa.org/pubs/journals/rep/submit",
+"evaluation": "double anonyme",
+"frais_soumission": "aucun (indiqué par la revue)"
+},
+{
+"id": "2662",
+"titre": "British Educational Research Journal",
+"editeur": "Wiley",
+"page": "https://www.bera.ac.uk/?p=326",
+"apc": "4120 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2102",
+"titre": "Politics and Gender",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/politics-and-gender/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "752",
+"titre": "Financial History Review",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/financial-history-review/information/author-instructions/preparing-your-materials",
+"mots_max": 8000,
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "2460",
+"titre": "The Economic and Labour Relations Review",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/information/author-instructions/preparing-your-materials",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "1241",
+"titre": "Journal of Agricultural and Applied Economics",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/journal-of-agricultural-and-applied-economics/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "2660 USD",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1537",
+"titre": "Journal of Institutional Economics",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/journal-of-institutional-economics/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "2823",
+"titre": "Behavioural Public Policy",
+"editeur": "Cambridge University Press",
+"page": "https://www.cambridge.org/core/journals/behavioural-public-policy/information/author-instructions/preparing-your-materials",
+"mots_max": 3000,
+"frais_soumission": "aucun mentionné",
+"apc": "3550 USD"
+},
+{
+"id": "2811",
+"titre": "Revista de Historia Economica - Journal of Iberian and Latin American Economic History",
+"editeur": "Centro de Estudios Constitucionales",
+"page": "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/information/author-instructions/preparing-your-materials",
+"mots_max": 12000,
+"evaluation": "double anonyme",
+"apc": "3550 USD",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "646",
+"titre": "Entrepreneurship Research Journal",
+"editeur": "De Gruyter",
+"page": "https://www.degruyterbrill.com/publication/journal_key/ERJ/downloadAsset/ERJ_Author%20Guidelines.pdf",
+"apc": "2400 EUR"
+},
+{
+"id": "602",
+"titre": "Economists' Voice",
+"editeur": "De Gruyter",
+"page": "https://www.degruyterbrill.com/journal/key/ev/html",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"apc": "2400 EUR"
+},
+{
+"id": "1496",
+"titre": "Journal of Health, Organization and Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jhom",
+"mots_max": 10000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "637",
+"titre": "Engineering, Construction and Architectural Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/ecam",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "703",
+"titre": "European Journal of Management and Business Economics",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/ejmbe",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"apc": "aucun (indiqué par la revue)",
+"modele_acces": "libre accès complet"
+},
+{
+"id": "1584",
+"titre": "Journal of Knowledge Management",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jkm/",
+"mots_max": 10000,
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1610",
+"titre": "Journal of Management Development",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jmd",
+"mots_max": 5000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1718",
+"titre": "Journal of Research in Marketing and Entrepreneurship",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jrme",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "2941",
+"titre": "Annals of Science and Technology Policy",
+"editeur": "Now Publishers",
+"page": "https://www.emerald.com/astp/pages/author-guidelines"
+},
+{
+"id": "2644",
+"titre": "Worldwide Hospitality and Tourism Themes",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/whatt",
+"mots_max": 5000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1746",
+"titre": "Journal of Social Marketing",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jsocm",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1154",
+"titre": "International Marketing Review",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/imr/",
+"mots_max": 7000,
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "375",
+"titre": "Career Development International",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/cdi",
+"mots_max": 8000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+},
+{
+"id": "1439",
+"titre": "Journal of European Real Estate Research",
+"editeur": "Emerald Publishing Limited",
+"page": "https://www.emerald.com/jerer",
+"mots_max": 9000,
+"evaluation": "double anonyme",
+"frais_soumission": "aucun mentionné",
+"modele_acces": "hybride (libre accès optionnel)"
+}
+]

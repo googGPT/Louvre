@@ -1,0 +1,695 @@
+{
+ "287": {
+  "etat": "lu",
+  "apc": "3500 USD",
+  "note": "APC option libre accès (Gold OA) ; frais de soumission non mentionnés sur cette page"
+ },
+ "1182": {
+  "etat": "lu",
+  "mots_max": 12000,
+  "evaluation": "double anonyme"
+ },
+ "1323": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme",
+  "note": "document principal max 8000 mots tout compris"
+ },
+ "3115": {
+  "etat": "lu",
+  "mots_max": 6000,
+  "evaluation": "double anonyme"
+ },
+ "1806": {
+  "etat": "lu",
+  "evaluation": "simple anonyme"
+ },
+ "122": {
+  "etat": "lu",
+  "note": "page d accueil : ni APC ni consignes énoncés"
+ },
+ "2146": {
+  "etat": "lu",
+  "mots_max": 6500,
+  "evaluation": "double anonyme"
+ },
+ "2537": {
+  "etat": "lu",
+  "mots_max": 7000,
+  "evaluation": "simple anonyme",
+  "note": "texte principal < 7000 mots"
+ },
+ "1613": {
+  "etat": "bloque",
+  "note": "page Cloudflare « Un instant… »"
+ },
+ "3153": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page d accueil ; APC non affiché"
+ },
+ "1119": {
+  "etat": "introuvable",
+  "note": "page officielle : Page not found (FiT Publishing)"
+ },
+ "2830": {
+  "etat": "introuvable",
+  "note": "domaine redirigé vers une page hébergeur « hosting inactivo »"
+ },
+ "2866": {
+  "etat": "lu",
+  "mots_max": 9000,
+  "evaluation": "double anonyme",
+  "note": "le site affiche désormais le titre « Interdisciplinary Journal of Management Studies » (pas d annonce explicite de changement de titre sur la page) ; frais non mentionnés"
+ },
+ "1145": {
+  "etat": "lu",
+  "evaluation": "double anonyme"
+ },
+ "134": {
+  "etat": "lu",
+  "page": "https://imstat.org/journals-and-publications/annals-of-applied-probability/",
+  "note": "ancienne URL redirige ici"
+ },
+ "2958": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "2916": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "2717": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "2723": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "796": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "1123": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "2709": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "2715": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "2867": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "page générique Inderscience (toutes revues) : double aveugle ; articles normalement 5000-7000 mots, plus longs acceptés"
+ },
+ "823": {
+  "etat": "lu",
+  "note": "page d accueil, aucune donnée pertinente"
+ },
+ "171": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "« no fees payable to submit or publish » ; montant APC non affiché"
+ },
+ "896": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "articles 4000-8000 mots ; « no fees payable to submit or publish »"
+ },
+ "46": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation"
+ },
+ "3039": {
+  "etat": "lu",
+  "mots_max": 11000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "apc": "3450 USD",
+  "note": "11000 mots pour les articles complets (4000 = Short Research Reports) ; APC Sage Choice 3450 USD"
+ },
+ "1479": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "longueur normale 4000-6000 mots, plus longs acceptés"
+ },
+ "269": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "1949": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "1294": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "apc": "1512.50 EUR",
+  "note": "APC fixe 1512,50 EUR TVA 21 % incluse pour soumissions après le 1er avril 2026 (ancienne formule 78,65 EUR/page)"
+ },
+ "2970": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "frais non mentionnés sur cette page"
+ },
+ "1542": {
+  "etat": "lu",
+  "note": "consignes génériques Springer ; pas de montant APC ni de limite de mots"
+ },
+ "144": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation"
+ },
+ "670": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "2669": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation"
+ },
+ "1001": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation"
+ },
+ "1330": {
+  "etat": "lu",
+  "evaluation": "double anonyme sur option",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "simple anonyme par défaut, double anonyme au choix de l auteur ; longueur moyenne ~8000 mots"
+ },
+ "1770": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "2110": {
+  "etat": "lu",
+  "mots_max": 7500,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "études empiriques jusqu à 7500 mots (texte principal) ; 3500 = notes de recherche"
+ },
+ "1438": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "10000 mots pour le 1er type listé (Research Article) ; Review 8000, Debate 15000"
+ },
+ "1350": {
+  "etat": "lu",
+  "mots_max": 12000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "2278": {
+  "etat": "lu",
+  "mots_max": 7000,
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "799": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "« no word limits »"
+ },
+ "1628": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "1738": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "2164": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "162 USD",
+  "note": "USD162/GBP121/EUR137 + TVA ; pas de frais pour les Research Letters (période initiale)"
+ },
+ "1485": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "1392": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "2466": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "137.55 GBP, non remboursables"
+ },
+ "1627": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "3149": {
+  "etat": "lu",
+  "mots_max": 9500,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "168": {
+  "etat": "lu",
+  "note": "le « numéro courant » affiché est le vol. 24 n° 24 (2014) ; la page ne dit pas explicitement que la revue a cessé"
+ },
+ "2310": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "articles 5000-10000 mots"
+ },
+ "751": {
+  "etat": "lu",
+  "mots_max": 15000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "50 USD, non remboursables",
+  "note": "articles de recherche env. 8000-15000 mots ; + TVA éventuelle"
+ },
+ "619": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "162 USD, non remboursables",
+  "note": "pas de limite de mots ; + TVA éventuelle"
+ },
+ "25": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "APC renvoyé à l outil APC finder, montant non affiché"
+ },
+ "2611": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "pas de limite de mots"
+ },
+ "1005": {
+  "etat": "lu",
+  "note": "APC renvoyé à la page Open Access ; rien d autre"
+ },
+ "1693": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "911": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme"
+ },
+ "2064": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "seul le bureau éditorial de Kyoto n accepte plus de soumissions depuis janv. 2024 (la revue continue)"
+ },
+ "1029": {
+  "etat": "lu",
+  "note": "page d accueil, aucune donnée pertinente"
+ },
+ "2446": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "note": "limite : 30 pages A4 double interligne (pas en mots)"
+ },
+ "2137": {
+  "etat": "lu",
+  "mots_max": 9000,
+  "evaluation": "double anonyme",
+  "note": "« There is a 9000 word limit » (soumission libre format)"
+ },
+ "2331": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme"
+ },
+ "2235": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "1640": {
+  "etat": "lu",
+  "note": "la page affiche seulement des consignes génériques Wiley : frais de soumission non mentionnés ici, pas de changement"
+ },
+ "971": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)"
+ },
+ "948": {
+  "etat": "lu",
+  "frais_soumission": "150 USD"
+ },
+ "1856": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "simple anonyme",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "texte 7000-10000 mots"
+ },
+ "2393": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation"
+ },
+ "1422": {
+  "etat": "introuvable",
+  "note": "wiley.com : 404 Page Not Found"
+ },
+ "2102": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "note": "manuscrit principal max 10000 mots ; 12000 = ensemble Critical Perspectives"
+ },
+ "752": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "note": "articles normalement 8000 mots tout compris"
+ },
+ "2460": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "1241": {
+  "etat": "lu",
+  "mots_max": 12000,
+  "evaluation": "double anonyme"
+ },
+ "1537": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "note": "10000 mots tout compris ; 12000 seulement pour revues de littérature/survey"
+ },
+ "2823": {
+  "etat": "lu",
+  "note": "seules limites énoncées : sections spécifiques (2000-3000 et 6000-8000 mots) ; pas de limite générale claire, valeur 3000 non confirmée"
+ },
+ "2811": {
+  "etat": "lu",
+  "mots_max": 12000,
+  "evaluation": "double anonyme"
+ },
+ "1496": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme"
+ },
+ "637": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "703": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme",
+  "apc": "aucun (indiqué par la revue)"
+ },
+ "1584": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme"
+ },
+ "1610": {
+  "etat": "lu",
+  "mots_max": 5000,
+  "evaluation": "double anonyme"
+ },
+ "1718": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "2941": {
+  "etat": "lu",
+  "note": "consignes sans limite de mots, frais ni type d évaluation"
+ },
+ "2644": {
+  "etat": "lu",
+  "mots_max": 5000,
+  "evaluation": "double anonyme"
+ },
+ "1746": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "1154": {
+  "etat": "lu",
+  "mots_max": 7000,
+  "evaluation": "double anonyme",
+  "note": "Research Paper 4000-7000 mots"
+ },
+ "375": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "1439": {
+  "etat": "lu",
+  "mots_max": 9000,
+  "evaluation": "double anonyme"
+ },
+ "1731": {
+  "etat": "lu",
+  "mots_max": 10500,
+  "evaluation": "double anonyme"
+ },
+ "1284": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme",
+  "apc": "aucun (indiqué par la revue)",
+  "note": "« No article processing charges (APCs) are required »"
+ },
+ "1922": {
+  "etat": "lu",
+  "mots_max": 9000,
+  "evaluation": "double anonyme"
+ },
+ "2060": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "2237": {
+  "etat": "lu",
+  "evaluation": "double anonyme"
+ },
+ "1379": {
+  "etat": "lu",
+  "mots_max": 8000,
+  "evaluation": "double anonyme"
+ },
+ "1218": {
+  "etat": "lu",
+  "mots_max": 6000,
+  "evaluation": "double anonyme"
+ },
+ "1374": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "note": "max 10000 mots recommandé ; APC exigé après acceptation, montant non affiché"
+ },
+ "135": {
+  "etat": "lu",
+  "page": "https://imstat.org/journals-and-publications/annals-of-applied-statistics/",
+  "note": "ancienne URL redirige ici ; aucune donnée pertinente"
+ },
+ "1677": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "100 USD, non remboursables",
+  "apc": "2500 USD",
+  "note": "APC = option gold OA"
+ },
+ "2813": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "frais_soumission": "100 USD, non remboursables",
+  "apc": "2500 USD",
+  "note": "frais depuis le 12 mai 2025 ; APC = option gold OA (fee $2,500)"
+ },
+ "547": {
+  "etat": "lu",
+  "evaluation": "simple anonyme",
+  "note": "open peer review optionnel (publication des rapports) ; montant APC non affiché sur cette page"
+ },
+ "1536": {
+  "etat": "introuvable",
+  "note": "mohrsiebeck.com : page 404"
+ },
+ "602": {
+  "etat": "lu",
+  "mots_max": 10000,
+  "evaluation": "double anonyme"
+ },
+ "2836": {
+  "etat": "lu",
+  "page": "https://www.jstor.org/journal/jdevearea",
+  "note": "page JSTOR (archive) : couverture 1966-2021 ; ne dit pas que la revue a cessé ; pas une page de l éditeur"
+ },
+ "155": {
+  "etat": "introuvable",
+  "note": "americanbar.org affiche une page d avis de panne du site (« website outage ») ; à retenter"
+ },
+ "152": {
+  "etat": "lu",
+  "note": "politique éditoriale générale, rien sur frais/évaluation"
+ },
+ "4": {
+  "etat": "lu",
+  "frais_soumission": "aucun (indiqué par la revue)",
+  "note": "« AOM does not charge submission fees » ; Annals : proposition courte d abord"
+ },
+ "3075": {
+  "etat": "lu",
+  "evaluation": "double anonyme",
+  "note": "« double-masked review » ; frais de soumission non mentionnés"
+ },
+ "2662": {
+  "etat": "lu",
+  "page": "https://www.bera.ac.uk/publication/british-education-research-journal",
+  "note": "ancienne URL redirige ici ; aucune donnée pertinente"
+ },
+ "1972": {
+  "etat": "lu",
+  "note": "rien sur frais/limites/évaluation dans le texte de la page"
+ },
+ "169": {
+  "etat": "lu",
+  "mots_max": 6000,
+  "note": "Original Research Article jusqu à 6000 mots (indicatif, hors résumé/références) ; Review 8000, Systematic Review 10000"
+ },
+ "1467": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation"
+ },
+ "660": {
+  "etat": "lu",
+  "note": "« la plupart des articles 4000-6000 mots » (pas de limite stricte énoncée)"
+ },
+ "236": {
+  "etat": "lu",
+  "note": "limite 800 mots = rubrique courte, pas les articles complets"
+ },
+ "2035": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation/limite"
+ },
+ "2550": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation/limite"
+ },
+ "2421": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation/limite"
+ },
+ "580": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation/limite"
+ },
+ "2088": {
+  "etat": "lu",
+  "evaluation": "double anonyme"
+ },
+ "2682": {
+  "etat": "lu",
+  "evaluation": "double anonyme"
+ },
+ "2165": {
+  "etat": "lu",
+  "note": "rien sur frais/APC/évaluation/limite (évaluation double anonyme non confirmée par cette page)"
+ },
+ "1871": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "1522": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "2205": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "2734": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "961": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "520": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "1763": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "447": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "2751": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "785": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "37": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "1455": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ },
+ "2561": {
+  "etat": "bloque",
+  "note": "sciencedirect.com redirige vers la connexion Elsevier ; non tenté (consigne)"
+ }
+}

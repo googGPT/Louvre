@@ -1,0 +1,102 @@
+{
+ "171": {
+  "etat": "bloque",
+  "note": "non lue : WebFetch refusé par l'outil (demande d'autorisation restée sans réponse), pas un refus du site"
+ },
+ "896": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "46": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "3039": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "1479": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "269": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "1949": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "1294": {
+  "etat": "bloque",
+  "note": "non lue : WebFetch refusé par l'outil (demande d'autorisation restée sans réponse), pas un refus du site"
+ },
+ "2970": {
+  "etat": "bloque",
+  "note": "non lue : WebFetch refusé par l'outil (demande d'autorisation restée sans réponse), pas un refus du site"
+ },
+ "1542": {
+  "etat": "bloque",
+  "note": "non lue : WebFetch refusé par l'outil (demande d'autorisation restée sans réponse), pas un refus du site"
+ },
+ "144": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "670": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2669": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "1001": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "169": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "1467": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "660": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "236": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2035": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2550": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2421": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "580": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2088": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2682": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ },
+ "2165": {
+  "etat": "bloque",
+  "note": "non tentée : WebFetch indisponible dans cette session (demandes d'autorisation sans réponse)"
+ }
+}
